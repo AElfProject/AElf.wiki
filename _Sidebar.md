@@ -1,3 +1,3 @@
-[Home](https://github.com/AElfProject/AElf/wiki/Home)
-AElf test network
-* [Setup](https://github.com/AElfProject/AElf/wiki/Installation)
+* [Home](https://github.com/AElfProject/AElf/wiki/Home)
+* AElf test network
+  * [setup](https://github.com/AElfProject/AElf/wiki/setup)
