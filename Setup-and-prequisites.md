@@ -20,8 +20,8 @@ If this succeeds you should see "0 Error(s)". You will see some warnings but tha
 
 From here you'll be able to follow our guide for creating a local aelf network. The steps are explained in detail [here](https://github.com/AElfProject/AElf/wiki/Private-test-net). 
 
+[![Steps](https://asciinema.org/a/Jp3fEwtGSAr2A2fADNBNrFDDd.png)](https://asciinema.org/a/Jp3fEwtGSAr2A2fADNBNrFDDd)
 
 ## Setup with docker
 
 ## Setup cluster
-
