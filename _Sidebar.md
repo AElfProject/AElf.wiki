@@ -1,5 +1,4 @@
 * [Home](https://github.com/AElfProject/AElf/wiki/Home)
-  * [Roadmap](https://github.com/AElfProject/AElf/wiki/roadmap)
 
 * [AElf test network](https://github.com/AElfProject/AElf/wiki/setup)
   * [Setup and prequisites](https://github.com/AElfProject/AElf/wiki/setup-and-prequisites)
