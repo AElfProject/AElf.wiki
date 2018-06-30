@@ -4,6 +4,28 @@ This page will provide you step by step instructions to launch a private testnet
 
 ## Docker setup
 
+Note: Before use docker method, you should install docker software first.
+
+Run aelf CLI and launcher via docker, below are detail steps:
+
+1. Download scripts file from https://github.com/AElfProject/AElf/tree/dev/scripts
+
+2. Run docker_cli.sh script to launch cli command tool.
+   command: ./docker_cli.sh <port>
+   
+3. Run cli commands after aelf command line ready, command like below:
+   * account new
+   * account list
+   * account unlock <account> notimeout
+   * connect_chain
+   * load_contract_abi
+ 
+4. Open another command shell to run docker_launcher.sh script to start node service.
+   command: ./docker_launcher.sh <account> <port>
+   
+5. If need to modify some files or settings, run docker exec command into container
+   command: sudo docker -it aelf-node-cli /bin/bash
+
 ## Manual setup
 
 This video will give you visual guide of how to set up the account and the node, the steps and commands are listed and explained below it.
