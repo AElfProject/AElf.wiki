@@ -10,6 +10,8 @@ This video will give you visual guide of how to set up the account and the node,
 
 The `account new` command will enable you to create the new account. This account corresponds to a key-pair, that will be visible in the `*root*/keys/` folder, or you can use the `account list` command directly to see it. The key-pair is encrypted so you need to use the `account unlock` command to decrypt it and make it usable in the console (to sign transactions for example). You'll also notice that on the video there's an `unlock` option, this will unlock the account until the terminal is closed.
 
+### 2. Config Folder [01:36 - 01:36] :  
+
 ## Private network : AElf on a local machine, setup 3 block producers.
 
 This page will guide you through the steps for creating your local testnet, if you heven't already you must first go through the setup phase [here](https://github.com/AElfProject/AElf/wiki/setup).
