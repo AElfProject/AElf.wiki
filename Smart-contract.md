@@ -26,8 +26,11 @@ Once loaded, you can use the broadcast_tx command to send the transaction that w
 ### Deploy :
 
 First you need to connect to the node with the “connect” command and then load the genesis smart contract with the following command :
-connect-chain
+
+`connect-chain`
+
 `load-contract-abi`
+
 Both of these need no arguments.
 
 `deploy-contract <contractname> <incr> <from_address>`
