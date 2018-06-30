@@ -19,7 +19,7 @@ If this succeeds you should see "0 Error(s)". You will see some warnings but tha
 	Note that in the rest of this document the "aelf" folder will be referred to as the **root** folder.
 3. Build project (replace system user name and choose your own path)
 
-   'dotnet restore && dotnet build && dotnet publish --configuration Release -o <BuildDir>`
+   `dotnet restore && dotnet build && dotnet publish --configuration Release -o <BuildDir>`
 
 4. Create folder for config file
    
