@@ -46,6 +46,6 @@ You can get transaction executing result if you have transaction Id.
 
 `get_tx_result <transactionid>`
 
-The transaction result represents transactoin status and return value. Note that Return value would be the exception if execution failed. 
+The transaction result represents transaction status and return value. Note that Return value would be the exception details if execution failed. 
 
 ### Demo
