@@ -1,1 +1,1 @@
-## Private network : test AElf on a local machine, 3 block producers and one client machine:
+## Private network : AElf on a local machine, setup 3 block producers:
