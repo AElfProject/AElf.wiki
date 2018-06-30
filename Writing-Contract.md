@@ -10,7 +10,7 @@
 3. Writing a class inheriting `CSharpSmartContract` of the SDK
 
 ## Example
-### Project
+### Hello World
 **File Structure**
 ```
 .
