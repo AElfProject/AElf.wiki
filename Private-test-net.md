@@ -19,7 +19,7 @@ In order to create a functioning AElf network you will need 3 block producer nod
 ```dotnet run --no-build --project AElf.CLI/AElf.CLI.csproj```  
 At this point the command line should prompt you for a command. Run the following command 3 times: ```account new``` and when asked, input the password that will be used to encrypt/decrypt the generated key pair. 
 This effectively creates the 3 key pairs (one for each node). You can use the ```account list``` command to check if the key pairs were successfully created.
-2. The second step is to create the miners configuration file in **root**/config/.
+2. The second step is to create the miners configuration file in *root*/config/.
   * Create a file called "MinerInfo" and paste the following JSON code inside it: 
 ```json
 {
