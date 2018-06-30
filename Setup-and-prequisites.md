@@ -17,10 +17,19 @@ If this succeeds you should see "0 Error(s)". You will see some warnings but tha
   * mac/linux: ```“/Users/<user>/.local/share/aelf/config``` (replace user)
   * windows: ```C:\Users\<user>\AppData\Local\aelf\config``` (replace the drive letter)
 	Note that in the rest of this document the "aelf" folder will be referred to as the **root** folder.
-
-From here you'll be able to follow our guide for creating a local aelf network. The steps are explained in detail [here](https://github.com/AElfProject/AElf/wiki/Private-test-net). 
-
-[![Steps](https://asciinema.org/a/Jp3fEwtGSAr2A2fADNBNrFDDd.png)](https://asciinema.org/a/Jp3fEwtGSAr2A2fADNBNrFDDd)
+3. Clone AElf repo
+  * git clone https://github.com/AElfProject/AElf.git 
+ 
+4. Build project (replace system user name and choose your own path)
+   ```cd AElf/
+   ```dotnet restore && dotnet build && dotnet publish --configuration Release -o /Users/<username>/RecordAElf/AElf/AElfApp 
+5. Create folder for config file (replace system user name)
+   ```mkdir /Users/<username>/.local/share/aelf
+   ```mkdir /Users/<username>/.local/share/aelf/contracts
+   ```touch /Users/<username>/.local/share/aelf/config/minersinfo
+6. Launch CLI in build directory
+   ```dotnet AElf.CLI.dll 4000 
+7. Use "account new" and other cmds
 
 ## Setup with docker
 
