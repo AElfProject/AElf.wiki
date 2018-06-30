@@ -20,9 +20,9 @@ If this succeeds you should see "0 Error(s)". You will see some warnings but tha
 
 3. Create folders for config files
   * create folder for contracts
-    `mkdir <ConfigFolder>/contracts`
+    `mkdir root/contracts`
   * create minersinfo file
-    `touch <ConfigFolder>/config/minersinfo`
+    `touch root/config/minersinfo`
 
 ## Setup with docker
 
