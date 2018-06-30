@@ -2,7 +2,7 @@
 
 In order to test our software you need to install the .net core runtime. If you haven’t already, please refer to the official website: https://www.microsoft.com/net/download/.
 
-## Setup:
+## Setup with source:
 
 The following steps will walk you through the common procedure for setting up the configuration for testing our node software.
 
@@ -19,3 +19,9 @@ If this succeeds you should see "0 Error(s)". You will see some warnings but tha
 	Note that in the rest of this document the "aelf" folder will be referred to as the **root** folder.
 
 From here you'll be able to follow our guide for creating a local aelf network. The steps are explained in detail [here](https://github.com/AElfProject/AElf/wiki/Private-test-net). 
+
+
+## Setup with docker
+
+## Setup cluster
+
