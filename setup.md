@@ -12,3 +12,4 @@
     - Make sure that the config folder exists on the machine:
       - mac/linux: “/Users/<user>/.local/share/aelf/config” (replace user)
       - windows: “C:\Users\<user>\AppData\Local\aelf\config”
+    - Note that in the rest of this document the “aelf” folder will be referred to as the root folder.
