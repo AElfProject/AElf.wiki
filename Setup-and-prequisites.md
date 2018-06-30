@@ -13,7 +13,7 @@ The following steps will walk you through the common procedure for setting up th
   * Build AElf with the following command:  
 ```dotnet build --configuration Release```  
 If this succeeds you should see "0 Error(s)". You will see some warnings but that’s perfectly normal and you can safely ignore them.
-2. Make sure that the <ConfigFolder> exists on the machine:
+2. Make sure that the `<ConfigFolder>` exists on the machine:
   * mac/linux: ```“/Users/<user>/.local/share/aelf/config``` (replace user)
   * windows: ```C:\Users\<user>\AppData\Local\aelf\config``` (replace the drive letter)
 	Note that in the rest of this document the "aelf" folder will be referred to as the **root** folder.
