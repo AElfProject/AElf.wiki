@@ -1,3 +1,6 @@
+## Private standalone node :
+[![Steps](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY.png)](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY)
+
 ## Private network : AElf on a local machine, setup 3 block producers.
 
 This page will guide you through the steps for creating your local testnet, if you heven't already you must first go through the setup phase [here](https://github.com/AElfProject/AElf/wiki/setup).
