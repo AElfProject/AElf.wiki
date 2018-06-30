@@ -35,3 +35,6 @@ Both of these need no arguments.
 - “Contractname” is the name of the dll that should be located in root/contracts/
 - “Incr” is the current increment of the “from” address.
 - “From” is the address from which to deploy.
+
+
+### Demo
