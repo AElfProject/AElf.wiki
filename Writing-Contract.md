@@ -36,12 +36,21 @@
 
 **HelloWorld.cs**
 ```
+using AElf.Kernel;
 using AElf.Sdk.CSharp;
+using AElf.Types.CSharp.MetadataAttribute;
 
 namespace HelloWorld
 {
     public class HelloWorld : CSharpSmartContract
     {
+        //Currently it's necessary to have this contract-lock to avoid all the inconvenience
+        [SmartContractFieldData("${this}._lock", DataAccessMode.ReadWriteAccountSharing)]
+        public object _lock;
+        
+        //Use this attribute for every function of this contract
+        //to "lock" the functions and make this contract executes in sequence
+        [SmartContractFunction("${this}.Greet", new string[]{}, new []{"${this}._lock"})]
         public string Greet()
         {
             return "Hello world!";
