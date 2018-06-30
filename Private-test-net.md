@@ -8,11 +8,27 @@ In order to create a functioning AElf network you will need 3 block producer nod
 ```dotnet run --no-build --project AElf.CLI/AElf.CLI.csproj```  
 At this point the command line should prompt you for a command. Run the following command 3 times: ```account new``` and when asked, input the password that will be used to encrypt/decrypt the generated key pair. 
 This effectively creates the 3 key pairs (one for each node). You can use the ```account list``` command to check if the key pairs were successfully created.
-2. The second step is to set up the miners configuration file: 
-Copy the "miners.json" file: in root/config/ 
-Run these commands in three separate terminal, in the following order:
+2. The second step is to create the miners configuration file in **root**/config/.
+  * Create a file called "MinerInfo" and paste the following JSON code inside it: 
+```json
+{
+  "producers":{
+    "1": {
+      "address": "<address1>"
+    },
+    "2": {
+      "address": "<address2>"
+    },
+    "3": {
+      "address": "<address3>"
+    }
+  }
+}
+```
+  * Replace each `<address>` with the ones you created previously.  
+3. Run these commands in three separate terminal, in the following order:
   * ```dotnet run --no-build --project AElf.Kernel/AElf.Kernel.csproj --host 127.0.0.1 --port 6800 --n true -m true --nodeaccount <address1>```  
   * ```dotnet run --no-build --project AElf.Kernel/AElf.Kernel.csproj --host 127.0.0.1 --port 6801 -m true --nodeaccount <address2>```  
   * ```dotnet run --no-build --project AElf.Kernel/AElf.Kernel.csproj --host 127.0.0.1 --port 6802 -m true --nodeaccount <address3>```  
 Replace the addresses with the ones you crated in step one. 
-3. After this you should have 3 nodes running our DPoS consensus protocol, all 3 consoles should be printing DPoS information.
+4. After this you should have 3 nodes running our DPoS consensus protocol, all 3 consoles should be printing DPoS information.
