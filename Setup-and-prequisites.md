@@ -25,7 +25,7 @@ From here you'll be able to follow our guide for creating a local aelf network. 
 ## Setup with docker
 Note: Before use docker method, you should install docker software first.
 
-Run aelf CLI and launcher via docker, refer below details steps:
+Run aelf CLI and launcher via docker, below are detail steps:
 
 1. Download scripts file from https://github.com/AElfProject/AElf/tree/dev/scripts
 
