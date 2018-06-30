@@ -32,11 +32,13 @@ This video will give you visual guide of how to set up the account and the node,
 
 [![Steps](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY.png)](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY)
 
-### 1. Account creation and locking [00:00 - 01:36] :  
+### 1. Account creation and locking [00:00 - 01:17] :  
 
 The `account new` command will enable you to create the new account. This account corresponds to a key-pair, that will be visible in the `*root*/keys/` folder, or you can use the `account list` command directly to see it. The key-pair is encrypted so you need to use the `account unlock` command to decrypt it and make it usable in the console (to sign transactions for example). You'll also notice that on the video there's an `unlock` option, this will unlock the account until the terminal is closed.
 
-### 2. Config Folder [01:36 - 01:36] :  
+### 2. Config Folder [01:17 - 03:52] :  
+
+### 3. Running the node [03:52 - 06:02] :
 
 # Private network : AElf on a local machine, setup 3 block producers.
 
