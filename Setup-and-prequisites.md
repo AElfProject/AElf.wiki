@@ -24,11 +24,11 @@ If this succeeds you should see "0 Error(s)". You will see some warnings but tha
    ```cd AElf/```
    ```dotnet restore && dotnet build && dotnet publish --configuration Release -o /Users/<username>/RecordAElf/AElf/AElfApp```
 5. Create folder for config file (replace system user name)
-   ```mkdir /Users/<username>/.local/share/aelf ```
-   ```mkdir /Users/<username>/.local/share/aelf/contracts ```
-   ```touch /Users/<username>/.local/share/aelf/config/minersinfo ```
+   ```mkdir /Users/<username>/.local/share/aelf```
+   ```mkdir /Users/<username>/.local/share/aelf/contracts```
+   ```touch /Users/<username>/.local/share/aelf/config/minersinfo```
 6. Launch CLI in build directory
-   ```dotnet AElf.CLI.dll 4000 ```
+   ```dotnet AElf.CLI.dll 4000```
 7. Use "account new" and other cmds
 
 ## Setup with docker
