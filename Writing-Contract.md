@@ -35,7 +35,7 @@
 ```
 
 **HelloWorld.cs**
-```
+```C#
 using AElf.Kernel;
 using AElf.Sdk.CSharp;
 using AElf.Types.CSharp.MetadataAttribute;
