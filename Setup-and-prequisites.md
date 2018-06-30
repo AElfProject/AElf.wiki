@@ -13,19 +13,17 @@ The following steps will walk you through the common procedure for setting up th
   * Build AElf with the following command:  
 ```dotnet build --configuration Release```  
 If this succeeds you should see "0 Error(s)". You will see some warnings but that’s perfectly normal and you can safely ignore them.
-2. Make sure that the config folder exists on the machine:
+2. Make sure that the <ConfigFolder> exists on the machine:
   * mac/linux: ```“/Users/<user>/.local/share/aelf/config``` (replace user)
   * windows: ```C:\Users\<user>\AppData\Local\aelf\config``` (replace the drive letter)
 	Note that in the rest of this document the "aelf" folder will be referred to as the **root** folder.
 3. Build project (replace system user name and choose your own path)
-   * dotnet restore && dotnet build && dotnet publish --configuration Release -o /Users/<username>/RecordAElf/AElf/AElfApp```
-4. Create folder for config file (replace system user name)
+   'dotnet restore && dotnet build && dotnet publish --configuration Release -o <BuildDir>`
+4. Create folder for config file 
    
-   `mkdir /Users/<user>/.local/share/aelf`
+   `mkdir <ConfigFolder>/contracts`
 
-   `mkdir /Users/<user>/.local/share/aelf/contracts`
-
-   `touch /Users/<user>/.local/share/aelf/config/minersinfo`
+   `touch <ConfigFolder>/minersinfo`
 6. Launch CLI in build directory
    
    `dotnet AElf.CLI.dll 4000`
