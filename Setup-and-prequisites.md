@@ -17,20 +17,20 @@ If this succeeds you should see "0 Error(s)". You will see some warnings but tha
   * mac/linux: ```“/Users/<user>/.local/share/aelf/config``` (replace user)
   * windows: ```C:\Users\<user>\AppData\Local\aelf\config``` (replace the drive letter)
 	Note that in the rest of this document the "aelf" folder will be referred to as the **root** folder.
-3. Build project (replace system user name and choose your own path)
 
-   `dotnet restore && dotnet build && dotnet publish --configuration Release -o <BuildDir>`
-
-4. Create folder for config file
+3. Create folder for config file
   * create folder for contracts
    
     `mkdir <ConfigFolder>/contracts`
+  * create minersinfo file
+    
+    `mkdir <ConfigFolder>/minersinfo`
 
-5. Launch CLI in build directory
+4. Launch CLI in build directory
    
    `dotnet AElf.CLI.dll 4000`
 
-6. Use "account new" and other cmds
+5. Use "account new" and other cmds
 
 ## Setup with docker
 
