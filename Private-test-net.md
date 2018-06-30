@@ -30,7 +30,7 @@ Run aelf CLI and launcher via docker, below are detail steps:
 
 This video will give you visual guide of how to set up the account and the node, the steps and commands are listed and explained below it. 
 
-__Fix: In this vedio, the path for "minersinfo" file should be `"/Users/<user>/.local/share/aelf/minersinfo"`, instead of `"/Users/<user>/.local/share/aelf/configminersinfo"`.__
+__Fix: In this vedio, the path for "minersinfo" file should be `"/Users/<user>/.local/share/aelf/config/minersinfo"`, instead of `"/Users/<user>/.local/share/aelf/configminersinfo"`.__
 
 [![Steps](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY.png)](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY)
 
