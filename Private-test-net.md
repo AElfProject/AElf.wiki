@@ -1,8 +1,12 @@
 This page will provide you step by step instructions to launch a private testnet. There's two tutorials here, the first one will show you in detail how to create an account and launch a single node. The second will explain how to setup and configure three nodes to demonstrate our consensus algorithm.
 
-## Private standalone node 
+# Private standalone node 
 
 This video will give you visual guide of how to set up the account and the node, the steps and commands are listed and explained below it.
+
+## Docker setup
+
+## Manual setup
 
 [![Steps](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY.png)](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY)
 
@@ -12,7 +16,7 @@ The `account new` command will enable you to create the new account. This accoun
 
 ### 2. Config Folder [01:36 - 01:36] :  
 
-## Private network : AElf on a local machine, setup 3 block producers.
+# Private network : AElf on a local machine, setup 3 block producers.
 
 This page will guide you through the steps for creating your local testnet, if you heven't already you must first go through the setup phase [here](https://github.com/AElfProject/AElf/wiki/setup).
 
