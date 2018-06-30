@@ -4,7 +4,7 @@
 1. AElf's C# smart contract is based on `netstandard2.0`. We recommend you to install [.NET Core SDK](https://www.microsoft.com/net/learn/get-started/macos).
 2. AElf's C# SDK is required for smart contract development. You can get this by building from the source.
 
-## Writing Smart Contract
+## Writing a C# Smart Contract
 1. Create a `netstandard2.0` project
 2. Include the SDK library and other libraries into your project
 3. Writing a class inheriting `CSharpSmartContract` of the SDK
