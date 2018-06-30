@@ -33,11 +33,11 @@ Run aelf CLI and launcher via docker, below are detail steps:
    command: ./docker_cli.sh <port>
    
 3. Run cli commands after aelf command line ready, command like below:
-   account new
-   account list
-   account unlock <account> notimeout
-   connect_chain
-   load_contract_abi
+   * account new
+   * account list
+   * account unlock <account> notimeout
+   * connect_chain
+   * load_contract_abi
  
 4. Open another command shell to run docker_launcher.sh script to start node service.
    command: ./docker_launcher.sh <account> <port>
