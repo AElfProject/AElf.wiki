@@ -1,3 +1,5 @@
+This page will provide you step by step instructions to launch a private testnet. There's two tutorials here, the first one will show you in detail how to create an account and launch a single node. The second will explain how to setup and configure three nodes to demonstrate our consensus algorithm.
+
 ## Private standalone node :
 [![Steps](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY.png)](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY)
 
