@@ -1,0 +1,53 @@
+# Writing contract on AElf platform
+
+## Prerequisite
+1. AElf's C# smart contract is based on `netstandard2.0`. We recommend you to install [.NET Core SDK](https://www.microsoft.com/net/learn/get-started/macos).
+2. AElf's C# SDK is required for smart contract development. You can get this by building from the source.
+
+## Writing Smart Contract
+1. Create a `netstandard2.0` project
+2. Include the SDK library and other libraries into your project
+3. Writing a class inheriting `CSharpSmartContract` of the SDK
+
+## Example
+### Project
+**File Structure**
+```
+.
+├── HelloWorld.cs
+├── HelloWorld.csproj
+├── Reference
+    └── AElf.Sdk.CSharp.dll
+```
+
+**HellowWorld.csproj**
+```
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AElf.Sdk.CSharp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>Reference\AElf.Sdk.CSharp.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
+```
+
+**HelloWorld.cs**
+```
+using AElf.Sdk.CSharp;
+
+namespace HelloWorld
+{
+    public class HelloWorld : CSharpSmartContract
+    {
+        public string Greet()
+        {
+            return "Hello world!";
+        }
+    }
+}
+```
+
+Once you have completed the source code, you can compile it into dll and use  AElf.CLI to deploy it.
