@@ -20,17 +20,9 @@ If this succeeds you should see "0 Error(s)". You will see some warnings but tha
 
 3. Create folder for config file
   * create folder for contracts
-   
     `mkdir <ConfigFolder>/contracts`
   * create minersinfo file
-    
     `mkdir <ConfigFolder>/minersinfo`
-
-4. Launch CLI in build directory
-   
-   `dotnet AElf.CLI.dll 4000`
-
-5. Use "account new" and other cmds
 
 ## Setup with docker
 
