@@ -1,0 +1,24 @@
+## Calling and deploying smart contracts:
+This section walks you through the step that will enable you to deploy and invoke smart contracts. 
+
+First you need to unlock the account you’re going to use to sign the transaction, this is done with the following command :
+
+`account unlock <address> notimeout`
+
+Note: the notimeout flag at the end means that the account will be unlocked until you exit the program.
+
+### Invoking a smart contract :
+The first step to calling a smart contract is loading it’s definition into the program. The following command loads the definition :
+
+load-contract-abi <genesis-smart-contract-address>
+
+Once loaded, you can use the broadcast_tx command to send the transaction that will invokes the smart contract, the transaction is given in JSON format like this:
+
+`broadcast_tx {"from":"<address>","to":"<address>","method":"<methodName>","incr":"<incr>","params":["<param2>"]}`
+
+- “from” field is your account (created with account new).
+- “to” field is the address of the smart contract. 
+- “incr” field is the current increment of the account (like nonce).
+- “Method” : the method to call on the smart contract at the specified “to” address.
+- “Params” : the parameters of the executed method.
+
