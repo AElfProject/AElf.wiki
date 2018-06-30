@@ -2,11 +2,11 @@ This page will provide you step by step instructions to launch a private testnet
 
 # Private standalone node 
 
-This video will give you visual guide of how to set up the account and the node, the steps and commands are listed and explained below it.
-
 ## Docker setup
 
 ## Manual setup
+
+This video will give you visual guide of how to set up the account and the node, the steps and commands are listed and explained below it.
 
 [![Steps](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY.png)](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY)
 
