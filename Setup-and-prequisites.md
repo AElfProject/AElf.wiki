@@ -18,11 +18,11 @@ If this succeeds you should see "0 Error(s)". You will see some warnings but tha
   * windows: ```C:\Users\<user>\AppData\Local\aelf\config``` (replace the drive letter)
 	Note that in the rest of this document the "aelf" folder will be referred to as the **root** folder.
 
-3. Create folder for config file
+3. Create folders for config files
   * create folder for contracts
     `mkdir <ConfigFolder>/contracts`
   * create minersinfo file
-    `mkdir <ConfigFolder>/minersinfo`
+    `touch <ConfigFolder>/minersinfo`
 
 ## Setup with docker
 
