@@ -10,7 +10,7 @@ Note: the notimeout flag at the end means that the account will be unlocked unti
 ### Invoking a smart contract :
 The first step to calling a smart contract is loading it’s definition into the program. The following command loads the definition :
 
-load-contract-abi <genesis-smart-contract-address>
+`load-contract-abi <genesis-smart-contract-address>`
 
 Once loaded, you can use the broadcast_tx command to send the transaction that will invokes the smart contract, the transaction is given in JSON format like this:
 
@@ -27,7 +27,7 @@ Once loaded, you can use the broadcast_tx command to send the transaction that w
 
 First you need to connect to the node with the “connect” command and then load the genesis smart contract with the following command :
 connect-chain
-load-contract-abi
+`load-contract-abi`
 Both of these need no arguments.
 
 `deploy-contract <contractname> <incr> <from_address>`
