@@ -22,16 +22,15 @@ If this succeeds you should see "0 Error(s)". You will see some warnings but tha
    `dotnet restore && dotnet build && dotnet publish --configuration Release -o <BuildDir>`
 
 4. Create folder for config file
+  * create folder for contracts
    
-   `mkdir <ConfigFolder>/contracts`
+    `mkdir <ConfigFolder>/contracts`
 
-   `touch <ConfigFolder>/minersinfo`
-
-6. Launch CLI in build directory
+5. Launch CLI in build directory
    
    `dotnet AElf.CLI.dll 4000`
 
-7. Use "account new" and other cmds
+6. Use "account new" and other cmds
 
 ## Setup with docker
 
