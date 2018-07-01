@@ -69,7 +69,7 @@ Currently, the following data types are supported in smart contracts:
 |IMessage| PbField\<IMessage>|Map\<T, IMessage>|
 |UserType|UserTypeField\<UserType>|MapToUserType\<T, UserType>|
 
-## Event
+## Events
 Event is used to log what is done by each transaction. Events will be serialized to protobuf messages and logged into `TransactionResult` in the block.
 
 ### Define Event
