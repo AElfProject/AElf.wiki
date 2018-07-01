@@ -8,9 +8,9 @@ First you need to unlock the account you’re going to use to sign the transacti
 Note: the notimeout flag at the end means that the account will be unlocked until you exit the program.
 
 ### Invoking a smart contract :
-The first step to calling a smart contract is loading it’s definition into the program. The following command loads the definition :
+The first step to calling a smart contract is loading it’s definition into the program. The following command loads the definition (Contract address in hexadecimal format needs to be provided, if it is not genesis contract.):
 
-`load-contract-abi <genesis-smart-contract-address>`
+`load-contract-abi <contract_address>`
 
 Once loaded, you can use the broadcast_tx command to send the transaction that will invokes the smart contract, the transaction is given in JSON format like this:
 
@@ -46,10 +46,10 @@ All of these need no arguments.
 
 You can get transaction executing result if you have transaction Id.
 
-`get_tx_result <transactionid>`
+`get_tx_result <transaction_id>`
 
 The transaction result represents transactoin status and return value. Note that Return value would be the exception if execution failed. 
 
 The return value is serialized data which can be deserialized with cmd(for now, byte[], int, uint, long, ulong, bool, string are supported):
 
-`get_deserialized_result <type> <serializeddata>`
+`get_deserialized_result <type> <serialized_data>`
