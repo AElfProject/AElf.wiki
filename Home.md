@@ -1,4 +1,4 @@
 Welcome to the AElf wiki !
 
-- [Smart Contract Development](Writing-Contract)
+- [Smart Contract Development](Contract-Development)
 - [Smart Contract Deployment and Invoking](Smart-contract)

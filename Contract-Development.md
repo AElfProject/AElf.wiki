@@ -1,4 +1,4 @@
-# Writing Contract on AElf Platform
+# Contract Development on AElf Platform
 
 ## Prerequisite
 1. AElf's C# smart contract is based on `netstandard2.0`. We recommend you to install [.NET Core SDK](https://www.microsoft.com/net/learn/get-started/macos).
