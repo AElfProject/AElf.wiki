@@ -2,6 +2,7 @@
 
 In order to test our software you need to install the .net core runtime. If you haven’t already, please refer to the official website: https://www.microsoft.com/net/download/.
 
+
 ## Setup with source:
 
 The following steps will walk you through the common procedure for setting up the configuration for testing our node software.
@@ -24,6 +25,5 @@ If this succeeds you should see "0 Error(s)". You will see some warnings but tha
   * create minersinfo file
     `touch root/config/minersinfo`
 
-## Setup with docker
-
 ## Setup cluster
+  * In progress ...
