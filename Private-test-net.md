@@ -6,22 +6,16 @@ This page will provide you step by step instructions to launch a private testnet
 
 Note: Before use docker method, you should install docker software first.
 
-Run aelf CLI and launcher via docker, below are detail steps:
+Run command as below:
 
-1. Download scripts file from https://github.com/AElfProject/AElf/tree/dev/scripts
+1. Create account
 
-2. Run docker_cli.sh script to launch cli command tool.
-   command: ./aelf-cli.sh <port>
-   
-3. Run cli commands after aelf command line ready, command like below:
-   * account new
-   * account list
-   * account unlock <account> notimeout
-   * connect_chain
-   * load_contract_abi
- 
-4. Open another command shell to run docker_launcher.sh script to start node service.
-   command: ./aelf-node.sh <account> <port>
+   `sudo docker run -it -v /tmp/aelf:/app/aelf aelf/node:latest dotnet AElf.CLI.dll <port>`
+
+2. Launch aelf standalone node
+
+   `sudo docker run -it -v /tmp/aelf:/app/aelf aelf/node:latest dotnet AElf.Launcher.dll -t keyvalue -m true --nodeaccount --port <port> --rpc.port <rpc port> -g true`
+
 
 ## Manual setup
 
@@ -73,3 +67,25 @@ This effectively creates the 3 key pairs (one for each node). You can use the ``
   * ```dotnet run --no-build --project AElf.Kernel/AElf.Kernel.csproj --host 127.0.0.1 --port 6802 -m true --nodeaccount <address3>```  
 Replace the addresses with the ones you crated in step one. 
 4. After this you should have 3 nodes running our DPoS consensus protocol, all 3 consoles should be printing DPoS information.
+
+
+## Docker setup
+
+Note: Before use docker method, you should install docker software first.
+
+Run aelf CLI and launcher via docker, below are detail steps:
+
+1. Download scripts file from https://github.com/AElfProject/AElf/tree/dev/scripts
+
+2. Run docker_cli.sh script to launch cli command tool.
+   command: ./aelf-cli.sh <port>
+   
+3. Run cli commands after aelf command line ready, command like below:
+   * account new
+   * account list
+   * account unlock <account> notimeout
+   * connect_chain
+   * load_contract_abi
+ 
+4. Open another command shell to run docker_launcher.sh script to start node service.
+   command: ./aelf-node.sh <account> <port>
