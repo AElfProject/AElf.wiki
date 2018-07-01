@@ -12,6 +12,19 @@ Run command as below:
 
    `sudo docker run -it -v /tmp/aelf:/app/aelf aelf/node:latest dotnet AElf.CLI.dll <port>`
 
+2. Setup your account as producers
+
+  ```json
+  /tmp/aelf/config/minersinfo
+  {
+    "producers":{
+      "1": {
+        "address": "<address1>"
+      }
+    }
+  }
+```
+
 2. Launch aelf standalone node
 
    `sudo docker run -it -v /tmp/aelf:/app/aelf aelf/node:latest dotnet AElf.Launcher.dll -t keyvalue -m true --nodeaccount --port <port> --rpc.port <rpc port> -g true`
