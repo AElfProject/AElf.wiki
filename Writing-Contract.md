@@ -68,3 +68,30 @@ Currently, the following data types are supported in smart contracts:
 |byte[ ]| BytesField|MapToBytes\<T>|
 |IMessage| PbField\<IMessage>|Map\<T, IMessage>|
 |UserType|UserTypeField\<UserType>|MapToUserType\<T, UserType>|
+
+## Event
+Event is used to log what is done by each transaction. Events will be serialized to protobuf messages and logged into `TransactionResult` in the block.
+
+### Define Event
+An Event class is one that has only public fields with the above allowed types. To define an Event class, you have to inherit the `Event` class provided in the SDK. Fields can be marked with `Indexed` attribute so that the value will be indexed to support easy filtering.
+```C#
+public class Transferred : Event
+{
+    [Indexed]
+    public Hash From;
+    [Indexed]
+    public Hash To;
+    public ulong Amount;
+}
+```
+
+### Fire Event
+To fire the event, instantiate an event with all the fields set and call the `Fire()` method.
+```C#
+new Transferred()
+{
+    From = senderAddress,
+    To = toAddress,
+    Amout = amout
+}.Fire();
+```
