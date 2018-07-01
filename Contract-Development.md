@@ -12,7 +12,7 @@
 ## Example
 ### Hello World
 **File Structure**
-```
+```bash
 .
 ├── HelloWorld.cs
 ├── HelloWorld.csproj
@@ -68,6 +68,23 @@ Currently, the following data types are supported in smart contracts:
 |byte[ ]| BytesField|MapToBytes\<T>|
 |IMessage| PbField\<IMessage>|Map\<T, IMessage>|
 |UserType|UserTypeField\<UserType>|MapToUserType\<T, UserType>|
+
+*Note: T has to be a protobuf message type.*
+
+### Define Field
+```C#
+private StringField _tokenName = new StringField("_TokenName_");
+```
+
+### Getting Value
+```C#
+string name = _tokenName.GetValue();
+```
+
+### Setting Value
+```C#
+_tokenName.SetValue("MyToken");
+```
 
 ## Events
 Event is used to log what is done by each transaction. Events will be serialized to protobuf messages and logged into `TransactionResult` in the block.
