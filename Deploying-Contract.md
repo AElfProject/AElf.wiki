@@ -14,7 +14,7 @@ The first step to calling a smart contract is loading it’s definition into the
 
 Once loaded, you can use the broadcast_tx command to send the transaction that will invokes the smart contract, the transaction is given in JSON format like this:
 
-`broadcast_tx {"from":"<address>","to":"<address>","method":"<methodName>","incr":"<incr>","params":["<param2>"]}`
+`broadcast_tx {"from":"<address>","to":"<address>","method":"<methodName>","incr":"<incr>","params":["<param1>","<param2>"..]}`
 
 - “from” field is your account (created with account new).
 - “to” field is the address of the smart contract. 
