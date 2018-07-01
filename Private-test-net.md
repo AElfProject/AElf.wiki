@@ -11,7 +11,7 @@ Run aelf CLI and launcher via docker, below are detail steps:
 1. Download scripts file from https://github.com/AElfProject/AElf/tree/dev/scripts
 
 2. Run docker_cli.sh script to launch cli command tool.
-   command: ./docker_cli.sh <port>
+   command: ./aelf-cli.sh <port>
    
 3. Run cli commands after aelf command line ready, command like below:
    * account new
@@ -21,10 +21,7 @@ Run aelf CLI and launcher via docker, below are detail steps:
    * load_contract_abi
  
 4. Open another command shell to run docker_launcher.sh script to start node service.
-   command: ./docker_launcher.sh <account> <port>
-   
-5. If need to modify some files or settings, run docker exec command into container
-   command: sudo docker -it aelf-node-cli /bin/bash
+   command: ./aelf-node.sh <account> <port>
 
 ## Manual setup
 
