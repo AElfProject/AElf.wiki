@@ -49,6 +49,8 @@ The following video gives you a visual guide on how to set up the account and no
 1. Running the node [03:52 - 06:02]
 
 ## Private Network (3 Nodes Local Network)
+
+### Manual Setup
 This section guides you through the steps for creating your local testnet. You need to have built the software, if you heven't done so, please see [here](Build-and-Configure).
 
 Follow the steps to set up 3 block miner nodes:
