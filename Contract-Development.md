@@ -109,6 +109,6 @@ new Transferred()
 {
     From = senderAddress,
     To = toAddress,
-    Amout = amout
+    Amount = amount
 }.Fire();
 ```
