@@ -1,50 +1,55 @@
 This page will provide you step by step instructions to launch a private testnet. There's two tutorials here, the first one will show you in detail how to create an account and launch a single node. The second will explain how to setup and configure three nodes to demonstrate our consensus algorithm.
 
-# Private standalone node 
+## Docker Setup (Private Standalone Node)
 
-## Docker setup
+> ***Note:** Before use docker method, you should install docker software first.*
 
-Note: Before use docker method, you should install docker software first.
+1. Create an account using `AElf.CLI`
 
-Run command as below:
-
-1. Create account
-
-   `sudo docker run -it -v /tmp/aelf:/app/aelf aelf/node:latest dotnet AElf.CLI.dll <port>`
+   ```bash
+   sudo docker run -it -v /tmp/aelf:/app/aelf aelf/node:latest dotnet AElf.CLI.dll <port>
+   ```
 
 2. Setup your account as producers
 
-  ```json
-  /tmp/aelf/config/minersinfo
-  {
-    "producers":{
-      "1": {
-        "address": "<address1>"
+   Put your account address in the minersinfo config (`/tmp/aelf/config/minersinfo`) like:
+
+    ```json
+    {
+      "producers":{
+        "1": {
+          "address": "<address1>"
+        }
       }
     }
-  }
-```
+    ```
 
-2. Launch aelf standalone node
+2. Launch an aelf standalone node
 
-   `sudo docker run -it -v /tmp/aelf:/app/aelf aelf/node:latest dotnet AElf.Launcher.dll -t keyvalue -m true --nodeaccount --port <port> --rpc.port <rpc port> -g true`
+   ```bash
+   sudo docker run -it -v /tmp/aelf:/app/aelf aelf/node:latest dotnet AElf.Launcher.dll -t keyvalue -m true --nodeaccount --port <port> --rpc.port <rpc port> -g true
+   ```
 
+## Manual Setup (Private Standalone Node)
 
-## Manual setup
+The following video gives you a visual guide on how to set up the account and node. The detailed steps and commands are listed and explained after it.
 
-This video will give you visual guide of how to set up the account and the node, the steps and commands are listed and explained below it. 
+<script src="https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY.js" id="asciicast-dJNZt8lf2mwpMrcPor0dxEgmY" async></script>
 
-__Fix: In this vedio, the path for "minersinfo" file should be `"/Users/<user>/.local/share/aelf/config/minersinfo"`, instead of `"/Users/<user>/.local/share/aelf/configminersinfo"`.__
+[![asciicast](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY.png)](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY)
 
-[![Steps](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY.png)](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY)
+> ***Correction Note:** In this video, the path for `minersinfo` config file should be `/Users/<user>/.local/share/aelf/config/minersinfo`
+instead of `/Users/<user>/.local/share/aelf/configminersinfo`.*
 
-### 1. Account creation and locking [00:00 - 01:17] :  
+1. Account creation and locking [00:00 - 01:17]
 
-The `account new` command will enable you to create the new account. This account corresponds to a key-pair, that will be visible in the `*root*/keys/` folder, or you can use the `account list` command directly to see it. The key-pair is encrypted so you need to use the `account unlock` command to decrypt it and make it usable in the console (to sign transactions for example). You'll also notice that on the video there's an `unlock` option, this will unlock the account until the terminal is closed.
+    * Use the command `account new` to create a new account managed by the `AElf.CLI`. The account will be a private key public key pair stored in `<root>/keys/` folder.
+    * Use the command `account list` to view all the accounts managed by the `AElf.CLI`.
+    * Use the command `account unlock` to unlock the encrypted key-pair for transaction signing. Notice that on the video there's a `notimeout` option, this will unlock the account until the `AElf.CLI` is quit.
 
-### 2. Config Folder [01:17 - 03:52] :  
+1. Config Folder [01:17 - 03:52]
 
-### 3. Running the node [03:52 - 06:02] :
+1. Running the node [03:52 - 06:02]
 
 # Private network : AElf on a local machine, setup 3 block producers.
 
