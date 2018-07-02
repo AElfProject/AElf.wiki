@@ -1,7 +1,7 @@
 * [Home](https://github.com/AElfProject/AElf/wiki/Home)
 
-* AElf test network
-  * [Setup and prequisites](https://github.com/AElfProject/AElf/wiki/setup-and-prequisites)
+* AElf Testnet
+  * [Setup and Prequisites](https://github.com/AElfProject/AElf/wiki/Setup-and-Prequisites)
   * [Private chain](https://github.com/AElfProject/AElf/wiki/private-test-net)
   * Smart Contract
     * [Development](https://github.com/AElfProject/AElf/wiki/Contract-Development)
