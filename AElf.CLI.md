@@ -1,0 +1,1 @@
+AElf.CLI is the client program used for interacting with a node via RPC call. It also serves as a wallet program to manage your account (keys). You can build the program by following the guide [here](Build-and-Configure).
