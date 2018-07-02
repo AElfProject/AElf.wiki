@@ -1,55 +1,73 @@
-## Calling and deploying smart contracts:
-This section walks you through the step that will enable you to deploy and invoke smart contracts. 
+## User Client
+Currently, the `AElf.CLI` program is used for users to interact with the network.
 
-First you need to unlock the account you’re going to use to sign the transaction, this is done with the following command :
+## Unlock Account
+All interactions (including contract deployment) with smart contracts are done via transactions. To be able to send your transaction to the network, you need to unlock your account managed by the `AElf.CLI` so that your transaction can be signed with your private key.
+
+To unlock an account, type the following command in the `AElf.CLI` console:
 
 `account unlock <address> notimeout`
 
-Note: the notimeout flag at the end means that the account will be unlocked until you exit the program.
+*Note: the notimeout flag at the end means that the account will be unlocked until you exit the program.*
 
-### Invoking a smart contract :
-The first step to calling a smart contract is loading it’s definition into the program. The following command loads the definition (Contract address in hexadecimal format needs to be provided, if it is not genesis contract.):
+## Invoking Contract Method
+In order to invoke a method a contract method, your `AElf.CLI` program has to know the schema of the contract. The schema of the contract is kept in the ABI format. The ABI for a contract can be queried from `AElf.CLI` via an RPC call.
+
+To retrieve and load the ABI of a contract, type the following command in the `AElf.CLI` console: 
 
 `load-contract-abi <contract_address>`
 
-Once loaded, you can use the broadcast_tx command to send the transaction that will invokes the smart contract, the transaction is given in JSON format like this:
+*Note: The contract address should be in hexadecimal format. If no contract address is provided, the genesis contract abi will be loaded.*
 
-`broadcast_tx {"from":"<address>","to":"<address>","method":"<methodName>","incr":"<incr>","params":["<param1>","<param2>"..]}`
+Once loaded, you can use the `broadcast_tx` command to send a transaction to the network. The argument of this command is the transaction definition which contains the following fields:
 
-- “from” field is your account (created with account new).
-- “to” field is the address of the smart contract. 
-- “incr” field is the current increment of the account (like nonce).
-- “Method” : the method to call on the smart contract at the specified “to” address.
-- “Params” : the parameters of the executed method.
-
-
-### Deploy :
-
-First you need to connect to the node with the “connect” command and then load the genesis smart contract with the following command :
-
-`connect-chain`
-
-`load-contract-abi`
-
-`get_increment_id <from_address>`
-
-All of these need no arguments.
-
-`deploy-contract <contractname> <incr> <from_address>`
-
-- “Contractname” is the name of the dll that should be located in root/contracts/
-- “Incr” is the current increment of the “from” address.
-- “From” is the address from which to deploy.
+- `from`: your account (created with account new.
+- `to`: the address of the target smart contract
+- `incr`:the current increment of the account (like nonce)
+- `Method`: the name of the method to be called on the target smart contract
+- `Params`: the parameters of the executed method (put it in a JSON array)
 
 
-### Result :
 
-You can get transaction executing result if you have transaction Id.
+So the command will be like:
+
+`broadcast_tx '{"from":"<address>","to":"<address>","method":"<methodName>","incr":"<incr>","params":["<param1>","<param2>"..]}'`
+
+
+
+## Deploying a Contract
+
+In AElf's ecosystem, each chain is managed by a system contract called `SmartContractZero`. A genesis contract deployed together with chain creation serves as the initial `SmartContractZero`. Contract deployment to the chain is done by calling invoking the `DeploySmartContract` method of the `SmartContractZero`. In `AElf.CLI`, we provide a dedicated command `deploy-contract` for making such calls.
+
+The following are the steps to deploy your contract:
+1. Connect to the node:
+   `connect-chain`
+1. Load the ABI of the `SmartContractZero`:
+   `load-contract-abi`
+1. Get the increment id (nonce) of your account:
+   `get_increment_id <from_address>`
+1. Deploy your contract:
+   `deploy-contract <contractname> <incr> <from_address>`
+   Where:
+   - `contractname`: the name of the dll that should be located in \<root>/contracts/
+   - `incr`: the current increment id (nonce) of the your address
+   - `from`: the address of your account sending the transaction
+
+
+## Retrieving Transaction Result
+
+The following command is used to retrieve the result of your broadcasted transaction:
 
 `get_tx_result <transaction_id>`
 
-The transaction result represents transactoin status and return value. Note that Return value would be the exception if execution failed. 
+The transaction result represents transactoin status and return value.
 
-The return value is serialized data which can be deserialized with cmd(for now, byte[], int, uint, long, ulong, bool, string are supported):
+Note that the returned value would be the exception if the execution failed. 
+
+The returned value is serialized data which can be deserialized with the following command:
 
 `get_deserialized_result <type> <serialized_data>`
+
+Where the `type` is the return type of the contract method.
+Currently supported type of this command are:
+`bool`, `byte[]`, `int`, `uint`, `long`, `ulong`, `string`
