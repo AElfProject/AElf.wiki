@@ -6,7 +6,9 @@ All interactions (including contract deployment) with smart contracts are done v
 
 To unlock an account, type the following command in the `AElf.CLI` console:
 
-`account unlock <address> notimeout`
+```bash
+account unlock <address> notimeout
+```
 
 *Note: the notimeout flag at the end means that the account will be unlocked until you exit the program.*
 
@@ -15,7 +17,9 @@ In order to invoke a method a contract method, your `AElf.CLI` program has to kn
 
 To retrieve and load the ABI of a contract, type the following command in the `AElf.CLI` console: 
 
-`load-contract-abi <contract_address>`
+```bash
+load-contract-abi <contract_address>
+```
 
 *Note: The contract address should be in hexadecimal format. If no contract address is provided, the genesis contract abi will be loaded.*
 
@@ -31,7 +35,9 @@ Once loaded, you can use the `broadcast_tx` command to send a transaction to the
 
 So the command will be like:
 
-`broadcast_tx '{"from":"<address>","to":"<address>","method":"<methodName>","incr":"<incr>","params":["<param1>","<param2>"..]}'`
+```bash
+broadcast_tx '{"from":"<address>","to":"<address>","method":"<methodName>","incr":"<incr>","params":["<param1>","<param2>"..]}'
+```
 
 
 
@@ -41,13 +47,25 @@ In AElf's ecosystem, each chain is managed by a system contract called `SmartCon
 
 The following are the steps to deploy your contract:
 1. Connect to the node:
+
    `connect-chain`
+
 1. Load the ABI of the `SmartContractZero`:
+
    `load-contract-abi`
+
 1. Get the increment id (nonce) of your account:
-   `get_increment_id <from_address>`
+
+   ```bash
+   get_increment_id <from_address>
+   ```
+
 1. Deploy your contract:
-   `deploy-contract <contractname> <incr> <from_address>`
+
+   ```bash
+   deploy-contract <contractname> <incr> <from_address>
+   ```
+
    Where:
    - `contractname`: the name of the dll that should be located in \<root>/contracts/
    - `incr`: the current increment id (nonce) of the your address
@@ -58,7 +76,9 @@ The following are the steps to deploy your contract:
 
 The following command is used to retrieve the result of your broadcasted transaction:
 
-`get_tx_result <transaction_id>`
+```bash
+get_tx_result <transaction_id>
+```
 
 The transaction result represents transactoin status and return value.
 
@@ -66,7 +86,9 @@ Note that the returned value would be the exception if the execution failed.
 
 The returned value is serialized data which can be deserialized with the following command:
 
-`get_deserialized_result <type> <serialized_data>`
+```bash
+get_deserialized_result <type> <serialized_data>
+```
 
 Where the `type` is the return type of the contract method.
 Currently supported type of this command are:
