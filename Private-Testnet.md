@@ -36,8 +36,7 @@ The following video gives you a visual guide on how to set up the account and no
 
 [![Steps](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY.png)](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY)
 
-**Correction:** In this video, the path for `minersinfo` config file should be `/Users/<user>/.local/share/aelf/config/minersinfo`
-instead of `/Users/<user>/.local/share/aelf/configminersinfo`.
+**Correction:** In this video, the path for `minersinfo` config file should be `config/minersinfo` instead of `configminersinfo`.
 
 1. Account creation and locking [00:00 - 01:17]
 
