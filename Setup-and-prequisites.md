@@ -30,6 +30,7 @@ The following steps will walk you through the common procedure for setting up th
 
     **Mac/Linux:**
     ```/Users/<user>/.local/share/aelf```
+
     **Windows:**
     ```C:\Users\<user>\AppData\Local\aelf```
 
