@@ -48,11 +48,15 @@ In AElf's ecosystem, each chain is managed by a system contract called `SmartCon
 The following are the steps to deploy your contract:
 1. Connect to the node:
 
-   `connect-chain`
+   ```bash
+   connect-chain
+   ```
 
 1. Load the ABI of the `SmartContractZero`:
 
-   `load-contract-abi`
+   ```bash
+   load-contract-abi
+   ```
 
 1. Get the increment id (nonce) of your account:
 
