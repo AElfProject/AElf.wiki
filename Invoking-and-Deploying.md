@@ -71,7 +71,7 @@ The following are the steps to deploy your contract:
    ```
 
    Where:
-   - `contractname`: the name of the dll that should be located in \<root>/contracts/
+   - `contractname`: the name of the dll that should be located in `<root>/contracts` (see [here](Build-and-Configure#configure))
    - `incr`: the current increment id (nonce) of the your address
    - `from`: the address of your account sending the transaction
 
