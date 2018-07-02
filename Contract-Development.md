@@ -122,4 +122,4 @@ The SDK provides a few API functions for the smart contract to interact with the
 1. `Api.GetPreviousBlockHash()` for getting the id of the previous block
 1. `Api.GetContractOwner()` for getting the owner of the current contract (whose initial value will be the creator)
 1. `Api.Call(Hash targetAddress, string methodName, params object[] args)` for making inline message call to another contract
-1. `Api.GetCallResult<T>()` for retrieving the result of the inline message call
+1. `Api.GetCallResult<T>()` for retrieving the returned value of the inline message call
