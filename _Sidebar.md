@@ -5,4 +5,4 @@
   * [Private chain](https://github.com/AElfProject/AElf/wiki/private-test-net)
   * Smart Contract
     * [Development](https://github.com/AElfProject/AElf/wiki/Contract-Development)
-    * [Deploying](https://github.com/AElfProject/AElf/wiki/Deploying-Contract)
+    * [Invoking and Deploying](https://github.com/AElfProject/AElf/wiki/Invoking-Deploying)
