@@ -27,10 +27,11 @@ The following steps will walk you through the common procedure for setting up th
       If this successfully completes, you should see `0 Error(s)`. You will see some warnings but that’s normal and you can safely ignore them.
 
 2. Make sure that the `<ConfigFolder>` exists on the machine:
-  **Mac/Linux:**
-  ```/Users/<user>/.local/share/aelf```
-  **Windows:**
-  ```C:\Users\<user>\AppData\Local\aelf```
+
+    **Mac/Linux:**
+    ```/Users/<user>/.local/share/aelf```
+    **Windows:**
+    ```C:\Users\<user>\AppData\Local\aelf```
 
     > *Note: Repalce `<user>` with your username on the machine. In the rest of this document this folder will be referred to as the **\<root>** folder.*
 
