@@ -33,7 +33,7 @@ In order to test our software you need to install the .net core runtime. If you 
     **Windows:**
     ```C:\Users\<user>\AppData\Local\aelf```
 
-    > *Note: Repalce `<user>` with your username on the machine. In the rest of this document this folder will be referred to as the **\<root>** folder.*
+    > *Note: Repalce **`<user>`** with your username on the machine. In the rest of this document this folder will be referred to as the **`<root>`** folder.*
 
 2. Create folders for config files
     * Create a `cotnracts` folder
