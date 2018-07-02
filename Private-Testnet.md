@@ -114,5 +114,7 @@ Run aelf CLI and launcher via docker, below are detail steps:
    * connect_chain
    * load_contract_abi
  
-1. Open another command shell to run docker_launcher.sh script to start node service.
-   command: ./aelf-node.sh <account> <port>
+1. Open another command shell to run `aelf-node.sh` script to start node service.
+    ```bash
+    ./aelf-node.sh <account> <port>
+    ```
