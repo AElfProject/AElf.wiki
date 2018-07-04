@@ -7,7 +7,7 @@ dotnet AElf.Launcher.dll [options] [arguments...]
 
 --rpc.port            The port that the RPC server
 --rpc.host            The port that the RPC server
---rpc.disable         Starts the node without exposing the RPC interface, default false
+--rpc.disable         Starts the node without exposing the RPC interface
 
 --db.type             The type of database [redis/ssdb/keyvalue(in-memory)] 
 --db.host             The IP address of database
