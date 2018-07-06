@@ -81,11 +81,11 @@ Follow the steps to set up 3 block miner nodes:
 1. Start the miners in 3 separate terminals
 
     ```bash
-    dotnet run --no-build --project AElf.Kernel/AElf.Kernel.csproj --host 127.0.0.1 --port 6800 -n true -m true --nodeaccount <address1>
+    dotnet run --no-build --project AElf.Kernel/AElf.Launcher.csproj --host 127.0.0.1 --port 6800 -n true -m true --nodeaccount <address1>
     ```
 
     ```bash
-    dotnet run --no-build --project AElf.Kernel/AElf.Kernel.csproj --host 127.0.0.1 --port 6801 -m true --nodeaccount <address2>
+    dotnet run --no-build --project AElf.Kernel/AElf.Launcher.csproj --host 127.0.0.1 --port 6801 -m true --nodeaccount <address2>
     ```
 
     ```bash
