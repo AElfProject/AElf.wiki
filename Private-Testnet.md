@@ -196,7 +196,7 @@ Run aelf CLI and launcher via docker, below are detail steps:
 ```
 - IsParallelEnable: Whether launch AElf in parallel mode or not, this option must set to true in cluster mode.
 
- 2. Start up the testnet node with the steps in section [Priavte Standalone Node](Private-Testnet#Private-Standalone-Node) or [Private Network (3 Nodes Local Network)](Private-Testnet#Private-Network-with-3-local-Nodes). You will see the welcome message from the seed node if the testnet node is start up correctt
+ 2. Start up the testnet node with the steps in section [Priavte Standalone Node](private-testnet#private-standalone-node) or [Private Network (3 Nodes Local Network)](Private-Testnet#private-network-with-3-local-nodes). You will see the welcome message from the seed node if the testnet node is start up correctt
 
 
 
