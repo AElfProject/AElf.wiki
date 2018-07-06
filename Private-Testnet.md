@@ -89,7 +89,7 @@ Follow the steps to set up 3 block miner nodes:
     ```
 
     ```bash
-    dotnet run --no-build --project AElf.Kernel/AElf.Kernel.csproj --host 127.0.0.1 --port 6802 -m true --nodeaccount <address3>
+    dotnet run --no-build --project AElf.Kernel/AElf.Launcher.csproj --host 127.0.0.1 --port 6802 -m true --nodeaccount <address3>
     ```
     The first miner has an additional argument `-n true` which suggests it starts a new chain. All 3 miners have different values for `--port` and `--nodeaccount`.
 
