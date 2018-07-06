@@ -2,7 +2,7 @@
 
 ### Docker Setup
 
-> ***Note:** Before use docker method, you should install docker software first.*
+> **Note:** Before use docker method, you should install docker software first.
 
 1. Create an account using `AElf.CLI`
 
@@ -62,7 +62,7 @@ Follow the steps to set up 3 block miner nodes:
     * Type command `account new` in `AElf.CLI` console, when prompted type the password for key pair encryption. Do this for 3 times so that you have one account for each miner.
 
       You can use the command `account list` to check if the key pairs were successfully created.
-1. Create the miners configuration file in `<root>/config/minerinfo` and put the generated account addresses in the following JSON format: 
+1. Create the miners configuration file in `<root>/config/minerinfo` and put the generated account addresses in the following JSON format:
     ```json
     {
       "producers":{
@@ -98,7 +98,8 @@ Now you should have 3 nodes running the DPoS consensus protocol, all 3 consoles 
 
 ### Docker Setup
 
-> ***Note:** Before use docker method, you should install docker software first.*
+> **Note:** Before use docker method, you should install docker software first.
+
 Run aelf CLI and launcher via docker, below are detail steps:
 
 1. Download the docker scripts file from our [repository](https://github.com/AElfProject/AElf/tree/dev/scripts).
@@ -108,15 +109,90 @@ Run aelf CLI and launcher via docker, below are detail steps:
    ```bash
    ./aelf-cli.sh <port>
    ```
-   
+
 1. Run cli commands after aelf command line ready, command like below:
    * account new
    * account list
    * account unlock <account> notimeout
    * connect_chain
    * load_contract_abi
- 
+
 1. Open another command shell to run `aelf-node.sh` script to start node service.
     ```bash
     ./aelf-node.sh <account> <port>
     ```
+
+## Private cluster BP
+
+> **Note:** Before set up cluster BP, you should follow the steps in [Build-and-Configure](Build-and-Configure) to build aelf project and create config folder on each node in the cluster.
+
+### 1. Deploy worker node
+
+ 1. Modify the content of the "ActorConfig.json" in the `<aelf project>/AElf.Kernel/Concurrency/Config` folder in your own need, Then copy them to aelf config folder for this node. The contents of these files are described as following examples:
+
+   **ActorConfig.json**:
+   ```JSON
+    {
+      "HostName": "127.0.0.1",
+      "Port": 0,
+      "Seeds": [
+        {
+          "HostName": "127.0.0.1",
+          "Port": 32551
+        },
+        {
+          "HostName": "127.0.0.1",
+          "Port": 32552
+        }
+      ]
+    }
+   ```
+   - HostName : IP of this node
+   - Port : port of this node
+   - ConcurrencyLevel : maximum concurrency level, i.e. maximum number of parallel groups that will be produced by grouping module. Can be seen as maximum number of the actors will be in use.
+   - Seeds: the seed nodes info of cluster, **this option must contain the info of the first worker node you will start up**, we suggest at least set two seed node.
+
+ 2. Start up the worker nodes with following command:
+   ```bash
+   dotnet AElf.Concurrency.Worker.dll --db.type <database type> --db.host <database ip> --db.port <database port>
+   ```
+   > you can choose one of the following databases: **redis**, **ssdb**
+
+ 3. Repeat above two steps to all the nodes. You will see the welcome messages from the seed node once the node join the cluster successfully.
+
+### 2. Deploy testnet node in cluster mode
+ 1. Modify the content of the "ActorConfig.json" and "ParallelConfig.json" in the `<aelf project>/AElf.Kernel/Concurrency/Config` folder in your own need, Then copy them to config folder for this testnet node.The contents of these files are described as following examples:
+
+   **ActorConfig.json**:
+   ```JSON
+    {
+      "IsCluster": true,
+      "HostName": "127.0.0.1",
+      "Port": 0,
+      "ConcurrencyLevel": 8,
+      "Seeds": [
+        {
+          "HostName": "127.0.0.1",
+          "Port": 32551
+        },
+        {
+          "HostName": "127.0.0.1",
+          "Port": 32552
+        }
+      ]
+    }
+   ```
+   - IsCluster: whether the node works in cluster mode or not.
+   - HostName : IP of this node
+   - Port : port of this node
+   - ConcurrencyLevel : maximum concurrency level, i.e. maximum number of parallel groups that will be produced by grouping module. Can be seen as maximum number of the actors will be in use. Suggest to set this option to a number that slightly larger that the total number of cpu cores in cluster.
+   - Seeds: the seed nodes info of cluster, **this option must contain the info of the first worker node you will start up**, we suggest at least set two seed node.
+
+    **ParallelConfig.json**  
+    ```JSON
+    {
+       "IsParallelEnable": true
+    }
+    ```
+    - IsParallelEnable: Whether launch AElf in parallel mode or not, this option must set to true in cluster mode.
+ 2. Start up the testnet node with the steps in section [Priavte Standalone Node](Private-Testnet#Private-Standalone-Node) or [Private Network (3 Nodes Local Network)](Private-Testnet#Private-Network-with-3-local-Nodes). You will see the welcome message from the seed node if the testnet node is start up correctt
