@@ -188,11 +188,15 @@ Run aelf CLI and launcher via docker, below are detail steps:
    - ConcurrencyLevel : maximum concurrency level, i.e. maximum number of parallel groups that will be produced by grouping module. Can be seen as maximum number of the actors will be in use. Suggest to set this option to a number that slightly larger that the total number of cpu cores in cluster.
    - Seeds: the seed nodes info of cluster, **this option must contain the info of the first worker node you will start up**, we suggest at least set two seed node.
 
-    **ParallelConfig.json**  
-    ```JSON
-    {
-       "IsParallelEnable": true
-    }
-    ```
-    - IsParallelEnable: Whether launch AElf in parallel mode or not, this option must set to true in cluster mode.
+**ParallelConfig.json**
+```JSON
+{
+    "IsParallelEnable": true
+}
+```
+- IsParallelEnable: Whether launch AElf in parallel mode or not, this option must set to true in cluster mode.
+
  2. Start up the testnet node with the steps in section [Priavte Standalone Node](Private-Testnet#Private-Standalone-Node) or [Private Network (3 Nodes Local Network)](Private-Testnet#Private-Network-with-3-local-Nodes). You will see the welcome message from the seed node if the testnet node is start up correctt
+
+
+
