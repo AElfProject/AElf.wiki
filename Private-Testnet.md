@@ -1,4 +1,4 @@
-## Private Standalone Node
+## Private Standalone Node <a name="private-standalone-node"></a>
 
 ### Docker Setup
 
@@ -48,7 +48,7 @@ The following video gives you a visual guide on how to set up the account and no
 
 1. Running the node [03:52 - 06:02]
 
-## Private Network (3 Nodes Local Network)
+## Private Network (3 Nodes Local Network) <a name="private-network-with-3-local-nodes"></a>
 
 ### Manual Setup
 This section guides you through the steps for creating your local testnet. You need to have built the software, if you heven't done so, please see [here](Build-and-Configure).
@@ -196,7 +196,7 @@ Run aelf CLI and launcher via docker, below are detail steps:
 ```
 - IsParallelEnable: Whether launch AElf in parallel mode or not, this option must set to true in cluster mode.
 
- 2. Start up the testnet node with the steps in section [Priavte Standalone Node](private-testnet#private-standalone-node) or [Private Network (3 Nodes Local Network)](Private-Testnet#private-network-with-3-local-nodes). You will see the welcome message from the seed node if the testnet node is start up correctt
+ 2. Start up the testnet node with the steps in section [Priavte Standalone Node](#private-standalone-node) or [Private Network (3 Nodes Local Network)](#private-network-with-3-local-nodes). You will see the welcome message from the seed node if the testnet node is start up correctt
 
 
 
