@@ -83,17 +83,19 @@ Follow the steps to set up 3 block miner nodes:
 1. Start the miners in 3 separate terminals
 
     ```bash
-    dotnet run --no-build --project AElf.Kernel/AElf.Launcher.csproj --host 127.0.0.1 --port 6800 -n true -m true --nodeaccount <address1>
+    dotnet run --no-build --project AElf.Kernel/AElf.Launcher.csproj --chain.new true --mine.enable true --dpos.generator true --node.host 127.0.0.1 --node.port 6800 --node.account <address1> --db.type keyvalue
     ```
 
     ```bash
-    dotnet run --no-build --project AElf.Kernel/AElf.Launcher.csproj --host 127.0.0.1 --port 6801 -m true --nodeaccount <address2>
+    dotnet run --no-build --project AElf.Kernel/AElf.Launcher.csproj --mine.enable true --node.host 127.0.0.1 --node.port 6801 --node.account <address2> --db.type keyvalue
     ```
 
     ```bash
-    dotnet run --no-build --project AElf.Kernel/AElf.Launcher.csproj --host 127.0.0.1 --port 6802 -m true --nodeaccount <address3>
+    dotnet run --no-build --project AElf.Kernel/AElf.Launcher.csproj --mine.enable true --node.host 127.0.0.1 --node.port 6802 --node.account <address3> --db.type keyvalue
     ```
-    The first miner has an additional argument `-n true` which suggests it starts a new chain. All 3 miners have different values for `--port` and `--nodeaccount`.
+    > The first miner has an additional argument `-chain.new true` which suggests it starts a new chain. All 3 miners have different values for `--port` and `--nodeaccount`.
+
+    > Note that the address in the node.account option is in Hex format
 
 Now you should have 3 nodes running the DPoS consensus protocol, all 3 consoles should be printing DPoS information.
 
@@ -136,7 +138,7 @@ Run aelf CLI and launcher via docker, below are detail steps:
    ```JSON
     {
       "HostName": "127.0.0.1",
-      "Port": 0,
+      "Port": 32551,
       "Seeds": [
         {
           "HostName": "127.0.0.1",
@@ -150,7 +152,7 @@ Run aelf CLI and launcher via docker, below are detail steps:
     }
    ```
    - HostName : IP of this node
-   - Port : port of this node
+   - Port : port of this worker node
    - ConcurrencyLevel : maximum concurrency level, i.e. maximum number of parallel groups that will be produced by grouping module. Can be seen as maximum number of the actors will be in use.
    - Seeds: the seed nodes info of cluster, **this option must contain the info of the first worker node you will start up**, we suggest at least set two seed node.
 
@@ -186,7 +188,7 @@ Run aelf CLI and launcher via docker, below are detail steps:
    ```
    - IsCluster: whether the node works in cluster mode or not.
    - HostName : IP of this node
-   - Port : port of this node
+   - Port : port of this node, will be assigned by system if set to 0
    - ConcurrencyLevel : maximum concurrency level, i.e. maximum number of parallel groups that will be produced by grouping module. Can be seen as maximum number of the actors will be in use. Suggest to set this option to a number that slightly larger that the total number of cpu cores in cluster.
    - Seeds: the seed nodes info of cluster, **this option must contain the info of the first worker node you will start up**, we suggest at least set two seed node.
 
@@ -198,7 +200,11 @@ Run aelf CLI and launcher via docker, below are detail steps:
 ```
 - IsParallelEnable: Whether launch AElf in parallel mode or not, this option must set to true in cluster mode.
 
- 2. Start up the testnet node with the steps in section [Priavte Standalone Node](#private-standalone-node) or [Private Network (3 Nodes Local Network)](#private-network-with-3-local-nodes). You will see the welcome message from the seed node if the testnet node is start up correctt
+ 2. Start up the testnet node with the steps in section [Priavte Standalone Node](#private-standalone-node) or [Private Network (3 Nodes Local Network)](#private-network-with-3-local-nodes) along with following additional options when starting up the launcher:
+ - the corresponding database options
+ - bootnode options, e.g., ``--bootnodes <addr1>:<port1> <addr2>:<port2>`` for node ``<addr0>:<port0>`` when starting up a network with 3 nodes ``<addr0>:<port0>``, ``<addr1>:<port1>``, ``<addr2>:<port2>``. 
+
+You will see the welcome message from the seed node if the testnet node has started up correctly
 
 
 
