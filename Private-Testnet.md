@@ -1,4 +1,5 @@
-## Private Standalone Node <a name="private-standalone-node"></a>
+<a name="private-standalone-node"></a>
+## Private Standalone Node 
 
 ### Docker Setup
 
@@ -48,7 +49,8 @@ The following video gives you a visual guide on how to set up the account and no
 
 1. Running the node [03:52 - 06:02]
 
-## Private Network (3 Nodes Local Network) <a name="private-network-with-3-local-nodes"></a>
+<a name="private-network-with-3-local-nodes"></a>
+## Private Network (3 Nodes Local Network) 
 
 ### Manual Setup
 This section guides you through the steps for creating your local testnet. You need to have built the software, if you heven't done so, please see [here](Build-and-Configure).
