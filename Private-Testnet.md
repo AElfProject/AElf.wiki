@@ -83,15 +83,15 @@ Follow the steps to set up 3 block miner nodes:
 1. Start the miners in 3 separate terminals
 
     ```bash
-    dotnet run --no-build --project AElf.Kernel/AElf.Launcher.csproj --chain.new true --mine.enable true --dpos.generator true --node.host 127.0.0.1 --node.port 6800 --node.account <address1> --db.type keyvalue
+    dotnet run --no-build --project AElf.Launcher/AElf.Launcher.csproj --chain.new true --mine.enable true --dpos.generator true --node.host 127.0.0.1 --node.port 6800 --node.account <address1> --db.type keyvalue
     ```
 
     ```bash
-    dotnet run --no-build --project AElf.Kernel/AElf.Launcher.csproj --mine.enable true --node.host 127.0.0.1 --node.port 6801 --node.account <address2> --db.type keyvalue
+    dotnet run --no-build --project AElf.Launcher/AElf.Launcher.csproj --mine.enable true --node.host 127.0.0.1 --node.port 6801 --node.account <address2> --db.type keyvalue
     ```
 
     ```bash
-    dotnet run --no-build --project AElf.Kernel/AElf.Launcher.csproj --mine.enable true --node.host 127.0.0.1 --node.port 6802 --node.account <address3> --db.type keyvalue
+    dotnet run --no-build --project AElf.Launcher/AElf.Launcher.csproj --mine.enable true --node.host 127.0.0.1 --node.port 6802 --node.account <address3> --db.type keyvalue
     ```
     > The first miner has an additional argument `-chain.new true` which suggests it starts a new chain. All 3 miners have different values for `--port` and `--nodeaccount`.
 
