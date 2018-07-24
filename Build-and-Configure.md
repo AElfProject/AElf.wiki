@@ -40,7 +40,7 @@ In order to test our software you need to install the .net core runtime. If you 
       ```bash
       mkdir <root>/contracts
       ```
-    * Create a `minersinfo` file
+    * Create a `miners.json` file
       ```bash
-      touch <root>/config/minersinfo
+      touch <root>/config/miners.json
       ```
