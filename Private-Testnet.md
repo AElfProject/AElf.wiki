@@ -64,7 +64,7 @@ Follow the steps to set up 3 block miner nodes:
     * Type command `account new` in `AElf.CLI` console, when prompted type the password for key pair encryption. Do this for 3 times so that you have one account for each miner.
 
       You can use the command `account list` to check if the key pairs were successfully created.
-1. Create the miners configuration file in `<root>/config/minerinfo` and put the generated account addresses in the following JSON format:
+1. Create the miners configuration file in `<root>/config/miner.json` and put the generated account addresses in the following JSON format:
     ```json
     {
       "producers":{
