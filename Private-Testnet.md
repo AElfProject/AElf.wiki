@@ -13,7 +13,7 @@
 
 2. Setup your account as producers
 
-   Put your account address in the minersinfo config (`/tmp/aelf/config/minersinfo`) like:
+   Put your account address in the minersinfo config (`/tmp/aelf/config/miners.json`) like:
 
     ```json
     {
@@ -134,7 +134,7 @@ Run aelf CLI and launcher via docker, below are detail steps:
 
  1. Modify the content of the "ActorConfig.json" in the `<aelf project>/AElf.Kernel/Concurrency/Config` folder in your own need, Then copy them to aelf config folder for this node. The contents of these files are described as following examples:
 
-   **ActorConfig.json**:
+   **actor.json**:
    ```JSON
     {
       "HostName": "127.0.0.1",
@@ -167,7 +167,7 @@ Run aelf CLI and launcher via docker, below are detail steps:
 ### 2. Deploy testnet node in cluster mode
  1. Modify the content of the "ActorConfig.json" and "ParallelConfig.json" in the `<aelf project>/AElf.Kernel/Concurrency/Config` folder in your own need, Then copy them to config folder for this testnet node.The contents of these files are described as following examples:
 
-   **ActorConfig.json**:
+   **actor.json**:
    ```JSON
     {
       "IsCluster": true,
@@ -192,7 +192,7 @@ Run aelf CLI and launcher via docker, below are detail steps:
    - ConcurrencyLevel : maximum concurrency level, i.e. maximum number of parallel groups that will be produced by grouping module. Can be seen as maximum number of the actors will be in use. Suggest to set this option to a number that slightly larger that the total number of cpu cores in cluster.
    - Seeds: the seed nodes info of cluster, **this option must contain the info of the first worker node you will start up**, we suggest at least set two seed node.
 
-**ParallelConfig.json**
+**parallel.json**
 ```JSON
 {
     "IsParallelEnable": true
