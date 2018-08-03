@@ -8,3 +8,4 @@
   * Smart Contract
     * [Development](https://github.com/AElfProject/AElf/wiki/Contract-Development)
     * [Invoking and Deploying](https://github.com/AElfProject/AElf/wiki/Invoking-and-Deploying)
+  * [JSON RPC](https://github.com/AElfProject/AElf/wiki/JSON-RPC)
