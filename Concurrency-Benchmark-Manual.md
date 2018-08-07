@@ -1,6 +1,9 @@
 # General configuration
+## Overall
+ * The recommended operating system is Ubuntu Server 16.04, it's also the official env
+
 ## Dependence
-* Protoc
+* Protobuf
   * Install from: https://github.com/google/protobuf/releases (AELf used version is v3.6.0)
 * Redis
   * Install from: https://redis.io/download
@@ -27,7 +30,6 @@
     ```
     C:\Users\<user>\AppData\Local\ aelf \config
     ```
-  * Note: The official benchmark run on Ubuntu server 16.04
 
 ## Database setup
   * Extract the default database configuration file from the code directory (aelf/config/database.json), copy to configuration file directory and modify appropriately:
@@ -163,4 +165,3 @@
       --grouprange range
       --repeattime time
       ```
-
