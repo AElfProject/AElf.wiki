@@ -10,4 +10,4 @@
     * [Invoking and Deploying](https://github.com/AElfProject/AElf/wiki/Invoking-and-Deploying)
   * [JSON RPC](https://github.com/AElfProject/AElf/wiki/JSON-RPC)
   * Others
-    * [Concurrency Benchmark](https://github.com/AElfProject/AElf/wiki/Concurrency-Benchmark)
+    * [Concurrency Benchmark Manual](https://github.com/AElfProject/AElf/wiki/Concurrency-Benchmark-Manual)
