@@ -165,3 +165,7 @@
       --grouprange range
       --repeattime time
       ```
+
+
+## Notes
+  * The above is a configuration example, just to explain how to run the benchmark. Benchmark parameters can be determined according to the specific environment, for example: -n transaction count, --grouprange, the best practices is set the group count the same as your environment Actor count (Total actor count = Total worker count * WorkerCount set in actor.json)
