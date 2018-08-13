@@ -168,4 +168,4 @@
 
 
 ## Notes
-  * The above is a configuration example, just to explain how to run the benchmark. Benchmark parameters can be determined according to the specific environment, for example: -n transaction count, --grouprange, the best practices is set the group count the same as your environment Actor count (Total actor count = Total worker count * WorkerCount set in actor.json)
+  * The above is a configuration example, just to explain how to run the benchmark. Benchmark parameters can be determined according to the specific environment, for example: -n transaction count, --grouprange, the best practices is set the group count the same as your environment Actor count (Total actor count = Total worker count * actor count set in actor.json). eg. 5(server) * 4(worker count) * 16(actor count) = 320, the transaction count set 320000
