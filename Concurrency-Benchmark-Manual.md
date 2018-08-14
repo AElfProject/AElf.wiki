@@ -44,7 +44,7 @@ https://github.com/AElfProject/AElf/tree/benchmark
       "Port": 6379 
      }
     ```
-    Database type（memory：inmemory，Redis：redis，SSDB：ssdb)
+    "Type" is the database type, you can choose from the following values: "inmemory"，Redis: "redis"，SSDB: "ssdb".
 
 # Concurrency Benchmark
 ## Running benchmark program on Single server mode
