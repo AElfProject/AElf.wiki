@@ -26,13 +26,13 @@ https://github.com/AElfProject/AElf/tree/benchmark
     ```
 
 ## Configuration file directory
-  * mac/linux(replace user): 
+  * mac/linux (replace user): 
     ```
-    /Users/<user>/.local/share/ aelf /config
+    /Users/<user>/.local/share/aelf/config
     ```
-  * windows: “ ” (replace user)
+  * windows (replace user):
     ```
-    C:\Users\<user>\AppData\Local\ aelf \config
+    C:\Users\<user>\AppData\Local\aelf\config
     ```
 
 ## Database setup
