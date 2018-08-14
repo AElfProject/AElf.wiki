@@ -1,8 +1,7 @@
 # General configuration
-Because the main branch is undergoing development, some of the concurrency benchmark functions may be affected. It is recommended to use the following branches for testing:
+Because the main branch is under development, some of the concurrency benchmark functions may be affected. It is recommended to use the following branch for testing:
 
 https://github.com/AElfProject/AElf/tree/benchmark
-
 
 ## Overall
  * The recommended operating system is Ubuntu Server 16.04, it's also the official env
