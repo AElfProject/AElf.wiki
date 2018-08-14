@@ -6,7 +6,7 @@ https://github.com/AElfProject/AElf/tree/benchmark
 ## Overall
  * The recommended operating system is Ubuntu Server 16.04, it's also the official env
 
-## Dependence
+## Dependencies
 * Protobuf
   * Install from: https://github.com/google/protobuf/releases (AELf used version is v3.6.0)
 * Redis
