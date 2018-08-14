@@ -8,7 +8,7 @@ https://github.com/AElfProject/AElf/tree/benchmark
 
 ## Dependencies
 * Protobuf
-  * Install from: https://github.com/google/protobuf/releases (AELf used version is v3.6.0)
+  * Install from: https://github.com/google/protobuf/releases (AELf uses version is v3.6.0)
 * Redis
   * Install from: https://redis.io/download
 * twemproxy
