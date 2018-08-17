@@ -56,7 +56,7 @@ https://github.com/AElfProject/AElf/tree/benchmark
       "HostName": "127.0.0.1",
       "Port": 0,
       // Define the quantity of the grouped transactions under worker, recommended to have the same value as the native CPU core
-      "WorkerCount": 8,
+      "ActorCount": 8, // Note: In the old version this key is WorkerCount
       // Run Benchmark program
       "Benchmark":true,
       // Maximum value of grouped transactions, >= WorkerCount
@@ -102,7 +102,7 @@ https://github.com/AElfProject/AElf/tree/benchmark
         // Worker port
         "Port": 32551,
         // Define the quantity of the grouped transactions under worker, recommended to have the same value as the native CPU core
-        "WorkerCount": 8,
+        "ActorCount": 8,
         // Run Benchmark program
         "Benchmark":true,
         // Maximum value of grouped transactions, >= WorkerCount*Worker 
@@ -142,7 +142,7 @@ https://github.com/AElfProject/AElf/tree/benchmark
           // Worker port
           "Port": 32551,
           // Define the quantity of the grouped transactions under worker, value equal to Worker
-          "WorkerCount": 8,
+          "ActorCount": 8,
           // Run Benchmark program
           "Benchmark":true,
           // Maximum value of grouped transactions, >= WorkerCount*Worker 
