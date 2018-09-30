@@ -115,4 +115,51 @@
         ]
       }
     ```
-
+2. Remove side chain(require k8s)
+    * url:/api/sidechain/{chainId}
+    * method:DELETE
+    * response:
+    ```
+    {
+      "code": 0,
+      "msg": "string"
+    }
+    ```
+### Launcher
+1. Get the state of all launcher(require k8s)
+    * url:/api/launcher/list/{chainId}
+    * method:GET
+    * response:
+    ```
+      {
+        "code": 0,
+        "msg": "string",
+        "data": [
+          {
+            "nameSpace": "string",
+            "name": "string",
+            "status": "string",
+            "createTime": "2018-09-27T08:39:51.213Z"
+          }
+        ]
+      }
+    ```
+### Lighthouse
+1. Get the state of all lighthouse(require k8s)
+    * url:/api/lighthouse/list/{chainId}
+    * method:GET
+    * response:
+    ```
+      {
+        "code": 0,
+        "msg": "string",
+        "data": [
+          {
+            "nameSpace": "string",
+            "name": "string",
+            "status": "string",
+            "createTime": "2018-09-27T08:39:51.213Z"
+          }
+        ]
+      }
+    ```
