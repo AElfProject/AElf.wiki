@@ -10,11 +10,11 @@
     * [Invoking and Deploying](https://github.com/AElfProject/AElf/wiki/Invoking-and-Deploying)
   * [JSON RPC](https://github.com/AElfProject/AElf/wiki/JSON-RPC)
   * SideChain
-        * [Create](https://github.com/AElfProject/AElf/wiki/SideChain-Create)
-        * [Verify](https://github.com/AElfProject/AElf/wiki/SideChain-Verify)
+    * [Create](https://github.com/AElfProject/AElf/wiki/SideChain-Create)
+    * [Verify](https://github.com/AElfProject/AElf/wiki/SideChain-Verify)
   * Cluster
     * Monitor
-        * [Deploy](https://github.com/AElfProject/AElf/wiki/Cluster-Monitor-Deploy)
-        * [Api](https://github.com/AElfProject/AElf/wiki/Cluster-Monitor-Api)
+      * [Deploy](https://github.com/AElfProject/AElf/wiki/Cluster-Monitor-Deploy)
+      * [Api](https://github.com/AElfProject/AElf/wiki/Cluster-Monitor-Api)
   * Others
     * [Concurrency Benchmark Manual](https://github.com/AElfProject/AElf/wiki/Concurrency-Benchmark-Manual)
