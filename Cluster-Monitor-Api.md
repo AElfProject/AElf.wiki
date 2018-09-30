@@ -183,3 +183,78 @@
         ]
       }
     ```
+### Actor
+1. Get the state of all actor
+    * url:/api/actor/state/{chainId}
+    * method:GET
+    * response:
+    ```
+      {
+        "code": 0,
+        "msg": "string",
+        "data": [
+          {
+            "roles": "string",
+            "address": "string",
+            "status": "string",
+            "reachable": true,
+            "clusterLeader": true,
+            "roleLeader": true
+          }
+        ]
+      }
+    ```
+### Network
+1. Get the infomation of peers
+    * url:/api/network/peers/{chainId}
+    * method:GET
+    * response:
+    ```
+      {
+        "code": 0,
+        "msg": "string",
+        "data": {
+          "auth": 0,
+          "peers": [
+            {
+              "address": {
+                "ipAddress": "string",
+                "port": 0
+              },
+              "isBp": true
+            }
+          ]
+        }
+      }
+    ```
+2. Get the state of network pool
+    * url:/api/network/pool/{chainId}
+    * method:GET
+    * response:
+    ```
+      {
+        "code": 0,
+        "msg": "string",
+        "data": {
+          "requestPoolSize": 0,
+          "receivePoolSize": 0
+        }
+      }
+    ```
+3. Get the state history of network pool
+    * url:/api/network/poolstatehistory/{chainId}
+    * method:GET
+    * response:
+    ```
+      {
+        "code": 0,
+        "msg": "string",
+        "data": [
+          {
+            "time": "2018-09-27T08:57:43.147Z",
+            "requestPoolSize": 0,
+            "receivePoolSize": 0
+          }
+        ]
+      }
+    ```
