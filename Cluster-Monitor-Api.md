@@ -258,3 +258,26 @@
         ]
       }
     ```
+### Node
+1. Is the node alive
+   * url:/api/node/isalive/{chainId}
+   * method:GET
+   * response:
+   ```
+     {
+       "code": 0,
+       "msg": "string",
+       "data": true
+     }
+   ```
+2. Is the node forked
+    * url:/api/node/isforked/{chainId}
+    * method:GET
+    * response:
+    ```
+      {
+        "code": 0,
+        "msg": "string",
+        "data": true
+      }
+    ```
