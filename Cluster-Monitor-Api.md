@@ -3,7 +3,7 @@
     * url:/api/chain/list
     * method:GET
     * response:  
-```
+    ```
       {
         "code": 0, 
         "msg": "string",
@@ -15,12 +15,12 @@
           }
         ]
       }
-```
+    ```
 2. Deploy main chain(require k8s)
     * url:/api/chain
     * method:POST
     * parameters:
-```
+    ```
       {
         "accountPassword": "string",
         "miners": [
@@ -45,9 +45,9 @@
           ]
         }
       }
-```
+    ```
     * response:
-```
+    ```
       {
         "code": 0,
         "msg": "string",
@@ -59,4 +59,4 @@
           }
         ]
       }
-```
+    ```
