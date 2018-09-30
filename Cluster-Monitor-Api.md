@@ -163,3 +163,23 @@
         ]
       }
     ```
+### Worker
+1. Get the state of all worker(require k8s)
+    * url:/api/worker/list/{chainId}
+    * method:GET
+    * response:
+    ```
+      {
+        "code": 0,
+        "msg": "string",
+        "data": [
+          {
+            "nameSpace": "string",
+            "name": "string",
+            "actorCount": 0,
+            "status": "string",
+            "createTime": "2018-09-27T08:39:51.213Z"
+          }
+        ]
+      }
+    ```
