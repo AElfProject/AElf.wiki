@@ -3,17 +3,60 @@
     * url:/api/chain/list
     * method:GET
     * response:  
-          ```
+```
+      {
+        "code": 0, 
+        "msg": "string",
+        "data": [
           {
-            "code": 0, 
-            "msg": "string",
-            "data": [
-              {
-                "chainId": "string",
-                "status": "string",
-                "createTime": "2018-09-27T07:55:03.512Z"
-              }
-            ]
+            "chainId": "string",
+            "status": "string",
+            "createTime": "2018-09-27T07:55:03.512Z"
           }
-          ```
-
+        ]
+      }
+```
+2. Deploy main chain(require k8s)
+    * url:/api/chain
+    * method:POST
+    * parameters:
+```
+      {
+        "accountPassword": "string",
+        "miners": [
+          "string"
+        ],
+        "dbArg": {
+          "type": "string",
+          "port": 0
+        },
+        "lighthouseArg": {
+          "isCluster": true
+        },
+        "workArg": {
+          "workerCount": 0,
+          "actorCount": 0,
+          "concurrencyLevel": 0
+        },
+        "launcherArg": {
+          "isConsensusInfoGenerator": true,
+          "bootnodes": [
+            "string"
+          ]
+        }
+      }
+```
+    * response:
+```
+      {
+        "code": 0,
+        "msg": "string",
+        "data": [
+          {
+            "chainId": "string",
+            "status": "string",
+            "createTime": "2018-09-27T07:55:03.512Z"
+          }
+        ]
+      }
+```
