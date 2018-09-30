@@ -10,7 +10,7 @@
     * [Invoking and Deploying](https://github.com/AElfProject/AElf/wiki/Invoking-and-Deploying)
   * [JSON RPC](https://github.com/AElfProject/AElf/wiki/JSON-RPC)
   * Cluster
-    * [Monitor](https://github.com/AElfProject/AElf/wiki/Cluster-Monitor)
+    * [Monitor]
         * [Deploy](https://github.com/AElfProject/AElf/wiki/Cluster-Monitor-Deploy)
   * Others
     * [Concurrency Benchmark Manual](https://github.com/AElfProject/AElf/wiki/Concurrency-Benchmark-Manual)
