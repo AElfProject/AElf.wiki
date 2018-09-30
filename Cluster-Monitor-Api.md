@@ -281,3 +281,48 @@
         "data": true
       }
     ```
+3. Get the state history of node
+    * url:/api/node/statehistory/{chainId}
+    * method:GET
+    * response:
+    ```
+      {
+        "code": 0,
+        "msg": "string",
+        "data": [
+            {
+              "time": "2018-09-27T09:09:08.960Z",
+              "isAlive": true,
+              "isForked": true
+            }
+          ]
+      }
+    ```
+### Transaction
+1. Get the size of transaction pool
+   * url:/api/transaction/poolsize/{chainId}
+   * method:GET
+   * response:
+   ```
+     {
+       "code": 0,
+       "msg": "string",
+       "data": 0
+     }
+   ```
+2. Get the size history of transaction pool
+   * url:/api/transaction/poolsizehistory/{chainId}
+   * method:GET
+   * response:
+   ```
+     {
+       "code": 0,
+       "msg": "string",
+       "data": [
+         {
+           "time": "2018-09-27T09:14:59.186Z",
+           "size": 0
+         }
+       ]
+     }
+   ```
