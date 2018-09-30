@@ -28,7 +28,11 @@
      ```
 * Deploy management website
   1. Install InfluxDB
-  2. Set the monitor database config file(monitordatabase.json)  
+  2. Create database
+     ```
+     create database "<chainId>"
+     ```
+  3. Set the monitor database config file(monitordatabase.json)  
      Copy to configuration folder from the code directory and adjust the following configuration according to the local situation:
      ```
      {
@@ -40,7 +44,7 @@
        "Password": "root"
      }
      ```
-  3. Set the management config file(management.json)  
+  4. Set the management config file(management.json)  
      ```
      {
        //cluster management type:”k8s” or empty
@@ -53,13 +57,13 @@
        "MonitoringInterval":15
      }
      ```
-  4. If you enable authentication,you should set apikey config file(apikey.json)  
+  5. If you enable authentication,you should set apikey config file(apikey.json)  
      ```
      {
        "ChainKeys":{“<chainId>”:”<chainApiKey>”}
      }
      ```
-  5. Set the service url config file(serviceurl.json)  
+  6. Set the service url config file(serviceurl.json)  
      ```
      {
        "ServiceUrls":{
@@ -71,8 +75,9 @@
          }
        }
      }
-  6. Run management website  
+  7. Run management website  
      ```
      dotnet AElf.Management.Website.dll
      ```
   * Api help: http://0.0.0.0:9090/help
+  * We use Influxdb to store monitoring data, you can use third-party metrics dashboard  to display data, like grafana(https://github.com/grafana/grafana)。
