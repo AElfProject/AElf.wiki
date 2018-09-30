@@ -60,3 +60,59 @@
         ]
       }
     ```
+3. Remove main chain(require k8s)
+    * url:/api/chain/{chainId}
+    * method:DELETE
+    * response:
+    ```
+    {
+      "code": 0,
+      "msg": "string"
+    }
+    ```
+### SideChain
+1. Deploy side chain(require k8s)
+    * url:/api/sidechain/{chainId}
+    * method:POST
+    * parameters:
+    ```
+      {
+        "accountPassword": "string",
+        "miners": [
+          "string"
+        ],
+        "dbArg": {
+          "type": "string",
+          "port": 0
+        },
+        "lighthouseArg": {
+          "isCluster": true
+        },
+        "workArg": {
+          "workerCount": 0,
+          "actorCount": 0,
+          "concurrencyLevel": 0
+        },
+        "launcherArg": {
+          "isConsensusInfoGenerator": true,
+          "bootnodes": [
+            "string"
+          ]
+        }
+      }
+    ```
+    * response:
+    ```
+      {
+        "code": 0,
+        "msg": "string",
+        "data": [
+          {
+            "chainId": "string",
+            "status": "string",
+            "createTime": "2018-09-27T07:55:03.512Z"
+          }
+        ]
+      }
+    ```
+
