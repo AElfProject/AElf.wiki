@@ -51,7 +51,7 @@ sure you know well about how to start a AElf node. If not, please read [this](ht
     
     ***N<sub>a</sub>*** keeps certificates from ***N<sub>p</sub>*** .
 
-    ***N<sub>a</sub>*** keeps certificates from ***N<sub>p</sub>*** .
+    ***N<sub>b</sub>*** keeps certificates from ***N<sub>p</sub>*** .
 
 
 4. Configuration
