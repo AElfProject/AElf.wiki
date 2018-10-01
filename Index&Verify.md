@@ -38,7 +38,7 @@ sure you know well about how to start a `AElf` node. If not, please read [this](
         ```
         cert gen <chain_id> <IP>
         ``` 
-    which would return the generated file path. Prefix of generated file is <chain_id>. For example, in MacOS,
+    which would return the generated file path. Prefix of generated file is `<chain_id>`. For example, in MacOS,
     
     ```bash
     aelf> cert gen 0x32796e95ae7152aa7a554c181d3653c188fO2 192.168.199.136
