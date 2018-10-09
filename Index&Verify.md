@@ -38,7 +38,7 @@ sure you know well about how to start a `AElf` node. If not, please read [this](
         ```
         cert gen <chain_id> <IP>
         ``` 
-    which would return the generated file path. Prefix of generated file is `<chain_id>`. For example, in MacOS,
+    which would return the generated file path. Prefix of generated file is <chain_id>. For example, in MacOS,
     
     ```bash
     aelf> cert gen 0x32796e95ae7152aa7a554c181d3653c188fO2 192.168.199.136
@@ -264,34 +264,31 @@ sure you know well about how to start a `AElf` node. If not, please read [this](
     
    * Send verification transaction to ***N<sub>a</sub>***
    
-        Send transaction
     
-        ```
-        aelf> broadcast_tx {"from":"0x041081528a19e2250891b4156720130c13db","to":"0xd650f49ba29167ea87465dde58d30f33b8ef","method":"VerifyTransaction","params":["0x59270d5b23f6cae154baa82087197b4c3d080d21d0c0193cecb8ff023b26912b","0x0a220a20dbd383779a29f98b67b930e6ec86923bdba0c1610e45a378c2b675567a13fd160a220a2040ceacbf3ad5e4b60ceea078d4e73bede25a679b0ff40feb727ca269aef7ef770a220a205d89730aec6cd74c8d1338255628925f58ac44dfcd98d76ca70c62b5b3c24c2b","6"]}
-        ```
-        
-        Get transaction result
-        
-        ```
-        aelf> get_tx_result 0x941f9a36eaa5d5df6aa64b20f05671b95cd8facc9a6c1867449538dd28619396
-        {
-          "tx_s": "Executed",
-          "tx_status": "Mined",
-          "tx_info": {
-            "TxId": "0x941f9a36eaa5d5df6aa64b20f05671b95cd8facc9a6c1867449538dd28619396",
-            "From": "0x041081528a19e2250891b4156720130c13db",
-            "To": "0xd650f49ba29167ea87465dde58d30f33b8ef",
-            "RefBlockNumber": 10,
-            "RefBlockPrefix": "0x05c26938",
-            "Method": "VerifyTransaction",
-            "params": "0x59270d5b23f6cae154baa82087197b4c3d080d21d0c0193cecb8ff023b26912b, 0x0a220a20dbd383779a29f98b67b930e6ec86923bdba0c1610e45a378c2b675567a13fd160a220a2040ceacbf3ad5e4b60ceea078d4e73bede25a679b0ff40feb727ca269aef7ef770a220a205d89730aec6cd74c8d1338255628925f58ac44dfcd98d76ca70c62b5b3c24c2b, 6"
-          },
-          "block_number": 11,
-          "block_hash": "0x74c1e4a7aee8c287416d2f2ee6cab8459ca598bd35b37e036dcb7926c03405b8",
-          "return": "0x01"
-        }
-        ```    
+      ```
+      aelf> broadcast_tx {"from":"0x041081528a19e2250891b4156720130c13db","to":"0xd650f49ba29167ea87465dde58d30f33b8ef","method":"VerifyTransaction","params":["0x59270d5b23f6cae154baa82087197b4c3d080d21d0c0193cecb8ff023b26912b","0x0a220a20dbd383779a29f98b67b930e6ec86923bdba0c1610e45a378c2b675567a13fd160a220a2040ceacbf3ad5e4b60ceea078d4e73bede25a679b0ff40feb727ca269aef7ef770a220a205d89730aec6cd74c8d1338255628925f58ac44dfcd98d76ca70c62b5b3c24c2b","6"]}
+      ```
+      
+   * Get transaction result
+      
+      ```
+      aelf> get_tx_result 0x941f9a36eaa5d5df6aa64b20f05671b95cd8facc9a6c1867449538dd28619396
+      {
+        "tx_s": "Executed",
+        "tx_status": "Mined",
+        "tx_info": {
+          "TxId": "0x941f9a36eaa5d5df6aa64b20f05671b95cd8facc9a6c1867449538dd28619396",
+          "From": "0x041081528a19e2250891b4156720130c13db",
+          "To": "0xd650f49ba29167ea87465dde58d30f33b8ef",
+          "RefBlockNumber": 10,
+          "RefBlockPrefix": "0x05c26938",
+          "Method": "VerifyTransaction",
+          "params": "0x59270d5b23f6cae154baa82087197b4c3d080d21d0c0193cecb8ff023b26912b, 0x0a220a20dbd383779a29f98b67b930e6ec86923bdba0c1610e45a378c2b675567a13fd160a220a2040ceacbf3ad5e4b60ceea078d4e73bede25a679b0ff40feb727ca269aef7ef770a220a205d89730aec6cd74c8d1338255628925f58ac44dfcd98d76ca70c62b5b3c24c2b, 6"
+        },
+        "block_number": 11,
+        "block_hash": "0x74c1e4a7aee8c287416d2f2ee6cab8459ca598bd35b37e036dcb7926c03405b8",
+        "return": "0x01"
+      }
+      ```    
     
-        It means the verification succeed if returns `0x01`. 
-
-
+      It means the verification succeed if returns `0x01`.
