@@ -3,7 +3,7 @@
 This is an initial tutorial for cross chain indexing and transaction verification. Before it was started, please make 
 sure you know well about how to start a `AElf` node. If not, please read [this](https://github.com/AElfProject/AElf/wiki/Build-and-Configure) for reference. It is recommended to use the following branch for testing:
 
-https://github.com/AElfProject/AElf/feature-sidechain-indexing
+https://github.com/AElfProject/AElf/tree/feature-sidechain-indexing
 
 ## What you need
 
