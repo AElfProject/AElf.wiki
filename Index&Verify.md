@@ -66,7 +66,7 @@ https://github.com/AElfProject/AElf/tree/feature-sidechain-indexing
     {
       "LocalSideChainServerPort":"50052",
       "LocalParentChainServerPort":"50053",
-      "Client":true,
+      "ClientToParentChain":true,
       "LocalServerIP":"192.168.199.136",
       "WaitingIntervalInMillisecond":10,
       "SideChainServer":true,
@@ -97,7 +97,7 @@ https://github.com/AElfProject/AElf/tree/feature-sidechain-indexing
       "LocalServerIP" : "192.168.197.11",
       "LocalSideChainServerPort" : "50052",
       "LocalParentChainServerPort": "50053",
-      "Client" : true,
+      "ClientToParentChain" : true,
       "WaitingIntervalInMillisecond" : 10,
       "SideChainServer" : true,
       "ParentChainServer": false
@@ -126,7 +126,7 @@ https://github.com/AElfProject/AElf/tree/feature-sidechain-indexing
       "LocalServerIP" : "192.168.197.15",
       "LocalSideChainServerPort" : "50052",
       "LocalParentChainServerPort": "50053",
-      "Client" : true,
+      "ClientToSideChain" : true,
       "WaitingIntervalInMillisecond" : 10,
       "SideChainServer" : false,
       "ParentChainServer": true
