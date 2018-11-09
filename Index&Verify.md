@@ -60,7 +60,7 @@ https://github.com/AElfProject/AElf/tree/feature-sidechain-indexing
     
     Parent/Side chains information should be recorded in node configuration. Default directory is /Users/$(whoami)/.local/share/aelf/config/.
 
-    ***N<sub>a</sub>*** grpclocal.json
+    ***N<sub>a</sub>*** grpc-local.json
     
     ```
     {
@@ -90,7 +90,7 @@ https://github.com/AElfProject/AElf/tree/feature-sidechain-indexing
     }
     ```
 
-    ***N<sub>b</sub>*** grpclocal.json
+    ***N<sub>b</sub>*** grpc-local.json
     
     ```
     {
@@ -119,7 +119,7 @@ https://github.com/AElfProject/AElf/tree/feature-sidechain-indexing
       "ChildChains":{}
     }
     ```
-    ***N<sub>p</sub>*** grpclocal.json
+    ***N<sub>p</sub>*** grpc-local.json
     
     ```
     {
@@ -133,7 +133,7 @@ https://github.com/AElfProject/AElf/tree/feature-sidechain-indexing
     }
     ```
 
-    ***N<sub>p</sub>*** grpcremote.json
+    ***N<sub>p</sub>*** grpc-remote.json
     
     ```
     {
