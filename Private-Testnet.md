@@ -28,7 +28,7 @@
 2. Launch an aelf standalone node
 
    ```bash
-   sudo docker run -it -v /tmp/aelf:/app/aelf aelf/node:latest dotnet AElf.Launcher.dll -t keyvalue -m true --nodeaccount --port <port> --rpc.port <rpc port> -g true
+   sudo docker run -it -v /tmp/aelf:/app/aelf aelf/node:latest dotnet AElf.Launcher.dll -t inmemory -m true --nodeaccount <nodeaccount> --port <port> --rpc.port <rpc port> -g true
    ```
 
 ### Manual Setup
@@ -37,7 +37,7 @@ The following video gives you a visual guide on how to set up the account and no
 
 [![Steps](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY.png)](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY)
 
-**Correction:** In this video, the path for `minersinfo` config file should be `config/minersinfo` instead of `configminersinfo`.
+**Correction:** In this video, the path for `miners` config file should be `config/miners` instead of `configminersinfo`.
 
 1. Account creation and locking [00:00 - 01:17]
 
