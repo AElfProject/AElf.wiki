@@ -1,23 +1,43 @@
 ```
 dotnet AElf.Launcher.dll [options] [arguments...]
 
---node.host           The IP address this node is listening on
---node.port           The port this node is listening on 
---node.account        The account used by the node
---bootnodes           Assign bootnodes
-
---rpc.port            The port that the RPC server
---rpc.host            The port that the RPC server
---rpc.disable         Starts the node without exposing the RPC interface
-
---db.type             The type of database [redis/ssdb/keyvalue(in-memory)] 
---db.host             The IP address of database
---db.port             The port of database
---db.number           The number of database(Use by redis)
-
---chain.new           Create a new chain (Auto generate ChainInfo.json)
-
---mine.enable         To be a miner verification needed       
---dpos.generator      Is the one who will generate DPoS information
-
+  -n, --chain.new                      Create a new chain if true
+  --chain.coinbase                     Miner coinbase when a new chain created
+  --chain.id                           The ID of new chain
+  --node.name                          The name used to describe the node.
+  --node.account                       The key used by the node.
+  --node.accountpassword               The password of the account key.
+  -e, --node.executor                  The type of txn executor. Must be in [simple, akka].
+  --node.peers                         Sets an initial list of peers. Format: IP:Port
+  --bootnodes                          Replaces the bootnode list.
+  --node.port                          The port this node is listening on.
+  --net.allowed                        The type of peers that are allowed to connect. One of [All, BPs, Listed, BPsAndListed].
+  --net.whitelist                      When net.allowed='Listed' use this option to specify the whitelisted nodes.
+  --block.transactions                 Transaction count limit in one block
+  --txpool.capacity                    Transaction pool capacity limit
+  --txpool.fee                         Minimal fee for entry into pool
+  --rpc.disable                        Starts the node without exposing the RPC interface.
+  --rpc.port                           The port that the RPC server.
+  --rpc.host                           The port that the RPC server.
+  --peersdbpath                        The absolute path where to store the peer database.
+  -m, --mine.enable                    To be a miner verification needed 
+  -g, --dpos.generator                 Is the one who will generate DPoS information
+  --consensus.type                     Select the consensus type: AElfDPoS,PoTC or SingleNode
+  --dpos.interval                      Mining interval of AElf DPoS.
+  --potc.count                         Expected transactions count.
+  --single.interval                    Mining interval if use single node to test other logic.
+  --runner.config                      The path to the runner config in json format.
+  --actor.cluster                      Actor is cluster or not.
+  --actor.host                         The hostname of actor.
+  --actor.port                         The port of actor.
+  --log.level                          Log level: 6=Off, 5=Fatal 4=Error, 3=Warn, 2=Info, 1=Debug, 0=Trace (default: 2)
+  --management.url                     The url for the management api.
+  --management.sidechainservicepath    The path for the side chain service endpoint.
+  -t, --db.type                        The type of database. Must in [InMemory, Redis, SSDB].
+  --db.host                            The IP address of database.
+  --db.port                            The port of database.
+  --db.number                          The number of database.
+  --config.path                        The directory the node uses to store config data.
+  --help                               Display this help screen.
+  --version                            Display version information.
 ```
