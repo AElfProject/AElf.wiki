@@ -132,7 +132,7 @@ Run aelf CLI and launcher via docker, below are detail steps:
 
 ### 1. Deploy worker node
 
- 1. Modify the content of the "ActorConfig.json" in the `<aelf project>/AElf.Kernel/Concurrency/Config` folder in your own need, Then copy them to aelf config folder for this node. The contents of these files are described as following examples:
+ 1. Modify the content of the "actor.json" in the `<aelf project>/AElf.Kernel/Concurrency/Config` folder in your own need, Then copy them to aelf config folder for this node. The contents of these files are described as following examples:
 
    **actor.json**:
    ```JSON
@@ -165,7 +165,7 @@ Run aelf CLI and launcher via docker, below are detail steps:
  3. Repeat above two steps to all the nodes. You will see the welcome messages from the seed node once the node join the cluster successfully.
 
 ### 2. Deploy testnet node in cluster mode
- 1. Modify the content of the "ActorConfig.json" and "ParallelConfig.json" in the `<aelf project>/AElf.Kernel/Concurrency/Config` folder in your own need, Then copy them to config folder for this testnet node.The contents of these files are described as following examples:
+ 1. Modify the content of the "actor.json" and "parallel.json" in the `<aelf project>/AElf.Kernel/Concurrency/Config` folder in your own need, Then copy them to config folder for this testnet node.The contents of these files are described as following examples:
 
    **actor.json**:
    ```JSON
