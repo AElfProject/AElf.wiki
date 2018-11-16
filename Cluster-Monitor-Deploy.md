@@ -32,7 +32,7 @@
      ```
      create database "<chainId>"
      ```
-  3. Set the monitor database config file(monitordatabase.json)  
+  3. Set the monitor database config file(monitor-database.json)  
      Copy to configuration folder from the code directory and adjust the following configuration according to the local situation:
      ```
      {
@@ -57,13 +57,13 @@
        "MonitoringInterval":15
      }
      ```
-  5. If you enable authentication,you should set apikey config file(apikey.json)  
+  5. If you enable authentication,you should set apikey config file(api-key.json)  
      ```
      {
        "ChainKeys":{“<chainId>”:”<chainApiKey>”}
      }
      ```
-  6. Set the service url config file(serviceurl.json)  
+  6. Set the service url config file(service-url.json)  
      ```
      {
        "ServiceUrls":{
