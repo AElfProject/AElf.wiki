@@ -13,7 +13,7 @@
 
 2. Setup your account as producers
 
-   Put your account address in the minersinfo config (`/tmp/aelf/config/miners.json`) like:
+   Put your account address in the miners config (`/tmp/aelf/config/miners.json`) like:
 
     ```json
     {
@@ -37,7 +37,7 @@ The following video gives you a visual guide on how to set up the account and no
 
 [![Steps](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY.png)](https://asciinema.org/a/dJNZt8lf2mwpMrcPor0dxEgmY)
 
-**Correction:** In this video, the path for `miners` config file should be `config/miners` instead of `configminersinfo`.
+**Correction:** In this video, the path for `miners` config file should be `config/miners` instead of `configminers`.
 
 1. Account creation and locking [00:00 - 01:17]
 
@@ -83,15 +83,15 @@ Follow the steps to set up 3 block miner nodes:
 1. Start the miners in 3 separate terminals
 
     ```bash
-    dotnet run --no-build --project AElf.Launcher/AElf.Launcher.csproj --chain.new true --mine.enable true --dpos.generator true --node.host 127.0.0.1 --node.port 6800 --node.account <address1> --db.type keyvalue -c Release
+    dotnet run --no-build --project AElf.Launcher/AElf.Launcher.csproj --chain.new true --mine.enable true --dpos.generator true --node.host 127.0.0.1 --node.port 6800 --node.account <address1> --db.type inmemory -c Release
     ```
 
     ```bash
-    dotnet run --no-build --project AElf.Launcher/AElf.Launcher.csproj --mine.enable true --node.host 127.0.0.1 --node.port 6801 --node.account <address2> --db.type keyvalue -c Release
+    dotnet run --no-build --project AElf.Launcher/AElf.Launcher.csproj --mine.enable true --node.host 127.0.0.1 --node.port 6801 --node.account <address2> --db.type inmemory -c Release
     ```
 
     ```bash
-    dotnet run --no-build --project AElf.Launcher/AElf.Launcher.csproj --mine.enable true --node.host 127.0.0.1 --node.port 6802 --node.account <address3> --db.type keyvalue -c Release
+    dotnet run --no-build --project AElf.Launcher/AElf.Launcher.csproj --mine.enable true --node.host 127.0.0.1 --node.port 6802 --node.account <address3> --db.type inmemory -c Release
     ```
     > The first miner has an additional argument `-chain.new true` which suggests it starts a new chain. All 3 miners have different values for `--port` and `--nodeaccount`.
 
