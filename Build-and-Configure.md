@@ -45,10 +45,6 @@
       ```bash
       touch <root>/config/miners.json
       ```
-    * Create a `chain` folder
-      ```bash
-      mkdir <root>/chain
-      ```
     * Create a `cotnracts` folder
       ```bash
       mkdir <root>/contracts
