@@ -74,7 +74,7 @@ https://github.com/AElfProject/AElf/tree/feature-sidechain-indexing
     }
     ```
 
-    ***N<sub>a</sub>*** grpcremote.json
+    ***N<sub>a</sub>*** grpc-remote.json
     
     ```
     {
