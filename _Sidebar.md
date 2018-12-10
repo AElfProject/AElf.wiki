@@ -3,6 +3,7 @@
 * AElf Testnet
   * [Build and Configure](https://github.com/AElfProject/AElf/wiki/Build-and-Configure)
   * [Client Program](Client)
+    * [CLI2](CLI2)
   * [Private Testnet](https://github.com/AElfProject/AElf/wiki/Private-Testnet)
   * [Command Line Options](https://github.com/AElfProject/AElf/wiki/Command-Line-Options)
   * Smart Contract
