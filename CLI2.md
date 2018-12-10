@@ -296,7 +296,7 @@ timer
 > aelf.chain.getTxResult('44b095410987db499f657455564bc7f4e0fdfe61cf892df9cf5cc1b27c416333')
 {                                                                                 
     result: {                                                                         
-        block_hash:                                                                 "ffc3f74ab39fa6b2f2a6eb494153f5945f9ca73c78fcfe2aef0e9d94a578e027",
+        block_hash: "ffc3f74ab39fa6b2f2a6eb494153f5945f9ca73c78fcfe2aef0e9d94a578e027",
         block_number: 3978,                                                             
         return: "",                                                                     
         tx_info: {                                                                        
