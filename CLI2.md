@@ -59,7 +59,7 @@ Copyright (C) 2018 AElf.CLI2
 
 The `create` command doesn't have command specific options besides the four common options shared by all the commands:
 
-1. The `--datadir` option provides the folder that contains the necessary input files (e.g. stored private keys). As this option will be frequently used and may not change from each run, we also provides an environment variable for the default value. It can be set as:
+1. The `--datadir` option provides the folder that contains the necessary input files (e.g. stored private keys). As this option will be frequently used and may not change from each run, we also provide an environment variable for the default value. It can be set as:
     ```bash
     export AELF_CLI_DATADIR=~/.local/share/aelf
     ```
@@ -76,9 +76,9 @@ The `create` command doesn't have command specific options besides the four comm
     ```
     Take note that the private key file for the account must be found in `<datadir>/keys` folder. For example, as the value we set in these examples. The private key file `~/.local/share/aelf/keys/ELF_2jzk2xXHdru6oCGiSyy6mqxTtkWyFbdgBkmrPwNnT5Higm6Tum.ak` must exist.
 
-Please take not that not all commands require these options. For example, if you are not sending transactions to the chain, `--account` is not required.
+Please take note that not all commands require these options. For example, if you are not sending transactions to the chain, `--account` is not required.
 
-As the private keys are encrypted in the `.ak` file, a password is required for unlocking the account. User will be prompted to enter password for the commands requiring account. However, you can also provide the password by the option `--password`. But we don't recommend to do it this way.
+As the private keys are encrypted in the `.ak` file, a password is required for unlocking the account. User will be prompted to enter the password for the commands requiring account. However, you can also provide the password by the option `--password`. But we don't recommend to do it this way.
 
 ## Examples
 1. Create an account
