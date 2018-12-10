@@ -76,9 +76,9 @@ The `create` command doesn't have command specific options besides the four comm
     ```
     Take note that the private key file for the account must be found in `<datadir>/keys` folder. For example, as the value we set in these examples. The private key file `~/.local/share/aelf/keys/ELF_2jzk2xXHdru6oCGiSyy6mqxTtkWyFbdgBkmrPwNnT5Higm6Tum.ak` must exist.
 
-Please take note that not all commands require these options. For example, if you are not sending transactions to the chain, `--account` is not required.
+    Please take note that not all commands require these options. For example, if you are not sending transactions to the chain, `--account` is not required.
 
-As the private keys are encrypted in the `.ak` file, a password is required for unlocking the account. User will be prompted to enter the password for the commands requiring account. However, you can also provide the password by the option `--password`. But we don't recommend to do it this way.
+1. As the private keys are encrypted in the `.ak` file, a password is required for unlocking the account. User will be prompted to enter the password for the commands requiring account. However, you can also provide the password by the option `--password`. But we don't recommend to do it this way.
 
 ## Examples
 1. Create an account
