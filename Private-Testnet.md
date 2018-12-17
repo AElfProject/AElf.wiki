@@ -19,7 +19,8 @@
     {
       "producers":{
         "1": {
-          "address": "<address1>"
+          "address": "<address1>",
+          "public_key": "<public_key>"
         }
       }
     }
