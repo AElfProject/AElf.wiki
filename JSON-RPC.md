@@ -1,10 +1,10 @@
 ## 1 Wallet(/wallet)
-#1.1 创建钱包 - create_account [password]
-#1.2 列出所有账号地址 - list_accounts
-#1.3 登陆 - sign_hash [address, passwoord, hash]
+### 1.1 创建钱包 - create_account [password]
+### 1.2 列出所有账号地址 - list_accounts
+### 1.3 登陆 - sign_hash [address, passwoord, hash]
 
 ## 2 Chain(/chain)
-#2.1 获取所有命令 - get_commands
+### 2.1 获取所有命令 - get_commands
 * method: post
 * url: http://localhost:1234/chain
 * request
@@ -47,7 +47,7 @@
       }
   }
   ```
-#2.2 连接链 - connect_chain
+### 2.2 连接链 - connect_chain
 * method: post
 * url: http://localhost:1234/chain
 * request
@@ -77,7 +77,7 @@
       }
   }
   ```
-#2.3 获取合约Abi - get_contract_abi [address]
+### 2.3 获取合约Abi - get_contract_abi [address]
 * method: post
 * url: http://localhost:1234/chain
 * request
@@ -103,7 +103,7 @@
       }
   }
   ```
-#2.4 调用合约只读方法 - call [rawtx]
+### 2.4 调用合约只读方法 - call [rawtx]
 * method: post
 * url: http://localhost:1234/chain
 * request
@@ -125,9 +125,9 @@
             "return":xxxxxxxxxxx
           }
     }
-}
+  }
   ```
-#2.5 发起单个交易 - broadcast_tx [rawtx]
+### 2.5 发起单个交易 - broadcast_tx [rawtx]
 * method: post
 * url: http://localhost:1234/chain
 * request
@@ -145,9 +145,9 @@
   ```
   {
     "txId": "ea00df5825e4d262b5445d497469810f24b67fb27b8f38a00d08de53eac94122"
-}
+  }
   ```
-#2.6 发起批量交易 - broadcast_txs [rawtxs]
+### 2.6 发起批量交易 - broadcast_txs [rawtxs]
 * method: post
 * url: http://localhost:1234/chain
 * request
@@ -170,7 +170,7 @@
   "ecbf48852b1f1fc60a0acb7705f8db5050517f5c1c9e9b75ca37169a5c7ebf9e"]
   }
   ```
-#2.7 获取merkle path - get_merkle_path [txid]
+### 2.7 获取merkle path - get_merkle_path [txid]
 * method: post
 * url: http://localhost:1234/chain
 * request
@@ -193,9 +193,9 @@
         "merkle_path": "0a220a204d00bb6f106b4aa457efb414cbe9b5e6aab1446a48509af7f1c59bdefc0e9a200a220a20d1ea6c99a6d57e0b31cc288546f920eb9d3d24915318c5f11bfeeb6e684a232b0a220a2076dad3b9c7c1f546b0fa56ae99ed6c08a1bdd12c9e7747c668277838293f7b09",
         "parent_height": 9888
     }
-}
+  }
   ```
-#2.8 获取交易详情 - get_tx_result [txhash]
+### 2.8 获取交易详情 - get_tx_result [txhash]
 * method: post
 * url: http://localhost:1234/chain
 * request
@@ -228,7 +228,7 @@
   }
   ```
 
-#2.9 获取区块批量交易详情 - get_txs_result [blockhash, offset, num]
+### 2.9 获取区块批量交易详情 - get_txs_result [blockhash, offset, num]
 * method: post
 * url: http://localhost:1234/chain
 * request
@@ -291,7 +291,7 @@
       }
   }
   ```
-#2.10 获取区块高度 - get_block_height
+### 2.10 获取区块高度 - get_block_height
 * method: post
 * url: http://localhost:1234/chain
 * request
@@ -313,7 +313,7 @@
       }
   }
   ```
-#2.11 获取区块信息 - get_block_info [block_height, include_txs]
+### 2.11 获取区块信息 - get_block_info [block_height, include_txs]
 * method: post
 * url: http://localhost:1234/chain
 * request
@@ -354,7 +354,7 @@
       }
   }
   ```
-#2.12 交易池交易数量 - get_txpool_size
+### 2.12 交易池交易数量 - get_txpool_size
 * method: post
 * url: http://localhost:1234/chain
 * request
@@ -376,7 +376,7 @@
     }
 }
 ```
-#2.13 Dpos是否正常出块 - dpos_isalive
+### 2.13 Dpos是否正常出块 - dpos_isalive
 * method: post
 * url: http://localhost:1234/chain
 * request
@@ -398,7 +398,7 @@
     }
 }
 ```
-#2.14 链是否分叉 - node_isforked
+### 2.14 链是否分叉 - node_isforked
 * method: post
 * url: http://localhost:1234/chain
 * request
@@ -421,7 +421,7 @@
 }
 ```
 ## 3 Net(/net)
-#3.1 获取网络peers - get_peers
+### 3.1 获取网络peers - get_peers
 * method: post
 * url: http://localhost:1234/net
 * request
@@ -460,7 +460,7 @@
 }
 ```
 
-#3.2 添加peer - add_peer [address]
+### 3.2 添加peer - add_peer [address]
 * method: post
 * url: http://localhost:1234/net
 * request
@@ -485,7 +485,7 @@
     }
 }
 ```
-#3.3 移除peer - remove_peer [address]
+### 3.3 移除peer - remove_peer [address]
 * method: post
 * url: http://localhost:1234/net
 * request
@@ -511,8 +511,9 @@
 ```
 
 ## Request with command(curl)
-**eg: get_block_info**
+### eg1: get_block_info
 curl -H "Content-Type:application/json" -H "Accept:application/json" -X POST --data '{"jsonrpc":"2.0","method":"get_block_info","params":{"block_height":1,"include_txs":true},"id":0}' http://localhost:1234/chain
 
-**eg: connect_chain**
+### eg2: connect_chain
 curl -H "Content-Type:application/json" -H "Accept:application/json" -X POST --data '{"jsonrpc":"2.0","method":"connect_chain","params":{},"id":0}' http://localhost:1234/chain
+
