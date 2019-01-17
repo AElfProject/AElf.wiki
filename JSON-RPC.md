@@ -85,9 +85,9 @@
   {
       "jsonrpc": "2.0",
       "id": 0,
-      "method": "get_merkle_path",
+      "method": "get_contract_abi",
       "params": {
-        "txid": "ea00df5825e4d262b5445d497469810f24b67fb27b8f38a00d08de53eac94122"
+        "txid": "ELF_6jPmaBi4U8Q6E1skXLM9ubDykwYmMUpm3QbeqZSZV3NyotD"
       }
   }
   ```
