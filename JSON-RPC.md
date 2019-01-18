@@ -87,7 +87,7 @@
       "id": 0,
       "method": "get_contract_abi",
       "params": {
-        "txid": "ELF_6jPmaBi4U8Q6E1skXLM9ubDykwYmMUpm3QbeqZSZV3NyotD"
+        "address": "ELF_6jPmaBi4U8Q6E1skXLM9ubDykwYmMUpm3QbeqZSZV3NyotD"
       }
   }
   ```
