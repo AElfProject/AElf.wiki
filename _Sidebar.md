@@ -10,6 +10,7 @@
     * [Development](https://github.com/AElfProject/AElf/wiki/Contract-Development)
     * [Invoking and Deploying](https://github.com/AElfProject/AElf/wiki/Invoking-and-Deploying)
   * [JSON RPC](https://github.com/AElfProject/AElf/wiki/JSON-RPC)
+  * [JSON RPC 2](https://github.com/AElfProject/AElf/wiki/JSON-RPC2)
   * SideChain
     * [Index & Verify](https://github.com/AElfProject/AElf/wiki/Index&Verify)
   * Cluster
