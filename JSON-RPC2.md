@@ -186,11 +186,11 @@
 * response
   ```
   {
-      "jsonrpc": "2.0",
-      "id": 1,
-      "result": {
-          "Return":xxxxxxxxxxx
-      }
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "Return":xxxxxxxxxxx
+    }
   }
   ```
 ### 2.5 broadcast transaction - BroadcastTransaction [rawTransaction]
@@ -210,11 +210,11 @@
 * response
   ```
   {
-      "jsonrpc": "2.0",
-      "id": 1,
-      "result": {
-        "TransactionId": "ea00df5825e4d262b5445d497469810f24b67fb27b8f38a00d08de53eac94122"
-      }
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "TransactionId": "ea00df5825e4d262b5445d497469810f24b67fb27b8f38a00d08de53eac94122"
+    }
   }
   ```
 ### 2.6 Batch broadcast transaction - BroadcastTransactions [rawTransactions]
@@ -223,26 +223,26 @@
 * request
   ```
   {
-      "jsonrpc": "2.0",
-      "method": "BroadcastTransactions",
-      "params": {
-        "rawTransactions": "xxxxxxxxxxxx"
-      },
-      "id": 1
+    "jsonrpc": "2.0",
+    "method": "BroadcastTransactions",
+    "params": {
+      "rawTransactions": "xxxxxxxxxxxx"
+    },
+    "id": 1
   }
   ```
 * response
   ```
   {
-      "jsonrpc": "2.0",
-      "id": 1,
-      "result": {
-        [
-            "325bfdc5bf767e57800d90228017cee0c8c3c9840c69702a4af7f24d26130617",
-            "ecbf48852b1f1fc60a0acb7705f8db5050517f5c1c9e9b75ca37169a5c7ebf9e",
-            "cf10c465508656b43daf4e8cd0c2a8988d69a3f7bbdd935936074b4def6350bc",
-            "ecbf48852b1f1fc60a0acb7705f8db5050517f5c1c9e9b75ca37169a5c7ebf9e"
-        ]
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      [
+        "325bfdc5bf767e57800d90228017cee0c8c3c9840c69702a4af7f24d26130617",
+        "ecbf48852b1f1fc60a0acb7705f8db5050517f5c1c9e9b75ca37169a5c7ebf9e",
+        "cf10c465508656b43daf4e8cd0c2a8988d69a3f7bbdd935936074b4def6350bc",
+        "ecbf48852b1f1fc60a0acb7705f8db5050517f5c1c9e9b75ca37169a5c7ebf9e"
+      ]
   }
   ```
 ### 2.7 Get merkle path - GetTransactionMerklePath [transactionId]
@@ -251,12 +251,12 @@
 * request
   ```
   {
-      "jsonrpc": "2.0",
-      "method": "GetTransactionMerklePath",
-      "params": {
-        "transactionId": "ea00df5825e4d262b5445d497469810f24b67fb27b8f38a00d08de53eac94122"
-      },
-      "id": 1
+    "jsonrpc": "2.0",
+    "method": "GetTransactionMerklePath",
+    "params": {
+      "transactionId": "ea00df5825e4d262b5445d497469810f24b67fb27b8f38a00d08de53eac94122"
+    },
+    "id": 1
   }
   ```
 * response
@@ -276,29 +276,29 @@
 * request
   ```
   {
-      "jsonrpc": "2.0",
-      "method": "GetTransactionResult",
-      "params": {
-          "transactionId": "0xa8af11051857b79fd411acec1db55dc5a04c31d0cf276075c9e8d17c2112422b"
-      },
-      "id": 1
+    "jsonrpc": "2.0",
+    "method": "GetTransactionResult",
+    "params": {
+      "transactionId": "0xa8af11051857b79fd411acec1db55dc5a04c31d0cf276075c9e8d17c2112422b"
+    },
+    "id": 1
   }
   ```
 * response
   ```
   {
-      "jsonrpc": "2.0",
-      "id": 1,
-      "result": {
-          "TransactionStatus": "Mined",
-          "TransactionInfo": {
-             "TransactionId": "0xa8af11051857b79fd411acec1db55dc5a04c31d0cf276075c9e8d17c2112422b",
-             "From": "0x046a102ff41721d470553eee31c4aead4c18",
-             "To": "0xda16b80557c2232149449618b6797f513029",
-             "Method": "PublishOutValueAndSignature"
-           },
-          "Return": "0x"
-      }
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "TransactionStatus": "Mined",
+      "TransactionInfo": {
+        "TransactionId": "0xa8af11051857b79fd411acec1db55dc5a04c31d0cf276075c9e8d17c2112422b",
+        "From": "0x046a102ff41721d470553eee31c4aead4c18",
+        "To": "0xda16b80557c2232149449618b6797f513029",
+        "Method": "PublishOutValueAndSignature"
+      },
+      "Return": "0x"
+    }
   }
   ```
 
@@ -321,47 +321,47 @@
 * response
   ```
   {
-      "jsonrpc": "2.0",
-      "id": 1,
-      "result": {
-          [
-              {
-                  "TransactionStatus": "Failed",
-                  "TransactionInfo": {
-                      "TransactionId": "6c24660eb50d3f414da3dc8d1be4f75587e40fda3010048c1259092b08e5c5fe",
-                      "From": "ELF_3SMq6XUt2ogboq3fTXwKF6bs3zt9f3EBqsMfDpVzvaX4U4K",
-                      "To": "ELF_4Qna4KWEr9XyxewGNHku1gwUvqtfsARSHcwjd3WXBpLw9Yx",
-                      "RefBlockNumber": 95,
-                      "RefBlockPrefix": "9ac4f95b",
-                      "Method": "ClaimTransactionFees",
-                      "Params": "99",
-                      "SignatureState": "SignatureValid",
-                      "RefBlockState": "RefBlockValid",
-                      "ExecutionState": "TransactionExecuted",
-                      "ExecutedInBlock": 100
-                  }
-              },
-              {
-                  "TransactionStatus": "Mined",
-                  "TransactionInfo": {
-                      "TransactionId": "ba5bdc4341078e771284a80eea6b6635d90f41dd137b0a84b5446136db2a9e62",
-                      "From": "ELF_3SMq6XUt2ogboq3fTXwKF6bs3zt9f3EBqsMfDpVzvaX4U4K",
-                      "To": "ELF_hQZE5kPUVH8BtVMvKfLVMYeNRYE1xB2RzQVn1E5j5zwb9t",
-                      "RefBlockNumber": 95,
-                      "RefBlockPrefix": "9ac4f95b",
-                      "Method": "PackageOutValue",
-                      "Params": "",
-                      "SignatureState": "SignatureValid",
-                      "RefBlockState": "RefBlockValid",
-                      "ExecutionState": "TransactionExecuted",
-                      "ExecutedInBlock": 100
-                  },
-                  "BlockNumber": 100,
-                  "BlockHash": "28a5b78bf7b7ad3b3d96daba5a5d52d59d03c742097812eabd0cc6c36ed663e1",
-                  "Return": ""
-              }
-          ]
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      [
+        {
+          "TransactionStatus": "Failed",
+          "TransactionInfo": {
+          "TransactionId": "6c24660eb50d3f414da3dc8d1be4f75587e40fda3010048c1259092b08e5c5fe",
+          "From": "ELF_3SMq6XUt2ogboq3fTXwKF6bs3zt9f3EBqsMfDpVzvaX4U4K",
+          "To": "ELF_4Qna4KWEr9XyxewGNHku1gwUvqtfsARSHcwjd3WXBpLw9Yx",
+          "RefBlockNumber": 95,
+          "RefBlockPrefix": "9ac4f95b",
+          "Method": "ClaimTransactionFees",
+          "Params": "99",
+          "SignatureState": "SignatureValid",
+          "RefBlockState": "RefBlockValid",
+          "ExecutionState": "TransactionExecuted",
+          "ExecutedInBlock": 100
+        }
+      },
+      {
+          "TransactionStatus": "Mined",
+          "TransactionInfo": {
+          "TransactionId": "ba5bdc4341078e771284a80eea6b6635d90f41dd137b0a84b5446136db2a9e62",
+          "From": "ELF_3SMq6XUt2ogboq3fTXwKF6bs3zt9f3EBqsMfDpVzvaX4U4K",
+          "To": "ELF_hQZE5kPUVH8BtVMvKfLVMYeNRYE1xB2RzQVn1E5j5zwb9t",
+          "RefBlockNumber": 95,
+          "RefBlockPrefix": "9ac4f95b",
+          "Method": "PackageOutValue",
+          "Params": "",
+          "SignatureState": "SignatureValid",
+          "RefBlockState": "RefBlockValid",
+          "ExecutionState": "TransactionExecuted",
+          "ExecutedInBlock": 100
+        },
+        "BlockNumber": 100,
+        "BlockHash": "28a5b78bf7b7ad3b3d96daba5a5d52d59d03c742097812eabd0cc6c36ed663e1",
+        "Return": ""
       }
+      ]
+    }
   }
   ```
 ### 2.10 Get block height - GetBlockHeight
@@ -370,20 +370,20 @@
 * request
   ```
   {
-      "jsonrpc": "2.0",
-      "method": "GetBlockHeight",
-      "params": {},
-      "id": 1
+    "jsonrpc": "2.0",
+    "method": "GetBlockHeight",
+    "params": {},
+    "id": 1
   }
   ```
 * response
   ```
   {
-      "jsonrpc": "2.0",
-      "id": 1,
-      "result": {
-          "BlockHeight": "4"
-      }
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "BlockHeight": "4"
+    }
   }
   ```
 ### 2.11 Get block info - GetBlockInfo [blockHeight, includeTransactions]
@@ -392,37 +392,37 @@
 * request
   ```
   {
-      "jsonrpc": "2.0",
-      "method": "GetBlockInfo",
-      "params": {
-          "blockHeight": "1",
-          "includeTransactions":true
-      },
-      "id": 1
+    "jsonrpc": "2.0",
+    "method": "GetBlockInfo",
+    "params": {
+      "blockHeight": "1",
+      "includeTransactions":true
+    },
+    "id": 1
   }
   ```
 * response
   ```
   {
-      "jsonrpc": "2.0",
-      "id": 1,
-      "result": {
-          "Blockhash": "0x513a4c3cb13edeacc35973f1e3e9a4a59a15279c72c38812aa28bda8e1a2e6c0",
-          "Header": {
-              "PreviousBlockHash": "0xd971d13fc170019f38f8cc0b98025b81beda1005d6d69304c8feb069bc13e52c",
-              "MerkleTreeRootOfTransactions": "0x3656a993e9acb8d005c8e8991b76c0f6a64ad0fac8d0019c255632c9a43a2d47",
-              "MerkleTreeRootOfWorldState": "0xf1bb256349dff5b22631dac47d7a2d9d288b35cc2a866d94a9145806a05ca5ac",
-              "Time": "2018-08-03T11:11:56.832073Z",
-              "ChainId": "0xbf90a1dc9213a30ee8d30cc996f73a46c93f3072950db16d3ee68977d26d3918"
-          },
-          "Body": {
-              "TransactionsCount": 1,
-              "Transactions":[
-                  "xxxxxxx",
-                  "xxxxxxx"
-              ]
-          }
-      }
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "Blockhash": "0x513a4c3cb13edeacc35973f1e3e9a4a59a15279c72c38812aa28bda8e1a2e6c0",
+      "Header": {
+        "PreviousBlockHash": "0xd971d13fc170019f38f8cc0b98025b81beda1005d6d69304c8feb069bc13e52c",
+        "MerkleTreeRootOfTransactions": "0x3656a993e9acb8d005c8e8991b76c0f6a64ad0fac8d0019c255632c9a43a2d47",
+        "MerkleTreeRootOfWorldState": "0xf1bb256349dff5b22631dac47d7a2d9d288b35cc2a866d94a9145806a05ca5ac",
+        "Time": "2018-08-03T11:11:56.832073Z",
+        "ChainId": "0xbf90a1dc9213a30ee8d30cc996f73a46c93f3072950db16d3ee68977d26d3918"
+     },
+     "Body": {
+        "TransactionsCount": 1,
+        "Transactions":[
+            "xxxxxxx",
+            "xxxxxxx"
+        ]
+     }
+    }
   }
   ```
 ### 2.12 Get transaction pool size - GetTransactionPoolSize
@@ -453,10 +453,10 @@
 * request
   ```
   {
-     "jsonrpc": "2.0",
-     "method":"GetDposStatus",
-     "params":{},
-     "id":1
+    "jsonrpc": "2.0",
+    "method":"GetDposStatus",
+    "params":{},
+    "id":1
   }
   ```
 * response
