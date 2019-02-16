@@ -5,22 +5,22 @@
 * request
   ```
   {
-      "jsonrpc":"2.0",
-      "method":"CreateAccount",
-      "params":{
-          "password":"123"
-      },
-      "id": 1
+    "jsonrpc":"2.0",
+    "method":"CreateAccount",
+    "params":{
+        "password":"123"
+    },
+    "id": 1
   }
   ```
 * response
   ```
   {
-      "jsonrpc": "2.0",
-      "result": {
-          true
-      },
-      "id": 1
+    "jsonrpc": "2.0",
+    "result": {
+        true
+    },
+    "id": 1
   }
   ```
 ### 1.2 List account - ListAccounts
@@ -29,48 +29,48 @@
 * request
   ```
   {
-  	"jsonrpc":"2.0",
-  	"method":"ListAccounts",
-  	"params":{},
-  	"id":1
+    "jsonrpc":"2.0",
+    "method":"ListAccounts",
+    "params":{},
+    "id":1
   }
   ```
 * response
   ```
   {
-      "jsonrpc": "2.0",
-      "id": 1,
-      "result": {
-          "ELF_4gm4LrS3MAHYuWGMqEcjGJYgtuGQsJDP8bKbci4zUSXNwgv",
-          "ELF_4KBKcTShzurWLvjAGnQS47yMnbLR5X81LU1LgCT2eDTmhcN",
-          "ELF_4RGMCjHMjRn4ULvndHNkBk5Wcxd2meg6dF1K4cZUC8GoDat"
-      }
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+        "ELF_4gm4LrS3MAHYuWGMqEcjGJYgtuGQsJDP8bKbci4zUSXNwgv",
+        "ELF_4KBKcTShzurWLvjAGnQS47yMnbLR5X81LU1LgCT2eDTmhcN",
+        "ELF_4RGMCjHMjRn4ULvndHNkBk5Wcxd2meg6dF1K4cZUC8GoDat"
+    }
   }
   ```
 ### 1.3 sign - SignHash [address, passwoord, hash]
 * method: post
 * url: http://localhost:5000/wallet
 * request
- ```
+  ```
   {
-      "jsonrpc": "2.0",
-      "method": "SignHash",
-      "params": {
-        "address": "ELF_6jPmaBi4U8Q6E1skXLM9ubDykwYmMUpm3QbeqZSZV3NyotD",
-        "password": "123",
+    "jsonrpc": "2.0",
+    "method": "SignHash",
+    "params": {
+      "address": "ELF_6jPmaBi4U8Q6E1skXLM9ubDykwYmMUpm3QbeqZSZV3NyotD",
+      "password": "123",
         "hash": "GMqEcjGJYgtuGQsJDP8bKbci4zUSXNwgv"
-      },
-      "id": 1
+    },
+    "id": 1
   }
   ```
 * response
   ```
   {
-      "jsonrpc": "2.0",
-      "id": 1,
-      "result": {
-          "Signature": "1c34fbdadf23b944ec5926be909bfba1d892289a9c1aa8ef00f06599675cdfd9"
-      }
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "Signature": "1c34fbdadf23b944ec5926be909bfba1d892289a9c1aa8ef00f06599675cdfd9"
+    }
   }
   ```
 ## 2 Chain(/chain)
@@ -80,40 +80,40 @@
 * request
   ```
   {
-  	"jsonrpc":"2.0",
-  	"method":"GetCommands",
-  	"params":{},
-  	"id": 1
+    "jsonrpc":"2.0",
+    "method":"GetCommands",
+    "params":{},
+    "id": 1
   }
   ```
 * response
   ```
   {
-      "jsonrpc": "2.0",
-      "result": {
-        "Commands": [
-            "BroadcastTransaction",
-            "BroadcastTransactions",
-            "Call",
-            "ConnectChain",
-            "GetBlockHeight",
-            "GetBlockInfo",
-            "GetBlockStateSet",
-            "GetCommands",
-            "GetContractAbi",
-            "GetDposStatus",
-            "GetInvalidBlockCount",
-            "GetNodeStatus",
-            "GetParentChainBlockInfo",
-            "GetProposal",
-            "GetRollBackTimes",
-            "GetTransactionMerklePath",
-            "GetTransactionPoolSize",
-            "GetTransactionResult",
-            "GetTransactionsResult"
-        ]
-      },
-      "id": 1
+    "jsonrpc": "2.0",
+    "result": {
+      "Commands": [
+        "BroadcastTransaction",
+        "BroadcastTransactions",
+        "Call",
+        "ConnectChain",
+        "GetBlockHeight",
+        "GetBlockInfo",
+        "GetBlockStateSet",
+        "GetCommands",
+        "GetContractAbi",
+        "GetDposStatus",
+        "GetInvalidBlockCount",
+        "GetNodeStatus",
+        "GetParentChainBlockInfo",
+        "GetProposal",
+        "GetRollBackTimes",
+        "GetTransactionMerklePath",
+        "GetTransactionPoolSize",
+        "GetTransactionResult",
+        "GetTransactionsResult"
+      ]
+    },
+    "id": 1
   }
   ```
 ### 2.2 connect to chain - ConnectChain
@@ -122,26 +122,26 @@
 * request
   ```
   {
-  	"jsonrpc": "2.0",
-  	"method":"ConnectChain",
-  	"params":{},
-  	"id":1
+    "jsonrpc": "2.0",
+    "method":"ConnectChain",
+    "params":{},
+    "id":1
   }
   ```
 * response
   ```
   {
-      "jsonrpc": "2.0",
-      "id": 1,
-      "result": {
-          "AElf.Contracts.Genesis": "ELF_6jPmaBi4U8Q6E1skXLM9ubDykwYmMUpm3QbeqZSZV3NyotD",
-          "AElf.Contracts.CrossChain": "ELF_3M7ZNgNXGEMCKZqH9gQGfJZznTzuB9uGN778fs2AQBPxvLL",
-          "AElf.Contracts.Authorization": "ELF_4fTFpCNDKqwe89Kspv9fMkbgwcBqZ3n3cYfx2NiJgFMcTzj",
-          "AElf.Contracts.Token": "ELF_4Qna4KWEr9XyxewGNHku1gwUvqtfsARSHcwjd3WXBpLw9Yx",
-          "AElf.Contracts.Consensus": "ELF_hQZE5kPUVH8BtVMvKfLVMYeNRYE1xB2RzQVn1E5j5zwb9t",
-          "AElf.Contracts.Dividends": "ELF_31mYS4XUELqkCC7gpBvdakKStZfDvXCSc2uzdX9o2vzhVrq",
-          "ChainId": "AELF"
-      }
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "AElf.Contracts.Genesis": "ELF_6jPmaBi4U8Q6E1skXLM9ubDykwYmMUpm3QbeqZSZV3NyotD",
+      "AElf.Contracts.CrossChain": "ELF_3M7ZNgNXGEMCKZqH9gQGfJZznTzuB9uGN778fs2AQBPxvLL",       
+      "AElf.Contracts.Authorization": "ELF_4fTFpCNDKqwe89Kspv9fMkbgwcBqZ3n3cYfx2NiJgFMcTzj",
+      "AElf.Contracts.Token": "ELF_4Qna4KWEr9XyxewGNHku1gwUvqtfsARSHcwjd3WXBpLw9Yx",
+      "AElf.Contracts.Consensus": "ELF_hQZE5kPUVH8BtVMvKfLVMYeNRYE1xB2RzQVn1E5j5zwb9t",
+      "AElf.Contracts.Dividends": "ELF_31mYS4XUELqkCC7gpBvdakKStZfDvXCSc2uzdX9o2vzhVrq",
+      "ChainId": "AELF"
+    }
   }
   ```
 ### 2.3 Get contract Abi - GetContractAbi [address]
@@ -150,23 +150,23 @@
 * request
   ```
   {
-      "jsonrpc": "2.0",
-      "method": "GetContractAbi",
-      "params": {
-        "address": "ELF_6jPmaBi4U8Q6E1skXLM9ubDykwYmMUpm3QbeqZSZV3NyotD"
-      },
-      "id": 1
+    "jsonrpc": "2.0",
+    "method": "GetContractAbi",
+    "params": {
+      "address": "ELF_6jPmaBi4U8Q6E1skXLM9ubDykwYmMUpm3QbeqZSZV3NyotD"
+    },
+    "id": 1
   }
   ```
 * response
   ```
   {
-      "jsonrpc": "2.0",
-      "id": 1,
-      "result": {
-          "Address": "ELF_6jPmaBi4U8Q6E1skXLM9ubDykwYmMUpm3QbeqZSZV3NyotD",
-          "Abi": "0a2841456c662e436f6e7472616374732e47656e657369732e4261736963436f6e74726163745a65726f12280a1b43757272656e74436f6e747261637453657269616c4e756d6265721a05756c6f6e672001300112450a0f476574436f6e7472616374496e666f12260a1341456c662e436f6d6d6f6e2e41646472657373120f636f6e7472616374416464726573731a06737472696e672001300112570a11496e6974536d617274436f6e747261637412150a05756c6f6e67120c73657269616c4e756d626572120f0a03696e74120863617465676f7279120e0a06627974655b5d1204636f64651a06627974655b5d2801300112420a134465706c6f79536d617274436f6e7472616374120f0a03696e74120863617465676f7279120e0a06627974655b5d1204636f64651a06627974655b5d2801300112590a13557064617465536d617274436f6e747261637412260a1341456c662e436f6d6d6f6e2e41646472657373120f636f6e747261637441646472657373120e0a06627974655b5d1204636f64651a06627974655b5d2801300112660a134368616e6765436f6e74726163744f776e657212260a1341456c662e436f6d6d6f6e2e41646472657373120f636f6e747261637441646472657373121f0a1341456c662e436f6d6d6f6e2e4164647265737312086e65774f776e65721a04766f6964300112530a10476574436f6e74726163744f776e657212260a1341456c662e436f6d6d6f6e2e41646472657373120f636f6e7472616374416464726573731a1341456c662e436f6d6d6f6e2e4164647265737320013001124f0a0f476574436f6e74726163744861736812260a1341456c662e436f6d6d6f6e2e41646472657373120f636f6e7472616374416464726573731a1041456c662e436f6d6d6f6e2e48617368200130011a8e010a2e41456c662e436f6e7472616374732e47656e657369732e436f6e74726163744861734265656e4465706c6f796564121e0a1341456c662e436f6d6d6f6e2e41646472657373120743726561746f72121e0a1341456c662e436f6d6d6f6e2e41646472657373120741646472657373121c0a1041456c662e436f6d6d6f6e2e486173681208436f6465486173681a700a3141456c662e436f6e7472616374732e47656e657369732e53696465436861696e4372656174696f6e5265717565737465641a1e0a1341456c662e436f6d6d6f6e2e41646472657373120743726561746f721a1b0a1041456c662e436f6d6d6f6e2e486173681207436861696e49641a8e010a2a41456c662e436f6e7472616374732e47656e657369732e4f776e65724861734265656e4368616e676564121e0a1341456c662e436f6d6d6f6e2e41646472657373120741646472657373121f0a1341456c662e436f6d6d6f6e2e4164647265737312084f6c644f776e6572121f0a1341456c662e436f6d6d6f6e2e4164647265737312084e65774f776e6572"
-      }
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "Address": "ELF_6jPmaBi4U8Q6E1skXLM9ubDykwYmMUpm3QbeqZSZV3NyotD",
+      "Abi": "0a2841456c662e436f6e7472616374732e47656e657369732e4261736963436f6e74726163745a65726f12280a1b43757272656e74436f6e747261637453657269616c4e756d6265721a05756c6f6e672001300112450a0f476574436f6e7472616374496e666f12260a1341456c662e436f6d6d6f6e2e41646472657373120f636f6e7472616374416464726573731a06737472696e672001300112570a11496e6974536d617274436f6e747261637412150a05756c6f6e67120c73657269616c4e756d626572120f0a03696e74120863617465676f7279120e0a06627974655b5d1204636f64651a06627974655b5d2801300112420a134465706c6f79536d617274436f6e7472616374120f0a03696e74120863617465676f7279120e0a06627974655b5d1204636f64651a06627974655b5d2801300112590a13557064617465536d617274436f6e747261637412260a1341456c662e436f6d6d6f6e2e41646472657373120f636f6e747261637441646472657373120e0a06627974655b5d1204636f64651a06627974655b5d2801300112660a134368616e6765436f6e74726163744f776e657212260a1341456c662e436f6d6d6f6e2e41646472657373120f636f6e747261637441646472657373121f0a1341456c662e436f6d6d6f6e2e4164647265737312086e65774f776e65721a04766f6964300112530a10476574436f6e74726163744f776e657212260a1341456c662e436f6d6d6f6e2e41646472657373120f636f6e7472616374416464726573731a1341456c662e436f6d6d6f6e2e4164647265737320013001124f0a0f476574436f6e74726163744861736812260a1341456c662e436f6d6d6f6e2e41646472657373120f636f6e7472616374416464726573731a1041456c662e436f6d6d6f6e2e48617368200130011a8e010a2e41456c662e436f6e7472616374732e47656e657369732e436f6e74726163744861734265656e4465706c6f796564121e0a1341456c662e436f6d6d6f6e2e41646472657373120743726561746f72121e0a1341456c662e436f6d6d6f6e2e41646472657373120741646472657373121c0a1041456c662e436f6d6d6f6e2e486173681208436f6465486173681a700a3141456c662e436f6e7472616374732e47656e657369732e53696465436861696e4372656174696f6e5265717565737465641a1e0a1341456c662e436f6d6d6f6e2e41646472657373120743726561746f721a1b0a1041456c662e436f6d6d6f6e2e486173681207436861696e49641a8e010a2a41456c662e436f6e7472616374732e47656e657369732e4f776e65724861734265656e4368616e676564121e0a1341456c662e436f6d6d6f6e2e41646472657373120741646472657373121f0a1341456c662e436f6d6d6f6e2e4164647265737312084f6c644f776e6572121f0a1341456c662e436f6d6d6f6e2e4164647265737312084e65774f776e6572"
+    }
   }
   ```
 ### 2.4 Call contract readonly method - Call [rawTransaction]
@@ -175,12 +175,12 @@
 * request
   ```
   {
-      "jsonrpc": "2.0",
-      "method": "Call",
-      "params": {
-        "rawTransaction": "xxxxxxxxxxxx"
-      },
-      "id": 1
+    "jsonrpc": "2.0",
+    "method": "Call",
+    "params": {
+    "rawTransaction": "xxxxxxxxxxxx"
+    },
+    "id": 1
   }
   ```
 * response
@@ -199,11 +199,11 @@
 * request
   ```
   {
-  	"jsonrpc":"2.0",
-  	"method":"BroadcastTransaction",
-  	"params":{
-  		"rawTransaction":"xxxxxxxxxxxx"
-  	},
+    "jsonrpc":"2.0",
+    "method":"BroadcastTransaction",
+    "params":{
+  	"rawTransaction":"xxxxxxxxxxxx"
+    },
     "id": 1
   }
   ```
@@ -308,13 +308,13 @@
 * request
   ```
   {
-  	"jsonrpc":"2.0",
-  	"method":"GetTransactionsResult",
-  	"params":{
-  		"blockHash":"28a5b78bf7b7ad3b3d96daba5a5d52d59d03c742097812eabd0cc6c36ed663e1",
-  		"offset":0,
-  		"num":10
-  	},
+    "jsonrpc":"2.0",
+    "method":"GetTransactionsResult",
+    "params":{
+  	"blockHash":"28a5b78bf7b7ad3b3d96daba5a5d52d59d03c742097812eabd0cc6c36ed663e1",
+  	"offset":0,
+  	"num":10
+    },
     "id": 1
   }
   ```
@@ -429,84 +429,84 @@
 * method: post
 * url: http://localhost:5000/chain
 * request
-```
-{
-	"jsonrpc": "2.0",
-	"method":"GetTransactionPoolSize",
-	"params":{},
-	"id": 1
-}
-```
+  ```
+  {
+    "jsonrpc": "2.0",
+    "method":"GetTransactionPoolSize",
+    "params":{},
+    "id": 1
+  }
+  ```
 * response
-```
-{
+  ```
+  {
     "jsonrpc": "2.0",
     "id": 1,
     "result": {
         "CurrentTransactionPoolSize": 22
     }
-}
-```
+  }
+  ```
 ### 2.13 Check dpos - GetDposStatus
 * method: post
 * url: http://localhost:5000/chain
 * request
-```
-{
-	"jsonrpc": "2.0",
-	"method":"GetDposStatus",
-	"params":{},
-	"id":1
-}
-```
+  ```
+  {
+     "jsonrpc": "2.0",
+     "method":"GetDposStatus",
+     "params":{},
+     "id":1
+  }
+  ```
 * response
-```
-{
+  ```
+  {
     "jsonrpc": "2.0",
     "id": 1,
     "result": {
         "IsAlive": true
     }
-}
-```
+  }
+  ```
 ### 2.14 Check chain fork status - GetNodeStatus
 * method: post
 * url: http://localhost:5000/chain
 * request
-```
-{
-	"jsonrpc": "2.0",
-	"method":"GetNodeStatus",
-	"params":{},
-	"id":1
-}
-```
+  ```
+  {
+    "jsonrpc": "2.0",
+    "method":"GetNodeStatus",
+    "params":{},
+    "id":1
+  }
+  ```
 * response
-```
-{
+  ```
+  {
     "jsonrpc": "2.0",
     "id": 1,
     "result": {
         "IsForked": false
     }
-}
-```
+  }
+  ```
 ## 3 Net(/net)
 ### 3.1 Get peers - GetPeers
 * method: post
 * url: http://localhost:5000/net
 * request
-```
-{
-	"jsonrpc":"2.0",
-	"method":"GetPeers",
-	"params":{},
-	"id":1
-}
-```
+  ```
+  {
+    "jsonrpc":"2.0",
+    "method":"GetPeers",
+    "params":{},
+    "id":1
+  }
+  ```
 * response
-```
-{
+  ```
+  {
     "jsonrpc": "2.0",
     "id": 1,
     "result": {
@@ -528,57 +528,57 @@
             }
         ]
     }
-}
-```
+  }
+  ```
 
 ### 3.2 Add peer - AddPeer [address]
 * method: post
 * url: http://localhost:5000/net
 * request
-```
-{
-	"jsonrpc":"2.0",
-	"id": 1,
-	"method":"AddPeer",
-	"params":{
-		"address":"192.168.197.13:6800"
-	}
-}
-```
+  ```
+  {
+    "jsonrpc":"2.0",
+    "id": 1,
+    "method":"AddPeer",
+    "params":{
+	"address":"192.168.197.13:6800"
+    }
+  }
+  ```
 * response
-```
-{
+  ```
+  {
     "jsonrpc": "2.0",
     "id": 1,
     "result": {
         true
     }
-}
-```
+  }
+  ```
 ### 3.3 Remove peer - RemovePeer [address]
 * method: post
 * url: http://localhost:5000/net
 * request
-```
-{
-	"jsonrpc":"2.0",
-	"id":1,
-	"method":"RemovePeer",
-	"params":{
-		"address":"192.168.197.13:6800"
-	}
-}
-```
+  ```
+  {
+    "jsonrpc":"2.0",
+    "id":1,
+    "method":"RemovePeer",
+    "params":{
+	"address":"192.168.197.13:6800"
+    }
+  }
+  ```
 * response
-```
-{
+  ```
+  {
     "jsonrpc": "2.0",
     "id": 1,
     "result": {
         true
     }
-}
-```
+  }
+  ```
 
 ## Request with command(curl)
 ### eg1: GetBlockInfo
