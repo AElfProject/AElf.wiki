@@ -1,11 +1,11 @@
 ## The command line tool
-CLI2 is built on top of the js library [aelf.js](https://github.com/AElfProject/aelf-sdk.js).
+CLI is built on top of the js library [aelf.js](https://github.com/AElfProject/aelf-sdk.js).
 
 To use the tool just run it with `dotnet` like:
 ```bash
-> dotnet AElf.CLI2.dll 
+> dotnet AElf.CLI.dll 
 AElf 1.0.0
-Copyright (C) 2018 AElf.CLI2
+Copyright (C) 2018 AElf.CLI
 ERROR(S):
 No verb selected.
 
@@ -37,9 +37,9 @@ If you run the dll without providing any arguments, it lists out all the command
 
 You can get the options detail for a specific command like:
 ```
-> dotnet AElf.CLI2.dll help create
+> dotnet AElf.CLI.dll help create
 AElf 1.0.0
-Copyright (C) 2018 AElf.CLI2
+Copyright (C) 2018 AElf.CLI
 
   -d, --datadir     The directory that contains the files. Default from env 
                     variable: AELF_CLI_DATADIR
@@ -85,7 +85,7 @@ The `create` command doesn't have command specific options besides the four comm
 
     ```bash
     > export AELF_CLI_DATADIR=~/.local/share/aelf
-    > dotnet AElf.CLI2.dll create
+    > dotnet AElf.CLI.dll create
     Your wallet info is :
     Mnemonic    : refuse bring kitten runway satoshi method patient later yard concert job dragon
     Private Key : 140b77f91b6f48748bcba43d93beba6b0b3a067bce3e91cdc4de698ecfa7edec
@@ -101,7 +101,7 @@ The `create` command doesn't have command specific options besides the four comm
 
     ```bash
     > export AELF_CLI_DATADIR=~/.local/share/aelf
-    > dotnet AElf.CLI2.dll deploy 1 ../../../../AElf.Contracts.Token/bin/Debug/netstandard2.0/AElf.Contracts.Token.dll --endpoint=http://localhost:1234 --account=ELF_2jzk2xXHdru6oCGiSyy6mqxTtkWyFbdgBkmrPwNnT5Higm6Tum
+    > dotnet AElf.CLI.dll deploy 1 ../../../../AElf.Contracts.Token/bin/Debug/netstandard2.0/AElf.Contracts.Token.dll --endpoint=http://localhost:1234 --account=ELF_2jzk2xXHdru6oCGiSyy6mqxTtkWyFbdgBkmrPwNnT5Higm6Tum
     Unlocking account ...
     Enter the password: 
     Deploying contract ...                                                          
@@ -111,7 +111,7 @@ The `create` command doesn't have command specific options besides the four comm
     ```
 1. Query an ABI (for a contract)
     ```bash
-    > dotnet AElf.CLI2.dll get-abi ELF_2GimnsxGhZXiScZjW8xhDhHYWdYdyfZPbyWcj1AoM4PWUcq5VJ --endpoint=http://localhost:1234
+    > dotnet AElf.CLI.dll get-abi ELF_2GimnsxGhZXiScZjW8xhDhHYWdYdyfZPbyWcj1AoM4PWUcq5VJ --endpoint=http://localhost:1234
     {
         "Name": "AElf.Contracts.Token.TokenContract",
         "Methods": [
@@ -159,7 +159,7 @@ The `create` command doesn't have command specific options besides the four comm
     ```
 1. Query ABI for method
     ```bash
-    > dotnet AElf.CLI2.dll get-abi ELF_2GimnsxGhZXiScZjW8xhDhHYWdYdyfZPbyWcj1AoM4PWUcq5VJ Initialize  --endpoint=http://localhost:1234
+    > dotnet AElf.CLI.dll get-abi ELF_2GimnsxGhZXiScZjW8xhDhHYWdYdyfZPbyWcj1AoM4PWUcq5VJ Initialize  --endpoint=http://localhost:1234
     {
         "Name": "Initialize",
         "Params": [
@@ -187,7 +187,7 @@ The `create` command doesn't have command specific options besides the four comm
 1. Send a transaction
 
     ```bash
-    > dotnet AElf.CLI2.dll send ELF_2GimnsxGhZXiScZjW8xhDhHYWdYdyfZPbyWcj1AoM4PWUcq5VJ Initialize '["ELF", "ELF Token", 1000000000, 0]' --endpoint=http://localhost:1234 --account=ELF_2jzk2xXHdru6oCGiSyy6mqxTtkWyFbdgBkmrPwNnT5Higm6Tum
+    > dotnet AElf.CLI.dll send ELF_2GimnsxGhZXiScZjW8xhDhHYWdYdyfZPbyWcj1AoM4PWUcq5VJ Initialize '["ELF", "ELF Token", 1000000000, 0]' --endpoint=http://localhost:1234 --account=ELF_2jzk2xXHdru6oCGiSyy6mqxTtkWyFbdgBkmrPwNnT5Higm6Tum
     Unlocking account ...
     Enter the password: 
     {                   
@@ -198,7 +198,7 @@ The `create` command doesn't have command specific options besides the four comm
 1. Get transaction result (Note: `--account` is not required)
 
     ```bash
-    > dotnet AElf.CLI2.dll get-tx-result cdb31bb11a2730db3c765941a4260ddeeeed8c38d39f33f7f16cc3dda820a304 --endpoint=http://localhost:1234 
+    > dotnet AElf.CLI.dll get-tx-result cdb31bb11a2730db3c765941a4260ddeeeed8c38d39f33f7f16cc3dda820a304 --endpoint=http://localhost:1234 
     {
         "result": {
             "tx_status": "Mined",
@@ -223,7 +223,7 @@ The `create` command doesn't have command specific options besides the four comm
 1. Get block height
 
     ```bash
-    > dotnet AElf.CLI2.dll get-blk-height  --endpoint=http://localhost:1234
+    > dotnet AElf.CLI.dll get-blk-height  --endpoint=http://localhost:1234
     {
         "result": {
             "block_height": "3934"
@@ -235,7 +235,7 @@ The `create` command doesn't have command specific options besides the four comm
 1. Get block info
 
     ```bash
-    > dotnet AElf.CLI2.dll get-blk-info 3934 true --endpoint=http://localhost:1234
+    > dotnet AElf.CLI.dll get-blk-info 3934 true --endpoint=http://localhost:1234
     {
         "result": {
             "Blockhash": "d4efe5ad8f4fbaef0799b6bf6f055831ff9bb4ce44a290dcc9d38b074c9a461d",
@@ -264,7 +264,7 @@ The `create` command doesn't have command specific options besides the four comm
 1. Get merkle path
 
     ```bash
-    > dotnet AElf.CLI2.dll get-merkle-path ef8add5e09cef123e4f9422944b907d6e5403e05cc17650380ac027a3aaaf372 --endpoint=http://localhost:1234
+    > dotnet AElf.CLI.dll get-merkle-path ef8add5e09cef123e4f9422944b907d6e5403e05cc17650380ac027a3aaaf372 --endpoint=http://localhost:1234
     {
         "merkle_path": "0a220a2004f2263b302e39a0588256b92c273c945c306441b5781f2a5dc6bf5bd2857ead",
         "parent_height": 0
@@ -276,7 +276,7 @@ The `create` command doesn't have command specific options besides the four comm
 Besides using the standard commands directly, you can also use `interactive` mode where you can use javascript to interact with the chain.
 
 ```bash
-> dotnet AElf.CLI2.dll interactive --endpoint=http://localhost:1234 --account=ELF_2jzk2xXHdru6oCGiSyy6mqxTtkWyFbdgBkmrPwNnT5Higm6Tum
+> dotnet AElf.CLI.dll interactive --endpoint=http://localhost:1234 --account=ELF_2jzk2xXHdru6oCGiSyy6mqxTtkWyFbdgBkmrPwNnT5Higm6Tum
 Unlocking account ...
 Enter the password: 
 Welcome to aelf interactive console. Type exit to terminate the program. Type dir to list objects.
