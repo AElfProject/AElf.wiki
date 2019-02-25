@@ -1,29 +1,5 @@
 ## 1 Wallet(/wallet)
-### 1.1 Create account - CreateAccount [password]
-* method: post
-* url: http://localhost:5000/wallet
-* request
-  ```
-  {
-    "jsonrpc":"2.0",
-    "method":"CreateAccount",
-    "params":{
-        "password":"123"
-    },
-    "id": 1
-  }
-  ```
-* response
-  ```
-  {
-    "jsonrpc": "2.0",
-    "result": {
-        true
-    },
-    "id": 1
-  }
-  ```
-### 1.2 List account - ListAccounts
+### 1.1 List account - ListAccounts
 * method: post
 * url: http://localhost:5000/wallet
 * request
@@ -49,7 +25,7 @@
     }
   }
   ```
-### 1.3 sign - SignHash [address, passwoord, hash]
+### 1.2 sign - SignHash [address, passwoord, hash]
 * method: post
 * url: http://localhost:5000/wallet
 * request
@@ -103,6 +79,7 @@
         "GetBlockStateSet",
         "GetCommands",
         "GetContractAbi",
+        "GetBlockStateSet",
         "GetDposStatus",
         "GetInvalidBlockCount",
         "GetNodeStatus",
@@ -140,7 +117,7 @@
       "AElf.Contracts.CrossChain": "ELF_3M7ZNgNXGEMCKZqH9gQGfJZznTzuB9uGN778fs2AQBPxvLL",       
       "AElf.Contracts.Authorization": "ELF_4fTFpCNDKqwe89Kspv9fMkbgwcBqZ3n3cYfx2NiJgFMcTzj",
       "AElf.Contracts.Token": "ELF_4Qna4KWEr9XyxewGNHku1gwUvqtfsARSHcwjd3WXBpLw9Yx",
-      "AElf.Contracts.Consensus": "ELF_hQZE5kPUVH8BtVMvKfLVMYeNRYE1xB2RzQVn1E5j5zwb9t",
+      "AElf.Contracts.Consensus.DPoS": "ELF_hQZE5kPUVH8BtVMvKfLVMYeNRYE1xB2RzQVn1E5j5zwb9t",
       "AElf.Contracts.Dividends": "ELF_31mYS4XUELqkCC7gpBvdakKStZfDvXCSc2uzdX9o2vzhVrq",
       "ChainId": "AELF"
     }
@@ -481,7 +458,7 @@
     "method":"GetNodeStatus",
     "params":{},
     "id":1
-  }
+   }
   ```
 * response
   ```
@@ -493,6 +470,37 @@
     }
   }
   ```
+### 2.15 Check block status - GetBlockStateSet
+* method: post
+* url: http://localhost:5000/chain
+* request
+  ```
+  {
+  "jsonrpc": "2.0",
+  "method":"GetBlockStateSet",
+  "params":{
+      "blockHash":"c11ef2b93f8ebc68242ef242ec5ed35a381e291bba13b4e72a0789042caf085a"
+    },
+  "id":1
+  }
+  ```
+* response
+  ```
+  {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+        "BlockHash": "c11ef2b93f8ebc68242ef242ec5ed35a381e291bba13b4e72a0789042caf085a",
+        "PreviousHash": "d4652580c8ba3e161e617527a3e0725769beaf609c7aa0d2e1c538fa51d28a96",
+        "BlockHeight": "200",
+        "Changes": {
+            "ELF_3sXEJQhEYUXaYgtdX4aePekYeM8yTkgtQ4T1wff2XhawjF6/CurrentRoundNumberField": "ZA==",
+            "ELF_3sXEJQhEYUXaYgtdX4aePekYeM8yTkgtQ4T1wff2XhawjF6/RoundsMap/\"100\"": "CGQSpQIKggEwNGFhYTM1YzA1YTliYjM3MjhiMTY1YmU5ZWI2ZDk0MjA3ZjVmZjExMzQ3ZThlZWY4NWU1ZjA1ZGI5NWU5ZTc3MWYyOWE1OGNiNWJhNTM1NmFiN2Y3ZTAxY2Y2NDIxY2NkZGUxOTUwNWU4OTZmYTdhNjMyNWRhNzQzOGU5MTE5YjNmEp0BCAEQATIMCMfMzeMFENjP/tABOMQBWoIBMDRhYWEzNWMwNWE5YmIzNzI4YjE2NWJlOWViNmQ5NDIwN2Y1ZmYxMTM0N2U4ZWVmODVlNWYwNWRiOTVlOWU3NzFmMjlhNThjYjViYTUzNTZhYjdmN2UwMWNmNjQyMWNjZGRlMTk1MDVlODk2ZmE3YTYzMjVkYTc0MzhlOTExOWIzZoABARigHyAB"
+         }
+      }
+  }
+  ```
+
 ## 3 Net(/net)
 ### 3.1 Get peers - GetPeers
 * method: post
@@ -584,7 +592,7 @@
 
 ## Request with command(curl)
 ### eg1: GetBlockInfo
-curl -H "Content-Type:application/json" -H "Accept:application/json" -X POST --data '{"jsonrpc":"2.0","method":"GetBlockInfo","params":{"blockHeight":1,"includeTransactions":true},"id":0}' http://localhost:5000/chain
+curl -H "Content-Type:application/json" -H "Accept:application/json" -X POST --data '{"jsonrpc":"2.0","method":"GetBlockInfo","params":{"blockHeight":1,"includeTransactions":true},"id":0}' --url http://localhost:5000/chain
 
 ### eg2: ConnectChain
-curl -H "Content-Type:application/json" -H "Accept:application/json" -X POST --data '{"jsonrpc":"2.0","method":"ConnectChain","params":{},"id":0}' http://localhost:5000/chain
+curl -H "Content-Type:application/json" -H "Accept:application/json" -X POST --data '{"jsonrpc":"2.0","method":"ConnectChain","params":{},"id":0}' --url http://localhost:5000/chain
