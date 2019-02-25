@@ -79,7 +79,6 @@
         "GetBlockStateSet",
         "GetCommands",
         "GetContractAbi",
-        "GetBlockStateSet",
         "GetDposStatus",
         "GetInvalidBlockCount",
         "GetNodeStatus",
