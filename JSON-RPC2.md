@@ -257,7 +257,7 @@
     "jsonrpc": "2.0",
     "method": "GetTransactionResult",
     "params": {
-      "transactionId": "0xa8af11051857b79fd411acec1db55dc5a04c31d0cf276075c9e8d17c2112422b"
+      "transactionId": "8368ce224590b18458bda58ba324d1bd4647bdfad20a7444e4652a60ca5c5cf7"
     },
     "id": 1
   }
@@ -268,14 +268,21 @@
     "jsonrpc": "2.0",
     "id": 1,
     "result": {
-      "TransactionStatus": "Mined",
-      "TransactionInfo": {
-        "TransactionId": "0xa8af11051857b79fd411acec1db55dc5a04c31d0cf276075c9e8d17c2112422b",
-        "From": "0x046a102ff41721d470553eee31c4aead4c18",
-        "To": "0xda16b80557c2232149449618b6797f513029",
-        "Method": "PublishOutValueAndSignature"
-      },
-      "Return": "0x"
+        "TransactionId": "8368ce224590b18458bda58ba324d1bd4647bdfad20a7444e4652a60ca5c5cf7",
+        "Status": "Mined",
+        "Logs": [
+            {
+                "Address": "3AhZRe8RvTiZUBdcqCsv37K46bMU2L2hH81JF8jKAnAUup9",
+                "Topics": [
+                    "h7QuQMKikOAdh7chvzgcPF4lnR6wpGYOQf2/i8c/fd0=",
+                    "7sOpl2DV7eC6lP3+2ZonpGB2Ve+jvzBjou8EJ3XTMQg=",
+                    "tG1zXS1F39BW0KbnAXgkhAnvKs2JyUpoyLh/NAdv83c="
+                ],
+                "Data": "CJBO"
+            }
+        ],
+        "Bloom": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACgAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAAA==",
+        "BlockNumber": "588"
     }
   }
   ```
@@ -289,7 +296,7 @@
     "jsonrpc":"2.0",
     "method":"GetTransactionsResult",
     "params":{
-  	"blockHash":"28a5b78bf7b7ad3b3d96daba5a5d52d59d03c742097812eabd0cc6c36ed663e1",
+  	"blockHash":"4d0ace38e4231cc62c215677f6bd4dcd10d7623aa04a02de2499bcad8a075dbc",
   	"offset":0,
   	"num":10
     },
@@ -301,45 +308,18 @@
   {
     "jsonrpc": "2.0",
     "id": 1,
-    "result": {
-      [
+    "result": [
         {
-          "TransactionStatus": "Failed",
-          "TransactionInfo": {
-          "TransactionId": "6c24660eb50d3f414da3dc8d1be4f75587e40fda3010048c1259092b08e5c5fe",
-          "From": "ELF_3SMq6XUt2ogboq3fTXwKF6bs3zt9f3EBqsMfDpVzvaX4U4K",
-          "To": "ELF_4Qna4KWEr9XyxewGNHku1gwUvqtfsARSHcwjd3WXBpLw9Yx",
-          "RefBlockNumber": 95,
-          "RefBlockPrefix": "9ac4f95b",
-          "Method": "ClaimTransactionFees",
-          "Params": "99",
-          "SignatureState": "SignatureValid",
-          "RefBlockState": "RefBlockValid",
-          "ExecutionState": "TransactionExecuted",
-          "ExecutedInBlock": 100
-        }
-      },
-      {
-          "TransactionStatus": "Mined",
-          "TransactionInfo": {
-          "TransactionId": "ba5bdc4341078e771284a80eea6b6635d90f41dd137b0a84b5446136db2a9e62",
-          "From": "ELF_3SMq6XUt2ogboq3fTXwKF6bs3zt9f3EBqsMfDpVzvaX4U4K",
-          "To": "ELF_hQZE5kPUVH8BtVMvKfLVMYeNRYE1xB2RzQVn1E5j5zwb9t",
-          "RefBlockNumber": 95,
-          "RefBlockPrefix": "9ac4f95b",
-          "Method": "PackageOutValue",
-          "Params": "",
-          "SignatureState": "SignatureValid",
-          "RefBlockState": "RefBlockValid",
-          "ExecutionState": "TransactionExecuted",
-          "ExecutedInBlock": 100
+            "TransactionId": "3f72c9ab3ab1679c03ce674cfd8ccce7e56824da2b56618f27dc68e404a4b356",
+            "Status": "Mined",
+            "BlockNumber": "625"
         },
-        "BlockNumber": 100,
-        "BlockHash": "28a5b78bf7b7ad3b3d96daba5a5d52d59d03c742097812eabd0cc6c36ed663e1",
-        "Return": ""
-      }
-      ]
-    }
+        {
+            "TransactionId": "5799d440fff31f692e6936af52271c321982bdd8db4201d10fa6a0e96c36d51d",
+            "Status": "Mined",
+            "BlockNumber": "625"
+        }
+    ]
   }
   ```
 ### 2.10 Get block height - GetBlockHeight
