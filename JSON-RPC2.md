@@ -112,12 +112,12 @@
     "jsonrpc": "2.0",
     "id": 1,
     "result": {
-      "AElf.Contracts.Genesis": "ELF_6jPmaBi4U8Q6E1skXLM9ubDykwYmMUpm3QbeqZSZV3NyotD",
-      "AElf.Contracts.CrossChain": "ELF_3M7ZNgNXGEMCKZqH9gQGfJZznTzuB9uGN778fs2AQBPxvLL",       
-      "AElf.Contracts.Authorization": "ELF_4fTFpCNDKqwe89Kspv9fMkbgwcBqZ3n3cYfx2NiJgFMcTzj",
-      "AElf.Contracts.Token": "ELF_4Qna4KWEr9XyxewGNHku1gwUvqtfsARSHcwjd3WXBpLw9Yx",
-      "AElf.Contracts.Consensus.DPoS": "ELF_hQZE5kPUVH8BtVMvKfLVMYeNRYE1xB2RzQVn1E5j5zwb9t",
-      "AElf.Contracts.Dividends": "ELF_31mYS4XUELqkCC7gpBvdakKStZfDvXCSc2uzdX9o2vzhVrq",
+      "AElf.Contracts.Genesis": "6jPmaBi4U8Q6E1skXLM9ubDykwYmMUpm3QbeqZSZV3NyotD",
+      "AElf.Contracts.CrossChain": "3M7ZNgNXGEMCKZqH9gQGfJZznTzuB9uGN778fs2AQBPxvLL",       
+      "AElf.Contracts.Authorization": "4fTFpCNDKqwe89Kspv9fMkbgwcBqZ3n3cYfx2NiJgFMcTzj",
+      "AElf.Contracts.Token": "4Qna4KWEr9XyxewGNHku1gwUvqtfsARSHcwjd3WXBpLw9Yx",
+      "AElf.Contracts.Consensus.DPoS": "hQZE5kPUVH8BtVMvKfLVMYeNRYE1xB2RzQVn1E5j5zwb9t",
+      "AElf.Contracts.Dividends": "31mYS4XUELqkCC7gpBvdakKStZfDvXCSc2uzdX9o2vzhVrq",
       "ChainId": "AELF"
     }
   }
@@ -131,7 +131,7 @@
     "jsonrpc": "2.0",
     "method": "GetContractAbi",
     "params": {
-      "address": "ELF_6jPmaBi4U8Q6E1skXLM9ubDykwYmMUpm3QbeqZSZV3NyotD"
+      "address": "6jPmaBi4U8Q6E1skXLM9ubDykwYmMUpm3QbeqZSZV3NyotD"
     },
     "id": 1
   }
@@ -142,7 +142,7 @@
     "jsonrpc": "2.0",
     "id": 1,
     "result": {
-      "Address": "ELF_6jPmaBi4U8Q6E1skXLM9ubDykwYmMUpm3QbeqZSZV3NyotD",
+      "Address": "6jPmaBi4U8Q6E1skXLM9ubDykwYmMUpm3QbeqZSZV3NyotD",
       "Abi": "0a2841456c662e436f6e7472616374732e47656e657369732e4261736963436f6e74726163745a65726f12280a1b43757272656e74436f6e747261637453657269616c4e756d6265721a05756c6f6e672001300112450a0f476574436f6e7472616374496e666f12260a1341456c662e436f6d6d6f6e2e41646472657373120f636f6e7472616374416464726573731a06737472696e672001300112570a11496e6974536d617274436f6e747261637412150a05756c6f6e67120c73657269616c4e756d626572120f0a03696e74120863617465676f7279120e0a06627974655b5d1204636f64651a06627974655b5d2801300112420a134465706c6f79536d617274436f6e7472616374120f0a03696e74120863617465676f7279120e0a06627974655b5d1204636f64651a06627974655b5d2801300112590a13557064617465536d617274436f6e747261637412260a1341456c662e436f6d6d6f6e2e41646472657373120f636f6e747261637441646472657373120e0a06627974655b5d1204636f64651a06627974655b5d2801300112660a134368616e6765436f6e74726163744f776e657212260a1341456c662e436f6d6d6f6e2e41646472657373120f636f6e747261637441646472657373121f0a1341456c662e436f6d6d6f6e2e4164647265737312086e65774f776e65721a04766f6964300112530a10476574436f6e74726163744f776e657212260a1341456c662e436f6d6d6f6e2e41646472657373120f636f6e7472616374416464726573731a1341456c662e436f6d6d6f6e2e4164647265737320013001124f0a0f476574436f6e74726163744861736812260a1341456c662e436f6d6d6f6e2e41646472657373120f636f6e7472616374416464726573731a1041456c662e436f6d6d6f6e2e48617368200130011a8e010a2e41456c662e436f6e7472616374732e47656e657369732e436f6e74726163744861734265656e4465706c6f796564121e0a1341456c662e436f6d6d6f6e2e41646472657373120743726561746f72121e0a1341456c662e436f6d6d6f6e2e41646472657373120741646472657373121c0a1041456c662e436f6d6d6f6e2e486173681208436f6465486173681a700a3141456c662e436f6e7472616374732e47656e657369732e53696465436861696e4372656174696f6e5265717565737465641a1e0a1341456c662e436f6d6d6f6e2e41646472657373120743726561746f721a1b0a1041456c662e436f6d6d6f6e2e486173681207436861696e49641a8e010a2a41456c662e436f6e7472616374732e47656e657369732e4f776e65724861734265656e4368616e676564121e0a1341456c662e436f6d6d6f6e2e41646472657373120741646472657373121f0a1341456c662e436f6d6d6f6e2e4164647265737312084f6c644f776e6572121f0a1341456c662e436f6d6d6f6e2e4164647265737312084e65774f776e6572"
     }
   }
@@ -359,9 +359,7 @@
   {
     "jsonrpc": "2.0",
     "id": 1,
-    "result": {
-      "BlockHeight": "4"
-    }
+    "result": 224
   }
   ```
 ### 2.11 Get block info - GetBlockInfo [blockHeight, includeTransactions]
@@ -385,21 +383,24 @@
     "jsonrpc": "2.0",
     "id": 1,
     "result": {
-      "Blockhash": "0x513a4c3cb13edeacc35973f1e3e9a4a59a15279c72c38812aa28bda8e1a2e6c0",
-      "Header": {
-        "PreviousBlockHash": "0xd971d13fc170019f38f8cc0b98025b81beda1005d6d69304c8feb069bc13e52c",
-        "MerkleTreeRootOfTransactions": "0x3656a993e9acb8d005c8e8991b76c0f6a64ad0fac8d0019c255632c9a43a2d47",
-        "MerkleTreeRootOfWorldState": "0xf1bb256349dff5b22631dac47d7a2d9d288b35cc2a866d94a9145806a05ca5ac",
-        "Time": "2018-08-03T11:11:56.832073Z",
-        "ChainId": "0xbf90a1dc9213a30ee8d30cc996f73a46c93f3072950db16d3ee68977d26d3918"
-     },
-     "Body": {
-        "TransactionsCount": 1,
-        "Transactions":[
-            "xxxxxxx",
-            "xxxxxxx"
-        ]
-     }
+        "BlockHash": "69f983fff6f9c782e922a3833d8b1bf46ffba4c78778c3b72821ff9f947c82c2",
+        "Header": {
+            "PreviousBlockHash": "4c2b258bed4368d75a3fcb63ed7dd11c50cbe64094aae1083679a1107dd5e441",
+            "MerkleTreeRootOfTransactions": "2d59602642fd98a073605a922757268a5fea3df838679168c8ab6000005f72e1",
+            "MerkleTreeRootOfWorldState": "6c49e50a020bfc8d1be6643c1d2756a94f00b8a7ec5e7f44ef706be402b44e17",
+            "SideChainTransactionsRoot": null,
+            "Height": "100",
+            "Time": "2019-03-05T10:15:04.1946747Z",
+            "ChainId": "AELF",
+            "Bloom": ""
+        },
+        "Body": {
+            "TransactionsCount": 2,
+            "Transactions": [
+                "45f5204097909ab01ee132865cb6cf5ffe4733fd922e81430443b9a2a5fd29de",
+                "b713762150cf8d98f0b5f5b6fee30ec8b51262cdb11aa801607b3eb947617ac2"
+            ]
+        }
     }
   }
   ```
@@ -518,25 +519,10 @@
   {
     "jsonrpc": "2.0",
     "id": 1,
-    "result": {
-        "Auth": 0,
-        "Peers": [
-            {
-                "Address": {
-                    "IpAddress": "192.168.197.34",
-                    "Port": 6800
-                },
-                "IsBp": true
-            },
-            {
-                "Address": {
-                    "IpAddress": "192.168.197.29",
-                    "Port": 6800
-                },
-                "IsBp": true
-            }
-        ]
-    }
+    "result": [
+        "192.168.197.56:6803",
+        "192.168.197.56:6802"
+    ]
   }
   ```
 
