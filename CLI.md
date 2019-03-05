@@ -87,13 +87,14 @@ The `create` command doesn't have command specific options besides the four comm
     > export AELF_CLI_DATADIR=~/.local/share/aelf
     > dotnet AElf.CLI.dll create
     Your wallet info is :
-    Mnemonic    : refuse bring kitten runway satoshi method patient later yard concert job dragon
-    Private Key : 140b77f91b6f48748bcba43d93beba6b0b3a067bce3e91cdc4de698ecfa7edec
-    Address     : ELF_nCXr7Bs8d7zkR5ixmM4QHQC1oN5CCaUVZW7VvhxXfhxz1mZMB
+    Mnemonic    : win kit pretty differ tattoo august build volcano critic anxiety corn crazy
+    Private Key : 225ae2452c9d7492cd1d6e999c3d4c9d4ff92e6536b62fa8d18410083dfc5bf1
+    Public Key : 0402064f20327cc2982252996a6ec6f3855edc480d78c859dbecdd20b016d29c8cb9d6d40b182c96bee8a82767adf5a1ef97ddfcf5d6e5c399909cdf39eb79fbcc
+    Address     : kqpozow6sfwnaoWLRzMA87tzr4YVLGjS2FqynaGZW7heMN
     Saving account info to file? (Y/N): y
     Enter a password: 
     Confirm password: 
-    Account info has been saved to "~/.local/share/aelf/keys/ELF_nCXr7Bs8d7zkR5ixmM4QHQC1oN5CCaUVZW7VvhxXfhxz1mZMB.ak"
+    Account info has been saved to "~/.local/share/aelf/keys/kqpozow6sfwnaoWLRzMA87tzr4YVLGjS2FqynaGZW7heMN.ak"
 
     ```
 
@@ -104,10 +105,11 @@ The `create` command doesn't have command specific options besides the four comm
     > dotnet AElf.CLI.dll deploy 1 ../../../../AElf.Contracts.Token/bin/Debug/netstandard2.0/AElf.Contracts.Token.dll --endpoint=http://localhost:1234 --account=ELF_2jzk2xXHdru6oCGiSyy6mqxTtkWyFbdgBkmrPwNnT5Higm6Tum
     Unlocking account ...
     Enter the password: 
-    Deploying contract ...                                                          
-    TxHash is: 5af49dfbd53b1607955e5ac1a62efceb5945136b9f8cfe9d2f7b3352a1740482     
-    TxStatus is: Mined                                                              
-    Address is: ELF_2GimnsxGhZXiScZjW8xhDhHYWdYdyfZPbyWcj1AoM4PWUcq5VJ              
+    Your public key is 04aaa35c05a9bb3728b165be9eb6d94207f5ff11347e8eef85e5f05db95e9e771f29a58cb5ba5356ab7f7e01cf6421ccdde19505e896fa7a6325da7438e9119b3f
+    connect..
+    Deploying contract ...                                       
+    TransactionId is: 5af49dfbd53b1607955e5ac1a62efceb5945136b9f8cfe9d2f7b3352a1740482     
+         
     ```
 1. Query an ABI (for a contract)
     ```bash
@@ -191,7 +193,7 @@ The `create` command doesn't have command specific options besides the four comm
     Unlocking account ...
     Enter the password: 
     {                   
-        hash: "cdb31bb11a2730db3c765941a4260ddeeeed8c38d39f33f7f16cc3dda820a304"
+        TransactionId: "cdb31bb11a2730db3c765941a4260ddeeeed8c38d39f33f7f16cc3dda820a304"
     } 
     ```
 
@@ -224,11 +226,7 @@ The `create` command doesn't have command specific options besides the four comm
 
     ```bash
     > dotnet AElf.CLI.dll get-blk-height  --endpoint=http://localhost:1234
-    {
-        "result": {
-            "block_height": "3934"
-        }
-    }
+      100
 
     ```
 
@@ -237,27 +235,24 @@ The `create` command doesn't have command specific options besides the four comm
     ```bash
     > dotnet AElf.CLI.dll get-blk-info 3934 true --endpoint=http://localhost:1234
     {
-        "result": {
-            "Blockhash": "d4efe5ad8f4fbaef0799b6bf6f055831ff9bb4ce44a290dcc9d38b074c9a461d",
-            "Header": {
-                "PreviousBlockHash": "95ea4865bfcb9d9e0954c05e2155b2b78aade522bca58ca80cda4de3aa2b283f",
-                "MerkleTreeRootOfTransactions": "26a6f74220079ae15033ae75c2ddc4fc10d6fcb7cea2690f137396f9ee054a54",
-                "MerkleTreeRootOfWorldState": "c4fa93e2db994ea82c263b7dd4a32acc411bad4a08baa03708c2babb9e883db9",
-                "SideChainTransactionsRoot": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-                "Index": "3934",
-                "Time": "2018-12-10T07:22:06.229809Z",
-                "ChainId": "AELF"
-            },
-            "Body": {
-                "TransactionsCount": 2,
-                "IndexedSideChainBlcokInfo": {},
-                "Transactions": [
-                    "ef8add5e09cef123e4f9422944b907d6e5403e05cc17650380ac027a3aaaf372",
-                    "04f2263b302e39a0588256b92c273c945c306441b5781f2a5dc6bf5bd2857ead"
-                ]
-            },
-            "CurrentTransactionPoolSize": 1
-        }
+      "Blockhash": "d4efe5ad8f4fbaef0799b6bf6f055831ff9bb4ce44a290dcc9d38b074c9a461d",
+      "Header": {
+        "PreviousBlockHash": "95ea4865bfcb9d9e0954c05e2155b2b78aade522bca58ca80cda4de3aa2b283f",
+        "MerkleTreeRootOfTransactions": "26a6f74220079ae15033ae75c2ddc4fc10d6fcb7cea2690f137396f9ee054a54",
+        "MerkleTreeRootOfWorldState": "c4fa93e2db994ea82c263b7dd4a32acc411bad4a08baa03708c2babb9e883db9",
+        "SideChainTransactionsRoot": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "Height": "3934",
+        "Time": "2018-12-10T07:22:06.229809Z"
+        "ChainId": "AELF",
+        "Bloom": ""
+       },
+      "Body": {
+        "TransactionsCount": 2,
+        "Transactions": [
+          "ef8add5e09cef123e4f9422944b907d6e5403e05cc17650380ac027a3aaaf372",
+          "04f2263b302e39a0588256b92c273c945c306441b5781f2a5dc6bf5bd2857ead"
+         ]
+       }
     }
     ```
 
