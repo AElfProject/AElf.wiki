@@ -451,12 +451,12 @@
 * request
   ```
   {
-  "jsonrpc": "2.0",
-  "method":"GetBlockStateSet",
-  "params":{
+    "jsonrpc": "2.0",
+    "method":"GetBlockStateSet",
+    "params":{
       "blockHash":"c11ef2b93f8ebc68242ef242ec5ed35a381e291bba13b4e72a0789042caf085a"
     },
-  "id":1
+    "id":1
   }
   ```
 * response
@@ -475,35 +475,35 @@
       }
   }
   ```
-###2.16 Get Chain Status - GetChainStatus
+### 2.16 Get Chain Status - GetChainStatus
 * method: post
 * url: http://localhost:5000/chain
 * request
   ```
   {
-  "jsonrpc": "2.0",
-  "method":"GetChainStatus",
-  "params":{},
-  "id":1
+    "jsonrpc": "2.0",
+    "method":"GetChainStatus",
+    "params":{},
+    "id":1
   }
   ```
 * response
   ```
   {
-  "jsonrpc": "2.0",
-  "id": 1,
-  "result": {
-    "Branches": {
-      "c175209bcff5b958b7dbc32fb3f40bec09645cab55749bb2cd7f1c4d90ba242c": "133"
-    },
-    "NotLinkedBlocks": [],
-    "LongestChainHeight": 133,
-    "LongestChainHash": "c175209bcff5b958b7dbc32fb3f40bec09645cab55749bb2cd7f1c4d90ba242c",
-    "GenesisBlockHash": "2d81f5907aef609d9452367eb5b7bddde9f8c5e16e138867f8bfc13e82b33d24",
-    "LastIrreversibleBlockHash": "561bd48e00d23a7a3533409ebeeb2e5032c979760b13e1fa4160dc198c880c89",
-    "LastIrreversibleBlockHeight": 132,
-    "BestChainHash": "c175209bcff5b958b7dbc32fb3f40bec09645cab55749bb2cd7f1c4d90ba242c",
-    "BestChainHeight": 133
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "Branches": {
+        "c175209bcff5b958b7dbc32fb3f40bec09645cab55749bb2cd7f1c4d90ba242c": "133"
+      },
+      "NotLinkedBlocks": [],
+      "LongestChainHeight": 133,
+      "LongestChainHash": "c175209bcff5b958b7dbc32fb3f40bec09645cab55749bb2cd7f1c4d90ba242c",
+      "GenesisBlockHash": "2d81f5907aef609d9452367eb5b7bddde9f8c5e16e138867f8bfc13e82b33d24",
+      "LastIrreversibleBlockHash": "561bd48e00d23a7a3533409ebeeb2e5032c979760b13e1fa4160dc198c880c89",
+      "LastIrreversibleBlockHeight": 132,
+      "BestChainHash": "c175209bcff5b958b7dbc32fb3f40bec09645cab55749bb2cd7f1c4d90ba242c",
+      "BestChainHeight": 133
     }
   }
   ```
