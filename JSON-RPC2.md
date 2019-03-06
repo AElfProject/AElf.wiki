@@ -205,13 +205,12 @@
   {
     "jsonrpc": "2.0",
     "id": 1,
-    "result": {
-      [
+    "result": [
         "325bfdc5bf767e57800d90228017cee0c8c3c9840c69702a4af7f24d26130617",
         "ecbf48852b1f1fc60a0acb7705f8db5050517f5c1c9e9b75ca37169a5c7ebf9e",
         "cf10c465508656b43daf4e8cd0c2a8988d69a3f7bbdd935936074b4def6350bc",
         "ecbf48852b1f1fc60a0acb7705f8db5050517f5c1c9e9b75ca37169a5c7ebf9e"
-      ]
+    ]
   }
   ```
 ### 2.7 Get merkle path - GetTransactionMerklePath [transactionId]
@@ -300,17 +299,22 @@
     "jsonrpc": "2.0",
     "id": 1,
     "result": [
-        {
-            "TransactionId": "3f72c9ab3ab1679c03ce674cfd8ccce7e56824da2b56618f27dc68e404a4b356",
-            "Status": "Mined",
-            "BlockNumber": "625"
-        },
-        {
-            "TransactionId": "5799d440fff31f692e6936af52271c321982bdd8db4201d10fa6a0e96c36d51d",
-            "Status": "Mined",
-            "BlockNumber": "625"
-        }
-    ]
+      {
+        "TransactionId": "02a7b536b014bd6f9d95b4035c70dadb37ccf76edf6a6d4a143fcba5afc9981d",
+        "Status": "Mined",
+        "Logs": [
+         {
+           "Address": "59A6QWHwvwwMVur6kqZWJwsdmpcHX4SHepZQxwUMcJMhfiH",
+           "Topics": [
+             "Jgl9iS81XnCeHlpfwGITuG/004cYVMP+7HAb5S4bau0="
+           ],
+           "Data": "CAI="
+          }
+         ],
+         "Bloom": "AAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAEAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAA==",
+         "BlockNumber": "3"
+       }
+     ]
   }
   ```
 ### 2.10 Get block height - GetBlockHeight
