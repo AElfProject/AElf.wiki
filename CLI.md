@@ -202,23 +202,21 @@ The `create` command doesn't have command specific options besides the four comm
     ```bash
     > dotnet AElf.CLI.dll get-tx-result cdb31bb11a2730db3c765941a4260ddeeeed8c38d39f33f7f16cc3dda820a304 --endpoint=http://localhost:1234 
     {
-        "result": {
-            "tx_status": "Mined",
-            "tx_info": {
-            "TxId": "cdb31bb11a2730db3c765941a4260ddeeeed8c38d39f33f7f16cc3dda820a304",
-            "From": "ELF_2jzk2xXHdru6oCGiSyy6mqxTtkWyFbdgBkmrPwNnT5Higm6Tum",
-            "To": "ELF_2GimnsxGhZXiScZjW8xhDhHYWdYdyfZPbyWcj1AoM4PWUcq5VJ",
-            "RefBlockNumber": 3818,
-            "RefBlockPrefix": "45682ada",
-            "Method": "Initialize",
-            "params": "ELF, ELF Token, 1000000000, 0",
-            "SignatureState": "SignatureValid",
-            "RefBlockState": "RefBlockValid",
-            "ExecutionState": "TransactionExecuted",
-            "ExecutedInBlock": 3819
-            }
-            "return": ""
+      "TransactionId":  "d7d68a3af3a95ca57300830e743d93f37abc10ec3bbdc41b45338502db71388d",
+      "Status": "Mined",
+      "Logs":[
+        {
+          "Address": "2UEEa5yiFhuh6JDfTGrbAFqoqzbKkY4Vk9YZDXAdw16wkMw",
+          "Topics": [
+            "lQq/YqdzlvDN+TAzeSw3dD6sJAK31hfxN9hS6rkOjBw=",
+            "7sOpl2DV7eC6lP3+2ZonpGB2Ve+jvzBjou8EJ3XTMQg=",
+            "tG1zXS1F39BW0KbnAXgkhAnvKs2JyUpoyLh/NAdv83c="
+          ],
+         "Data": "CJBO"
         }
+      ],
+      "Bloom" : "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAgAAAAAAAAAAAAAAQAAAAAAAACAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAA==",   
+      "BlockNumber" : "87" 
     }
     ```
 
@@ -271,7 +269,7 @@ The `create` command doesn't have command specific options besides the four comm
 Besides using the standard commands directly, you can also use `interactive` mode where you can use javascript to interact with the chain.
 
 ```bash
-> dotnet AElf.CLI.dll interactive --endpoint=http://localhost:1234 --account=ELF_2jzk2xXHdru6oCGiSyy6mqxTtkWyFbdgBkmrPwNnT5Higm6Tum
+> dotnet AElf.CLI.dll console --endpoint=http://localhost:1234 --account=ELF_2jzk2xXHdru6oCGiSyy6mqxTtkWyFbdgBkmrPwNnT5Higm6Tum
 Unlocking account ...
 Enter the password: 
 Welcome to aelf interactive console. Type exit to terminate the program. Type dir to list objects.
@@ -283,38 +281,27 @@ _saveAccount         _toString            aelf
 Aelf                 chain                console                               
 crypto               global               require                               
 timer                                                                           
-> contract = aelf.chain.contractAt('ELF_2GimnsxGhZXiScZjW8xhDhHYWdYdyfZPbyWcj1AoM4PWUcq5VJ', _account)
-> contract.Transfer('ELF_ZGJpxsrpucqBQLKQmUAh27hyD5NNYFLLoBqAjEkZWbdAiDYC6', 100)
+> contract = aelf.chain.contractAt('2UEEa5yiFhuh6JDfTGrbAFqoqzbKkY4Vk9YZDXAdw16wkMw', _account)
+> contract.Transfer('2PfhDg55pgKYbnC7UEenbqDyB7DHRTE3G4ZWtyUZQsssq6H', 100)
 {                                                                                 
-    hash: "44b095410987db499f657455564bc7f4e0fdfe61cf892df9cf5cc1b27c416333"      
+    TransactionId: "c3960811955c7ca60ba290e70ec15d4af16132d5762d2844ee0b867f00d233e1"      
 }                                                                               
 > aelf.chain.getTxResult('44b095410987db499f657455564bc7f4e0fdfe61cf892df9cf5cc1b27c416333')
 {                                                                                 
-    result: {                                                                         
-        block_hash: "ffc3f74ab39fa6b2f2a6eb494153f5945f9ca73c78fcfe2aef0e9d94a578e027",
-        block_number: 3978,                                                             
-        return: "",                                                                     
-        tx_info: {                                                                        
-            ExecutedInBlock: 3978,                                                          
-            ExecutionState: "TransactionExecuted",                                          
-            From: "ELF_2jzk2xXHdru6oCGiSyy6mqxTtkWyFbdgBkmrPwNnT5Higm6Tum",                 
-            Method: "Transfer",                                                             
-            params: "ELF_ZGJpxsrpucqBQLKQmUAh27hyD5NNYFLLoBqAjEkZWbdAiDYC6, 100",           
-            RefBlockNumber: 3977,                                                           
-            RefBlockPrefix: "88d78215",                                                     
-            RefBlockState: "RefBlockValid",                                                 
-            SignatureState: "SignatureValid",                                               
-            To: "ELF_2GimnsxGhZXiScZjW8xhDhHYWdYdyfZPbyWcj1AoM4PWUcq5VJ",                   
-            TxId: "44b095410987db499f657455564bc7f4e0fdfe61cf892df9cf5cc1b27c416333"      
-        },                                                                              
-        tx_status: "Mined",                                                             
-        tx_trc: "..."                            
-    }                                                                             
+  BlockNumber: "300",                                                                       
+  Bloom: "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAgAAAAAAAAAAAAAAQAAAAAAAACAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAA==",
+  Logs: [{
+      Address: "2UEEa5yiFhuh6JDfTGrbAFqoqzbKkY4Vk9YZDXAdw16wkMw",
+      Data: "CJBO",
+      Topics: ["lQq/YqdzlvDN+TAzeSw3dD6sJAK31hfxN9hS6rkOjBw=",         
+               "7sOpl2DV7eC6lP3+2ZonpGB2Ve+jvzBjou8EJ3XTMQg=",                        
+               "tG1zXS1F39BW0KbnAXgkhAnvKs2JyUpoyLh/NAdv83c="]
+     }],
+  Status: "Mined",
+  TransactionId: "7caaf3f287e91b380c6cdec47461f4ba435b5bd461e8abd93df3cc623f1efb94"                                              
 }   
 > contract.BalanceOf('ELF_ZGJpxsrpucqBQLKQmUAh27hyD5NNYFLLoBqAjEkZWbdAiDYC6')
-{                                                                                 
-    return: "64"                                                                  
-}                                                                               
+"64"                                                                              
 > 0x64
 100                                                                             
 > exit
