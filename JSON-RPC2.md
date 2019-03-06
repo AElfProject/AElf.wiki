@@ -67,23 +67,23 @@
 * response
   ```
   {
-  "jsonrpc": "2.0",
-  "id": 1,
-  "result": [
-    "BroadcastTransaction",
-    "BroadcastTransactions",
-    "Call",
-    "ConnectChain",
-    "GetBlockHeight",
-    "GetBlockInfo",
-    "GetBlockStateSet",
-    "GetChainStatus",
-    "GetCommands",
-    "GetContractAbi",
-    "GetTransactionResult",
-    "GetTransactionsResult"
-  ]
-}
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": [
+      "BroadcastTransaction",
+      "BroadcastTransactions",
+      "Call",
+      "ConnectChain",
+      "GetBlockHeight",
+      "GetBlockInfo",
+      "GetBlockStateSet",
+      "GetChainStatus",
+      "GetCommands",
+      "GetContractAbi",
+      "GetTransactionResult",
+      "GetTransactionsResult"
+    ]
+  }
   ```
 ### 2.2 connect to chain - ConnectChain
 * method: post
