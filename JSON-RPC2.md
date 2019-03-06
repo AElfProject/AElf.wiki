@@ -171,7 +171,7 @@
     "jsonrpc":"2.0",
     "method":"BroadcastTransaction",
     "params":{
-  	"rawTransaction":"xxxxxxxxxxxx"
+    "rawTransaction":"xxxxxxxxxxxx"
     },
     "id": 1
   }
@@ -286,9 +286,9 @@
     "jsonrpc":"2.0",
     "method":"GetTransactionsResult",
     "params":{
-  	"blockHash":"4d0ace38e4231cc62c215677f6bd4dcd10d7623aa04a02de2499bcad8a075dbc",
-  	"offset":0,
-  	"num":10
+    "blockHash":"4d0ace38e4231cc62c215677f6bd4dcd10d7623aa04a02de2499bcad8a075dbc",
+    "offset":0,
+    "num":10
     },
     "id": 1
   }
@@ -475,6 +475,38 @@
       }
   }
   ```
+###2.16 Get Chain Status - GetChainStatus
+* method: post
+* url: http://localhost:5000/chain
+* request
+  ```
+  {
+  "jsonrpc": "2.0",
+  "method":"GetChainStatus",
+  "params":{},
+  "id":1
+  }
+  ```
+* response
+  ```
+  {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "Branches": {
+      "c175209bcff5b958b7dbc32fb3f40bec09645cab55749bb2cd7f1c4d90ba242c": "133"
+    },
+    "NotLinkedBlocks": [],
+    "LongestChainHeight": 133,
+    "LongestChainHash": "c175209bcff5b958b7dbc32fb3f40bec09645cab55749bb2cd7f1c4d90ba242c",
+    "GenesisBlockHash": "2d81f5907aef609d9452367eb5b7bddde9f8c5e16e138867f8bfc13e82b33d24",
+    "LastIrreversibleBlockHash": "561bd48e00d23a7a3533409ebeeb2e5032c979760b13e1fa4160dc198c880c89",
+    "LastIrreversibleBlockHeight": 132,
+    "BestChainHash": "c175209bcff5b958b7dbc32fb3f40bec09645cab55749bb2cd7f1c4d90ba242c",
+    "BestChainHeight": 133
+    }
+  }
+  ```
 
 ## 3 Net(/net)
 ### 3.1 Get peers - GetPeers
@@ -511,7 +543,7 @@
     "id": 1,
     "method":"AddPeer",
     "params":{
-	"address":"192.168.197.13:6800"
+    "address":"192.168.197.13:6800"
     }
   }
   ```
@@ -535,7 +567,7 @@
     "id":1,
     "method":"RemovePeer",
     "params":{
-	"address":"192.168.197.13:6800"
+    "address":"192.168.197.13:6800"
     }
   }
   ```
