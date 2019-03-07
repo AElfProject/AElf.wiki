@@ -247,35 +247,34 @@
     "jsonrpc": "2.0",
     "method": "GetTransactionResult",
     "params": {
-      "transactionId": "8368ce224590b18458bda58ba324d1bd4647bdfad20a7444e4652a60ca5c5cf7"
+      "transactionId": "4a2df99299f02a69970ec9118f245a905015e31db233180738606ab5d77104d6"
     },
     "id": 1
   }
   ```
 * response
   ```
-  {
+{
     "jsonrpc": "2.0",
     "id": 1,
     "result": {
-        "TransactionId": "8368ce224590b18458bda58ba324d1bd4647bdfad20a7444e4652a60ca5c5cf7",
+        "TransactionId": "4a2df99299f02a69970ec9118f245a905015e31db233180738606ab5d77104d6",
         "Status": "Mined",
-        "Logs": [
-            {
-                "Address": "3AhZRe8RvTiZUBdcqCsv37K46bMU2L2hH81JF8jKAnAUup9",
-                "Topics": [
-                    "h7QuQMKikOAdh7chvzgcPF4lnR6wpGYOQf2/i8c/fd0=",
-                    "7sOpl2DV7eC6lP3+2ZonpGB2Ve+jvzBjou8EJ3XTMQg=",
-                    "tG1zXS1F39BW0KbnAXgkhAnvKs2JyUpoyLh/NAdv83c="
-                ],
-                "Data": "CJBO"
-            }
-        ],
-        "Bloom": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACgAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAAA==",
-        "BlockNumber": "588"
+        "BlockNumber": "3",
+        "Transaction": {
+            "From": "4FeP2qLTgZLVFsziS7UDUA4hz2G47WHC8Lsbpx5df6QCCfq",
+            "To": "59A6QWHwvwwMVur6kqZWJwsdmpcHX4SHepZQxwUMcJMhfiH",
+            "RefBlockNumber": "2",
+            "RefBlockPrefix": "y178kg==",
+            "MethodName": "PackageOutValue",
+            "Params": "CnQKIgogLpYTlMXO4iq4kE2Aa0Hx+URrcNtDr0kfAuxlg1mkKi4SIgogQ6m7mJdR8lqSnQEFOkunB5TgGaqzN3c/eWeX0cMYoPEY+72KrBEgASoiCiDjsMRCmPwcFJr79MiZb7kkJ65B5GSbk0yklZkbeFK4VQ==",
+            "Sigs": [
+                "wlneUWJMdz1wN6e4ehYMezV3wfbxSftIv4+5jYmCr4loUqMYGyFtSsgZRwYN+liGPBueEYRngIWUTituqqe7HgE="
+            ],
+            "Type": "DposTransaction"
+        }
     }
-  }
-  ```
+}  ```
 
 ### 2.9 Batch get transaction result - GetTransactionsResult [blockhash, offset, num]
 * method: post
@@ -288,35 +287,36 @@
     "params":{
     "blockHash":"4d0ace38e4231cc62c215677f6bd4dcd10d7623aa04a02de2499bcad8a075dbc",
     "offset":0,
-    "num":10
+    "limit":10
     },
     "id": 1
   }
   ```
 * response
   ```
-  {
+{
     "jsonrpc": "2.0",
     "id": 1,
     "result": [
-      {
-        "TransactionId": "02a7b536b014bd6f9d95b4035c70dadb37ccf76edf6a6d4a143fcba5afc9981d",
-        "Status": "Mined",
-        "Logs": [
-         {
-           "Address": "59A6QWHwvwwMVur6kqZWJwsdmpcHX4SHepZQxwUMcJMhfiH",
-           "Topics": [
-             "Jgl9iS81XnCeHlpfwGITuG/004cYVMP+7HAb5S4bau0="
-           ],
-           "Data": "CAI="
-          }
-         ],
-         "Bloom": "AAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAEAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAA==",
-         "BlockNumber": "3"
-       }
-     ]
-  }
-  ```
+        {
+            "TransactionId": "4a2df99299f02a69970ec9118f245a905015e31db233180738606ab5d77104d6",
+            "Status": "Mined",
+            "BlockNumber": "3",
+            "Transaction": {
+                "From": "4FeP2qLTgZLVFsziS7UDUA4hz2G47WHC8Lsbpx5df6QCCfq",
+                "To": "59A6QWHwvwwMVur6kqZWJwsdmpcHX4SHepZQxwUMcJMhfiH",
+                "RefBlockNumber": "2",
+                "RefBlockPrefix": "y178kg==",
+                "MethodName": "PackageOutValue",
+                "Params": "CnQKIgogLpYTlMXO4iq4kE2Aa0Hx+URrcNtDr0kfAuxlg1mkKi4SIgogQ6m7mJdR8lqSnQEFOkunB5TgGaqzN3c/eWeX0cMYoPEY+72KrBEgASoiCiDjsMRCmPwcFJr79MiZb7kkJ65B5GSbk0yklZkbeFK4VQ==",
+                "Sigs": [
+                    "wlneUWJMdz1wN6e4ehYMezV3wfbxSftIv4+5jYmCr4loUqMYGyFtSsgZRwYN+liGPBueEYRngIWUTituqqe7HgE="
+                ],
+                "Type": "DposTransaction"
+            }
+        }
+    ]
+}  ```
 ### 2.10 Get block height - GetBlockHeight
 * method: post
 * url: http://localhost:5000/chain
