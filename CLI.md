@@ -15,8 +15,6 @@ No verb selected.
 
   deploy             Deploy a smart contract.
 
-  get-abi            Get the abi for a contract or contract method.
-
   send               Send a transaction to a contract.
 
   get-tx-result      Get a transaction result.
@@ -108,117 +106,103 @@ The `create` command doesn't have command specific options besides the four comm
     Your public key is 04aaa35c05a9bb3728b165be9eb6d94207f5ff11347e8eef85e5f05db95e9e771f29a58cb5ba5356ab7f7e01cf6421ccdde19505e896fa7a6325da7438e9119b3f
     connect..
     Deploying contract ...                                       
-    TransactionId is: 5af49dfbd53b1607955e5ac1a62efceb5945136b9f8cfe9d2f7b3352a1740482     
-         
-    ```
-1. Query an ABI (for a contract)
-    ```bash
-    > dotnet AElf.CLI.dll get-abi ELF_2GimnsxGhZXiScZjW8xhDhHYWdYdyfZPbyWcj1AoM4PWUcq5VJ --endpoint=http://localhost:1234
-    {
-        "Name": "AElf.Contracts.Token.TokenContract",
-        "Methods": [
-            ...
-            {
-                "Name": "Initialize",
-                "Params": [
-                    {
-                    "Type": "string",
-                    "Name": "symbol"
-                    },
-                    {
-                    "Type": "string",
-                    "Name": "tokenName"
-                    },
-                    {
-                    "Type": "ulong",
-                    "Name": "totalSupply"
-                    },
-                    {
-                    "Type": "uint",
-                    "Name": "decimals"
-                    }
-                ],
-                "ReturnType": "void"
-            },
-            {
-                "Name": "Transfer",
-                "Params": [
-                    {
-                    "Type": "AElf.Common.Address",
-                    "Name": "to"
-                    },
-                    {
-                    "Type": "ulong",
-                    "Name": "amount"
-                    }
-                ],
-                "ReturnType": "void"
-            },
-            ...
-        ],
-        "Events": [...]
-    }
-    ```
-1. Query ABI for method
-    ```bash
-    > dotnet AElf.CLI.dll get-abi ELF_2GimnsxGhZXiScZjW8xhDhHYWdYdyfZPbyWcj1AoM4PWUcq5VJ Initialize  --endpoint=http://localhost:1234
-    {
-        "Name": "Initialize",
-        "Params": [
-            {
-            "Type": "string",
-            "Name": "symbol"
-            },
-            {
-            "Type": "string",
-            "Name": "tokenName"
-            },
-            {
-            "Type": "ulong",
-            "Name": "totalSupply"
-            },
-            {
-            "Type": "uint",
-            "Name": "decimals"
-            }
-        ],
-        "ReturnType": "void"
-    }
+    TransactionId is: 5af49dfbd53b1607955e5ac1a62efceb5945136b9f8cfe9d2f7b3352a1740482       
     ```
 
 1. Send a transaction
 
     ```bash
-    > dotnet AElf.CLI.dll send ELF_2GimnsxGhZXiScZjW8xhDhHYWdYdyfZPbyWcj1AoM4PWUcq5VJ Initialize '["ELF", "ELF Token", 1000000000, 0]' --endpoint=http://localhost:1234 --account=ELF_2jzk2xXHdru6oCGiSyy6mqxTtkWyFbdgBkmrPwNnT5Higm6Tum
+    > dotnet AElf.CLI.dll send 4QjhKLWacRXrQYpT7rzf74k5XZFCx8yF3X7FXbzKD4wwEo6 Create '{symbol: "ABCDE", tokenName: "ABCDE Token", totalSupply: "10000000", issuer: "52Sgab5SjwzbFBVp6LgyTHk32hLkg56AAEGxmkDM31BcvWD",lockWhiteList:"3q4pZwip6UkBDk9Dkbrjxge7keufXgBm2PDsGk3G2cbWdpe"}' --endpoint=http://localhost:1234 --account=2jzk2xXHdru6oCGiSyy6mqxTtkWyFbdgBkmrPwNnT5Higm6Tum
     Unlocking account ...
     Enter the password: 
     {                   
         TransactionId: "cdb31bb11a2730db3c765941a4260ddeeeed8c38d39f33f7f16cc3dda820a304"
     } 
     ```
+        If you don't input the params, the cli will prompt you for a field type.
 
-1. Get transaction result (Note: `--account` is not required)
-
-    ```bash
-    > dotnet AElf.CLI.dll get-tx-result cdb31bb11a2730db3c765941a4260ddeeeed8c38d39f33f7f16cc3dda820a304 --endpoint=http://localhost:1234 
-    {
-      "TransactionId":  "d7d68a3af3a95ca57300830e743d93f37abc10ec3bbdc41b45338502db71388d",
-      "Status": "Mined",
-      "Logs":[
-        {
-          "Address": "2UEEa5yiFhuh6JDfTGrbAFqoqzbKkY4Vk9YZDXAdw16wkMw",
-          "Topics": [
-            "lQq/YqdzlvDN+TAzeSw3dD6sJAK31hfxN9hS6rkOjBw=",
-            "7sOpl2DV7eC6lP3+2ZonpGB2Ve+jvzBjou8EJ3XTMQg=",
-            "tG1zXS1F39BW0KbnAXgkhAnvKs2JyUpoyLh/NAdv83c="
-          ],
-         "Data": "CJBO"
-        }
-      ],
-      "Bloom" : "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAgAAAAAAAAAAAAAAQAAAAAAAACAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAA==",   
-      "BlockNumber" : "87" 
-    }
     ```
+     > dotnet AElf.CLI.dll send 4QjhKLWacRXrQYpT7rzf74k5XZFCx8yF3X7FXbzKD4wwEo6 Create -a 2jzk2xXHdru6oCGiSyy6mqxTtkWyFbdgBkmrPwNnT5Higm6Tum -p 123
+     Unlocking account ...
+     Your public key is 04a44091bb29de6252bd7f7d16519ec9ee76b0b3b1fd5339155afd1937879352494ba7cca47f5954f449976f319e1618fbc7fd88e060a51ad3becee886578512da
+    {
+      fields: {
+        decimals: {
+          id: 4,
+          type: "sint32"
+        },
+        isBurnable: {
+          id: 6,
+          type: "bool"
+        },
+        issuer: {
+          id: 5,
+          type: ".Address"
+        }, 
+        lockWhiteList: {
+          id: 7,
+          rule: "repeated",
+          type: ".Address"
+        },
+        symbol: {
+          id: 1,
+          type: "string"
+        },
+        tokenName: {
+          id: 2,
+          type: "string"
+        },
+        totalSupply: {
+          id: 3,
+          type: "sint64"
+        }
+     }
+   }
+      ```  
+                                       
+1. Get transaction result (Note: `--account` is not required)
+```
+    > dotnet AElf.CLI.dll get-tx-result 40e07c22ee3ea5e064ebe55f620d33b43d93fbddf2e125db5097c92dbeaa0087 -e http://localhost:1234 
+  {
+    "TransactionId": "40e07c22ee3ea5e064ebe55f620d33b43d93fbddf2e125db5097c92dbeaa0087",
+    "Status": "Mined",
+    "BlockNumber": "322",
+    "ReadableReturnValue": "{ }",
+    "BlockHash": "ef8cba07f4262096384e1c079aad13a7a7b5069c9a256eb84f4881a201047547",
+    "Transaction": {
+      "From": "52Sgab5SjwzbFBVp6LgyTHk32hLkg56AAEGxmkDM31BcvWD",
+      "To": "4QjhKLWacRXrQYpT7rzf74k5XZFCx8yF3X7FXbzKD4wwEo6",
+      "RefBlockNumber": "320",
+      "RefBlockPrefix": "pu6SgQ==",
+      "MethodName": "Create",
+      "Params": {
+        "symbol": "ABCDE",
+        "tokenName": "ABCDE Token",
+        "totalSupply": "10000000",
+        "decimals": 2,`
+        "issuer": "52Sgab5SjwzbFBVp6LgyTHk32hLkg56AAEGxmkDM31BcvWD",
+        "isBurnable": true
+      },
+      "Sigs": [
+        "h2Io6WF8JwbubLmG4+fpcryCszXd26yKdneUiXZh9RhTIZlrCESZK0tfIJH2tbyvP9vDJvy07kyDRJi6B/PxDgA="
+      ]
+    }
+  }
+   ```
+1. Call
+
+```
+dotnet AElf.CLI.dll call 4rkKQpsRFt1nU6weAHuJ6CfQDqo6dxruU3K3wNUFr6ZwZYc GetBalance '{symbol:"ELF",owner:"65dDNxzcd35jESiidFXN5JV8Z7pCwaFnepuYQToNefSgqk9"}' -a QL8AmZ41zYMrTSiJBbPmmEc933h6cHzAZBXcgARtXuLoAT -p 123
+Unlocking account ...
+Your public key is
+049fcac3911a9fcde247f2c7a9513f6d4e28a719f35ef0ea392881a6359dbf7022ce98f828b46be13addf5d53220108cc2f4ace8cb44dd85c6573e725e6d079c9e
+{
+balance: "10000000",
+owner: "65dDNxzcd35jESiidFXN5JV8Z7pCwaFnepuYQToNefSgqk9",
+symbol: "ELF"
+}
+```
+
 
 1. Get block height
 
